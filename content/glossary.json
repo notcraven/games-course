@@ -31,6 +31,11 @@
    "context": "Defined by Shafran, Cooper, and Fairburn (2002). See Module 7 for how it shows up in play."
   },
   {
+   "term": "Co-regulation",
+   "definition": "Using another person's presence or support to help steady one's own emotional and physical state.",
+   "context": "Module 8 uses Elden Ring's summons and research on social regulation of threat (Coan et al., 2006)."
+  },
+  {
    "term": "Cognitive model",
    "definition": "The CBT idea that how a person interprets a situation, often through quick automatic thoughts, shapes what they feel and do.",
    "context": "Module 7 uses game failures as material for teaching it."
@@ -49,6 +54,11 @@
    "term": "Digital therapeutic",
    "definition": "Software, including a game, designed and tested to treat a medical or psychological condition, sometimes authorized by a regulator such as the FDA.",
    "context": "EndeavorRx was the first game-based therapeutic the FDA authorized. See Module 2."
+  },
+  {
+   "term": "Distress tolerance",
+   "definition": "DBT skills for tolerating and surviving crises without making them worse, and for accepting life as it is in the moment.",
+   "context": "Includes STOP, pros and cons, TIP, distraction, self-soothing, and improving the moment (Linehan, 2015). See Module 8."
   },
   {
    "term": "Effect size",
@@ -131,6 +141,11 @@
    "context": "Use clinical judgment and tell clients what kind of approach it is. See Module 2."
   },
   {
+   "term": "Resourcing",
+   "definition": "Building internal and external anchors that help a person return to their window of tolerance.",
+   "context": "Stabilization work. Module 8 uses Elden Ring's Sites of Grace as a model."
+  },
+  {
    "term": "Respawn",
    "definition": "In games, returning to play after a character dies, usually near where they were.",
    "context": "Used in Module 7 as a frame for treating mistakes as information for the next attempt."
@@ -169,6 +184,11 @@
    "term": "Waitlist control",
    "definition": "A comparison group that receives no intervention during the study and is offered it afterward.",
    "context": "Tends to make interventions look more effective than an active comparison would. See Module 2."
+  },
+  {
+   "term": "Window of tolerance",
+   "definition": "The range of emotional intensity a person can experience and still function. Above it is hyperarousal; below it is hypoarousal.",
+   "context": "Introduced by Siegel (1999). See Module 8."
   }
  ]
 }

@@ -1,0 +1,243 @@
+number: 10
+part: 3
+title: Mindfulness and Interoception
+subtitle: Small jobs and other senses
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Define mindfulness and summarize the evidence for mindfulness-based programs, including adverse effects.
+  - Use rhythmic small jobs in games as a doorway to informal mindfulness.
+  - Explain interoception and use natural pauses in play for brief body check-ins.
+  - Use reduced sensory input, as in The Vale, to explore overwhelm and attention.
+  - Adapt mindfulness practice for trauma survivors, using external anchors and choice.
+  - Tell presence from dissociative play, ask specifically about difficult experiences, and document the work.
+
+opening: |
+  Carmen is forty-one and has panic attacks. Her doctor suggested a meditation app. She tried it twice. "I closed my eyes, started paying attention to my breathing, and it felt like I couldn't breathe at all."
+
+  Later in the session, she mentions that when she can't settle at night, she plays Fable II and tends bar for twenty minutes. "Pour, pour, pour. It's weirdly calming."
+
+  Her therapist, Wes, wonders whether she's already found a way into mindfulness that works for her.
+
+lessons:
+  - slug: lesson-1
+    title: Mindfulness, defined and tested
+    summary: What mindfulness is, the evidence for mindfulness-based programs, and how often difficult experiences happen.
+    check:
+      prompt: What did Britton et al. (2021) find about asking a single open-ended question about side effects?
+      options:
+        - text: It missed most of the side effects that specific questions picked up
+          feedback: That's why it helps to ask specifically.
+          correct: true
+        - text: It caught nearly all of them
+          feedback: Open-ended questions missed most side effects.
+        - text: It made side effects worse
+          feedback: The issue was what the question missed.
+  - slug: lesson-2
+    title: Small jobs and steady rhythm
+    summary: Rhythmic minigames as informal mindfulness, and moving the practice to real-world tasks.
+    check:
+      prompt: In a small-job practice, what matters most?
+      options:
+        - text: Noticing when attention wanders and coming back
+          feedback: That's the core skill of mindfulness.
+          correct: true
+        - text: Getting a high score
+          feedback: The score doesn't matter here.
+        - text: Playing as long as possible
+          feedback: A few minutes is enough.
+  - slug: lesson-3
+    title: Interoception, reading the body
+    summary: What interoception is, why it matters for mental health, and body check-ins during play.
+    check:
+      prompt: What is interoception?
+      options:
+        - text: How the nervous system senses and makes sense of signals from inside the body
+          feedback: Heartbeat, breathing, hunger, and tension are examples.
+          correct: true
+        - text: The ability to read other people's emotions
+          feedback: That's closer to empathy or emotion recognition.
+        - text: A type of meditation
+          feedback: It's a process in the body. Practices can draw attention to it.
+  - slug: lesson-4
+    title: Other senses
+    summary: The Vale, an audio game made for blind players, and what reducing input can show.
+    check:
+      prompt: What can playing with reduced visual input open up for a client who's easily overwhelmed?
+      options:
+        - text: A conversation about how much input they're handling at once
+          feedback: Less input can make the load easier to see.
+          correct: true
+        - text: Proof that they should avoid screens
+          feedback: The point is exploring load and attention.
+        - text: A way to understand blindness
+          feedback: Avoid framing blindness as a mindfulness exercise.
+  - slug: lesson-5
+    title: Trauma-sensitive practice
+    summary: External anchors, choice, presence versus dissociation, and documentation.
+    check:
+      prompt: Why can a game help as a mindfulness anchor for a trauma survivor?
+      options:
+        - text: It gives attention somewhere outside the body to rest
+          feedback: From there, the client can choose to turn inward a little at a time.
+          correct: true
+        - text: It guarantees no distress
+          feedback: Nothing guarantees that. Keep checking in.
+        - text: It replaces trauma treatment
+          feedback: It's a tool within treatment.
+
+practice:
+  intro: Each scenario shows mindfulness or interoception coming up in session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: I couldn't breathe
+      setup: Carmen says focusing on her breath during a meditation app made her feel like she couldn't breathe.
+      options:
+        - text: “Keep trying. It gets easier.”
+          feedback: You push a practice that made her feel worse.
+        - text: “That happens to some people. What if we started with something outside your body, like the rhythm of the bar job you play?”
+          feedback: You normalize the experience and offer an external anchor.
+          best: true
+        - text: “Then mindfulness isn't for you.”
+          feedback: You close a door that a different approach might open.
+    - title: Any challenges?
+      setup: You've been practicing a small-job exercise with a client for two weeks. You want to know how it's going.
+      options:
+        - text: “Any challenges this week?”
+          feedback: Open-ended questions miss most difficult experiences.
+        - text: “Did anything feel uncomfortable or strange? Any numbness, racing heart, or feeling far away?”
+          feedback: Specific questions catch what open-ended ones miss.
+          best: true
+        - text: “It's going well, right?”
+          feedback: A leading question makes it harder to report problems.
+    - title: The thrown controller
+      setup: A client says they only notice they're frustrated when they've already thrown the controller.
+      options:
+        - text: “Try to stay calmer.”
+          feedback: That doesn't give them a way to notice sooner.
+        - text: “Let's use the respawn screen for a quick check. Jaw, shoulders, breathing.”
+          feedback: You build an interoceptive check-in into a natural pause.
+          best: true
+        - text: “Stop playing that game.”
+          feedback: You lose a good place to practice noticing.
+    - title: Too much
+      setup: A client tried The Vale and says, “It was the first time in weeks my head felt quiet.”
+      options:
+        - text: “What changed when there was less to look at?”
+          feedback: You invite them to explore how input affects them.
+          best: true
+        - text: “You should play more games like that.”
+          feedback: You skip the chance to connect it to their life.
+        - text: “That's because it's a game for blind people.”
+          feedback: That misses what the client noticed.
+    - title: Hours gone
+      setup: A client says they play the forging minigame for four hours at a time and lose track of where they are.
+      options:
+        - text: “Great, that's very mindful.”
+          feedback: Losing track of time and place may be dissociation.
+        - text: “What's it like when you stop? What's going on before you start?”
+          feedback: You explore whether play is presence or disappearing.
+          best: true
+        - text: “Set a timer and stop worrying about it.”
+          feedback: You skip what the play might be helping them get away from.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: How does Kabat-Zinn (1994) define mindfulness?
+      options:
+        - {text: "Paying attention on purpose, in the present moment, and nonjudgmentally", correct: true}
+        - {text: Emptying the mind of all thoughts}
+        - {text: Relaxing the body completely}
+        - {text: Thinking positively}
+      explanation: It can be practiced formally or informally.
+    - prompt: How did mindfulness-based interventions compare with evidence-based treatments in Goldberg et al. (2018)?
+      options:
+        - {text: They performed about as well, correct: true}
+        - {text: They were much worse}
+        - {text: They were much better}
+        - {text: They weren't compared}
+      explanation: They also did better than no treatment and other active controls.
+    - prompt: In Britton et al. (2021), what share of participants had a meditation-related effect that affected their functioning?
+      options:
+        - {text: 37%, correct: true}
+        - {text: 3%}
+        - {text: 83%}
+        - {text: 100%}
+      explanation: The authors found rates similar to other psychological treatments.
+    - prompt: What were lasting bad effects linked to in Britton et al. (2021)?
+      options:
+        - {text: Signs of hyperarousal and dissociation, correct: true}
+        - {text: Practicing too little}
+        - {text: Age}
+        - {text: Playing video games}
+      explanation: Watch for both, and ask about them specifically.
+    - prompt: Why can a rhythmic small job be easier than formal meditation for some clients?
+      options:
+        - {text: It gives attention somewhere to land, correct: true}
+        - {text: It requires no attention}
+        - {text: It's always more effective}
+        - {text: It's shorter}
+      explanation: Sitting still with eyes closed can feel exposing.
+    - prompt: What's the core skill in a small-job practice?
+      options:
+        - {text: Noticing when attention wanders and returning, correct: true}
+        - {text: Getting a perfect score}
+        - {text: Playing faster}
+        - {text: Avoiding all thoughts}
+      explanation: Then move the practice to a real-world task with a rhythm.
+    - prompt: Which conditions did Khalsa et al. (2018) link to problems with interoception?
+      options:
+        - {text: "Anxiety, mood, eating, addictive, and somatic symptom disorders", correct: true}
+        - {text: Only anxiety}
+        - {text: None}
+        - {text: Only eating disorders}
+      explanation: Games produce real body signals clients can learn to notice.
+    - prompt: Who was The Vale made for first?
+      options:
+        - {text: Blind and low-vision players, correct: true}
+        - {text: Therapists}
+        - {text: Children}
+        - {text: Meditation teachers}
+      explanation: Avoid framing blindness as a mindfulness exercise.
+    - prompt: Which is a trauma-sensitive adaptation?
+      options:
+        - {text: "Offering choice and starting with an external anchor", correct: true}
+        - {text: Requiring eyes closed}
+        - {text: Long body scans from the first session}
+        - {text: Never checking in}
+      explanation: Clients can turn inward a little at a time.
+    - prompt: How is the game delivery of mindfulness labeled in this course?
+      options:
+        - {text: Practice-based, correct: true}
+        - {text: Established}
+        - {text: Emerging}
+        - {text: Proven}
+      explanation: Mindfulness-based programs have a solid evidence base. Game delivery hasn't been tested.
+
+case_return:
+  intro: Carmen felt like she couldn't breathe when she focused on her breath, but tending bar in Fable II calms her. Return to her sessions.
+  questions:
+    - How would you build a small-job practice from what Carmen already does?
+    - What specific questions would you ask to check for difficult experiences as you go?
+    - How might you help Carmen turn attention toward her body over time, if she chooses to?
+
+takeaways:
+  - Mindfulness means paying attention on purpose, in the present moment, without judgment. Mindfulness-based programs have solid evidence.
+  - Difficult experiences during practice are common. Ask about them specifically.
+  - Rhythmic small jobs in games can be a gentle doorway to informal mindfulness.
+  - Interoception matters for many conditions, and natural pauses in play are good moments to practice it.
+  - Reducing input can show clients how much they're handling at once.
+  - For trauma survivors, start outside the body, offer choice, and watch for dissociation.
+
+closing: |
+  A client who calms down pouring drinks in Fable II may already have a mindfulness practice. The work is helping them notice it, use it on purpose, and carry it into the rest of their day. Module 11 turns to narrative therapy and moral agency.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - What ordinary tasks help you feel present? What do they have in common?
+    - How do you currently ask clients about difficult experiences during mindfulness practice?
+    - When do you notice your own body signals during the day? When do you miss them?
+    - Think of a client who games. Does their play seem to help them feel present, or help them disappear?
+    - How confident are you in adapting mindfulness for trauma survivors? What training would help?

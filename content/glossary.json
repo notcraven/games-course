@@ -101,6 +101,11 @@
    "context": "It's broader than a list of tested treatments. See Module 2."
   },
   {
+   "term": "External anchor",
+   "definition": "A focus for attention outside the body, like a sound, a rhythm, or a controller in hand, used to make mindfulness safer for trauma survivors.",
+   "context": "A game's sound or rhythm can serve as one. Clients can turn inward a little at a time. See Module 10."
+  },
+  {
    "term": "Fog of war",
    "definition": "A game mechanic that hides parts of the map until the player explores them.",
    "context": "Used in Module 5 as a picture of uncertainty and acting with partial information."
@@ -141,9 +146,29 @@
    "context": "In a large play-log study, gaming life fit predicted well-being and hours played didn't. See Module 1."
   },
   {
+   "term": "Informal mindfulness",
+   "definition": "Bringing mindful attention to an ordinary activity, like washing dishes or a rhythmic task in a game.",
+   "context": "Module 10 uses rhythmic minigames, then moves the practice to real tasks like folding laundry."
+  },
+  {
+   "term": "Interoception",
+   "definition": "How the nervous system senses, interprets, and integrates signals from inside the body, like heartbeat, breathing, and hunger (Khalsa et al., 2018).",
+   "context": "Natural pauses in play, like a respawn screen, are good moments for a brief body check-in. See Module 10."
+  },
+  {
    "term": "Mechanics, dynamics, and aesthetics (MDA)",
    "definition": "A game design framework that splits games into mechanics (rules and components), dynamics (how those rules play out as the player acts), and aesthetics (the emotional responses the game aims to produce).",
    "context": "Players meet a game through aesthetics first, so a mechanic metaphor works best starting from how it feels. See Module 5."
+  },
+  {
+   "term": "Meditation-related adverse effects",
+   "definition": "Unpleasant or harmful experiences linked to meditation practice, such as anxiety, re-experiencing trauma, or dissociation (Britton et al., 2021).",
+   "context": "Common, and often missed by open-ended questions. Ask about them specifically. See Module 10."
+  },
+  {
+   "term": "Mindfulness",
+   "definition": "Paying attention on purpose, in the present moment, and nonjudgmentally (Kabat-Zinn, 1994). It can be practiced formally or informally.",
+   "context": "Mindfulness-based programs have solid evidence. Module 10 uses rhythmic small jobs in games as a way in."
   },
   {
    "term": "Mood management theory",

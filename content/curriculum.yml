@@ -18,7 +18,7 @@ parts:
     title: Reading the Game
     blurb: Game mechanics as shared language, and playstyle as clinical information.
     modules:
-      - {number: 5, title: Mechanics as Metaphor, subtitle: "Save points, stamina bars, and fog of war"}
+      - {number: 5, title: Mechanics as Metaphor, subtitle: "Save points, stamina bars, and fog of war", live: true}
       - {number: 6, title: Playstyle as Clinical Data, subtitle: "The class you choose and the approval you chase"}
   - number: 3
     title: Interventions by Modality

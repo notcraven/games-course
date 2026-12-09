@@ -6,6 +6,11 @@
  "note": "This glossary grows as modules are added.",
  "entries": [
   {
+   "term": "Abstinence violation effect",
+   "definition": "In relapse prevention, the guilt, shame, or sense of failure that can follow a lapse, more likely when any slip is seen as total failure.",
+   "context": "The save point metaphor offers clients another way to see a lapse. See Module 5."
+  },
+  {
    "term": "Commercial off-the-shelf (COTS) games",
    "definition": "Games made for entertainment and sold to the public, as opposed to games designed for treatment.",
    "context": "Most of the games your clients play are COTS games. Module 1 covers the small research base on using them in interventions."
@@ -46,6 +51,11 @@
    "context": "It's broader than a list of tested treatments. See Module 2."
   },
   {
+   "term": "Fog of war",
+   "definition": "A game mechanic that hides parts of the map until the player explores them.",
+   "context": "Used in Module 5 as a picture of uncertainty and acting with partial information."
+  },
+  {
    "term": "Game mechanic",
    "definition": "A rule or system a game uses to create play, such as health bars, save points, inventory limits, or approval ratings.",
    "context": "Mechanics give clients concrete words for abstract concepts. See Module 1."
@@ -76,6 +86,11 @@
    "context": "In a large play-log study, gaming life fit predicted well-being and hours played didn't. See Module 1."
   },
   {
+   "term": "Mechanics, dynamics, and aesthetics (MDA)",
+   "definition": "A game design framework that splits games into mechanics (rules and components), dynamics (how those rules play out as the player acts), and aesthetics (the emotional responses the game aims to produce).",
+   "context": "Players meet a game through aesthetics first, so a mechanic metaphor works best starting from how it feels. See Module 5."
+  },
+  {
    "term": "Personal virtual relationship",
    "definition": "In the ACA Code's glossary, a virtual relationship that uses personal accounts as the connection point. The Code prohibits these with current clients.",
    "context": "Friending a client on a gaming platform or joining their server counts. See Module 3."
@@ -99,6 +114,11 @@
    "term": "Serious games",
    "definition": "Games designed for a purpose beyond entertainment, such as education or treatment.",
    "context": "This course focuses on commercial games clients already play, with serious games as a point of comparison."
+  },
+  {
+   "term": "Spoon theory",
+   "definition": "A metaphor for limited daily energy from Christine Miserandino's 2003 essay about living with lupus: each task costs spoons, and borrowing from tomorrow leaves tomorrow short.",
+   "context": "Widely used among people with chronic illness and disability. Follow the client's language. See Module 5."
   },
   {
    "term": "Transfer",

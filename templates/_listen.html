@@ -1,0 +1,19 @@
+{# Listen controls: reads the lesson's visible section, or every [data-listen-read] region on the page #}
+    <div class="listen" data-listen hidden>
+      <button type="button" class="btn btn-small" data-listen-play>Listen</button>
+      <button type="button" class="btn btn-small btn-ghost" data-listen-stop disabled>Stop</button>
+      <label class="listen-rate">Speed
+        <select data-listen-rate>
+          <option value="0.8">Slower</option>
+          <option value="1" selected>Normal</option>
+          <option value="1.2">Faster</option>
+          <option value="1.4">Fastest</option>
+        </select>
+      </label>
+      <div class="listen-auto" data-listen-auto-wrap hidden>
+        <label><input type="checkbox" data-listen-auto> Keep playing into the next section and lesson</label>
+        <p class="listen-note">Set it up before you start driving, and listen without the screen.</p>
+      </div>
+      <p class="listen-note" data-listen-ios hidden>On iPhone or iPad, turn off silent mode to hear it.</p>
+      <p class="listen-status" aria-live="polite" data-listen-status></p>
+    </div>

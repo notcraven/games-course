@@ -1,0 +1,52 @@
+{% extends "module_base.html" %}
+{% block title %}Module {{ m.number }}: {{ m.title }} · {{ site.title }}{% endblock %}
+{% block main %}
+<header class="page-head" data-listen-read>
+  <p class="kicker">Module {{ m.number }} · Part {{ m.part.number }}: {{ m.part.title }}</p>
+  <h1>{{ data.title }}</h1>
+  <p class="lede">{{ data.subtitle }}</p>
+  <p class="meta">{{ data.time }} · {{ data.lessons|length }} lessons · {{ data.practice.scenarios|length }} practice scenarios · {{ data.quiz.questions|length }}-question check</p>
+  <p class="meta">Times are estimates. Your place is saved, so take it in as many sittings as you need.</p>
+</header>
+
+<div class="listen-row">
+{% include "_listen.html" %}
+</div>
+
+<div class="ov-grid">
+  <section class="card objectives" aria-labelledby="obj-h" data-listen-read>
+    <h2 id="obj-h">Learning objectives</h2>
+    <p>After completing this module, you will be able to:</p>
+    <ol>
+      {% for o in data.objectives %}<li>{{ o }}</li>{% endfor %}
+    </ol>
+  </section>
+  <section class="card progress-card" aria-labelledby="prog-h">
+    <h2 id="prog-h">Your progress</h2>
+    <p class="prog-num"><span data-progress-text="{{ mkey }}">0 of {{ steps|length - 1 }}</span> steps complete</p>
+    <div class="mod-prog big" data-progress="{{ mkey }}" aria-hidden="true"><span></span></div>
+    <p><a class="btn btn-primary" href="{{ steps[1].slug }}.html" data-resume-module="{{ mkey }}">Begin with lesson {{ m.number }}.1</a></p>
+    <p class="pp-link"><a href="{{ root }}progress.html">Save or restore your progress</a></p>
+  </section>
+</div>
+
+<section class="vignette" aria-labelledby="vig-h" data-listen-read>
+  <h2 id="vig-h">Opening case</h2>
+  <div class="vignette-body">{{ data.opening | md | safe }}</div>
+</section>
+
+<section aria-labelledby="les-h" data-listen-read>
+  <h2 id="les-h">Lessons</h2>
+  <ol class="lesson-cards">
+    {% for les in data.lessons %}
+    <li data-step="{{ mkey }}/{{ les.slug }}">
+      <a href="{{ les.slug }}.html">
+        <span class="lc-n">{{ m.number }}.{{ les.n }}</span>
+        <span class="lc-body"><span class="lc-t">{{ les.title }}</span><span class="lc-prog">In progress</span><span class="lc-s">{{ les.summary }}</span></span>
+        <span class="lc-min">{{ les.minutes }} min</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endblock %}

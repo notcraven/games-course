@@ -1,0 +1,17 @@
+<form class="question" data-question>
+  <fieldset>
+    <legend>{{ q.prompt }}</legend>
+    {% for o in q.options %}
+    <label class="opt">
+      <input type="radio" name="{{ qid }}" value="{{ loop.index0 }}" {% if o.correct %}data-correct{% endif %}>
+      <span>{{ o.text }}</span>
+    </label>
+    {% endfor %}
+  </fieldset>
+  <button class="btn btn-small" type="submit">Check answer</button>
+  <div class="fb-wrap" aria-live="polite">
+    {% for o in q.options %}
+    <p class="fb {% if o.correct %}fb-right{% else %}fb-wrong{% endif %}" data-fb="{{ loop.index0 }}" hidden><strong>{% if o.correct %}Yes.{% else %}Not quite.{% endif %}</strong> {{ o.feedback }}</p>
+    {% endfor %}
+  </div>
+</form>

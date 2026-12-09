@@ -1,0 +1,47 @@
+{# Shared practice audit: domains of items, each rated with one of four statuses.
+   Used by the Module 3 audit step (condensed) and the full Appendix C page. #}
+{% set STATUSES = [("ip", "In Place"), ("prog", "In Progress"), ("not", "Not Yet"), ("na", "N/A")] %}
+
+{% macro status_key(statuses) %}
+<table class="audit-key">
+  <caption class="vh">What each status means</caption>
+  <thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead>
+  <tbody>
+  {% for s in statuses %}<tr><th scope="row">{{ s.label }}</th><td>{{ s.meaning }}</td></tr>{% endfor %}
+  </tbody>
+</table>
+{% endmacro %}
+
+{% macro domains(aid, doms, heading="h2", show_intro=true, numbered=true) %}
+{% for d in doms %}
+{% set di = loop.index %}
+<section class="audit-domain card" aria-labelledby="{{ aid }}-d{{ di }}-h" data-audit-domain="{{ di }}">
+  <{{ heading }} id="{{ aid }}-d{{ di }}-h">{% if numbered %}<span class="audit-dn">Domain {{ di }}</span> {% endif %}{{ d.title }}</{{ heading }}>
+  {% if show_intro and d.intro %}<p class="audit-intro">{{ d.intro | mdi | safe }}</p>{% endif %}
+  {% for item in d["items"] %}
+  {% set ii = loop.index %}
+  <fieldset class="audit-item">
+    <legend>{{ item | mdi | safe }}</legend>
+    <div class="audit-opts">
+      {% for val, lab in STATUSES %}
+      <label class="audit-opt"><input type="radio" name="{{ aid }}-d{{ di }}-i{{ ii }}" value="{{ val }}" data-audit-input><span>{{ lab }}</span></label>
+      {% endfor %}
+    </div>
+  </fieldset>
+  {% endfor %}
+  <p class="audit-tally" data-audit-tally="{{ di }}" data-total="{{ d['items']|length }}">
+    <strong>{% if numbered %}Domain {{ di }} tally{% else %}Tally{% endif %}:</strong>
+    <span data-t="ip">0</span> In Place · <span data-t="prog">0</span> In Progress · <span data-t="not">0</span> Not Yet · <span data-t="na">0</span> N/A
+    <span class="muted">(<span data-t="answered">0</span> of {{ d['items']|length }} answered)</span>
+  </p>
+</section>
+{% endfor %}
+{% endmacro %}
+
+{% macro tools(label) %}
+<div class="audit-tools">
+  <button class="btn btn-small" type="button" data-audit-print>Print or save as PDF</button>
+  <button class="btn btn-small btn-ghost" type="button" data-audit-clear>Clear {{ label }}</button>
+  <p class="audit-status" aria-live="polite" data-audit-status></p>
+</div>
+{% endmacro %}

@@ -1,0 +1,243 @@
+number: 2
+part: 1
+title: "What the Evidence Does and Doesn't Support"
+subtitle: Established, emerging, and practice-based
+time: About 50 to 75 minutes (15 to 25 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Define evidence-based practice using its three components.
+  - Apply ACA standards C.7.a, C.7.b, and C.7.c to game-informed interventions.
+  - Distinguish the three kinds of games research and what each can and can't tell you.
+  - Evaluate a games study using six questions about funding, sample, duration, comparison, measures, and effect size.
+  - Assign an evidence label to a game-informed intervention by separating the skill from the delivery.
+  - Explain the evidence behind a game-informed intervention to a client in plain language.
+
+opening: |
+  Andre is forty-five and has been in therapy for depression for two months. He works nights at a distribution center and plays games most mornings before he sleeps. One session, he comes in with his phone out.
+
+  "I read that the FDA approved a video game as a treatment," he says. "And there's a study where people played games for a month and their depression went down. So could I just do that instead of coming here? It'd save me a lot of driving."
+
+  His therapist, Sam, has two easy answers available. One is "Sure, games are great for depression." The other is "That's not real treatment." Neither one is accurate, and Andre deserves an accurate answer.
+
+lessons:
+  - slug: lesson-1
+    title: What “evidence-based” means
+    summary: The three parts of evidence-based practice, and what the ACA Code asks when you use newer techniques.
+    check:
+      prompt: According to the APA definition, evidence-based practice integrates research with which two other things?
+      options:
+        - text: Clinical expertise, and the client's characteristics, culture, and preferences
+          feedback: All three parts go into the decision, every time.
+          correct: true
+        - text: Insurance requirements and agency policy
+          feedback: Those shape practice, and they aren't part of the definition.
+        - text: Supervisor approval and published treatment manuals
+          feedback: Manuals can help, and evidence-based practice is broader than following one.
+  - slug: lesson-2
+    title: Three kinds of games research
+    summary: Ordinary play, commercial games used as interventions, and games built as treatment, with what each one can tell you.
+    check:
+      prompt: Which kind of games research has the most rigorous trials?
+      options:
+        - text: Games designed as treatment, often studied with young people
+          feedback: SPARX, EndeavorRx, and the 2024 youth meta-analysis all fall here. Findings don't automatically carry over to adults or to commercial games.
+          correct: true
+        - text: Commercial games prescribed for a purpose
+          feedback: These trials exist and are usually small and short.
+        - text: Studies of ordinary play
+          feedback: These are large and useful, and they don't test games as treatment.
+  - slug: lesson-3
+    title: How to read a games study
+    summary: Six questions to ask before you cite a finding, and how to put effect sizes in context.
+    check:
+      prompt: A trial compares a game with a group that browses a website. Why does that matter?
+      options:
+        - text: A weak comparison can make an intervention look more effective than it would against an active treatment
+          feedback: Always ask what the comparison group did.
+          correct: true
+        - text: It means the study can't be trusted at all
+          feedback: The finding can still be real. It just answers a narrower question.
+        - text: It doesn't matter as long as the result is significant
+          feedback: Significance doesn't tell you what the effect was measured against, or how big it was.
+  - slug: lesson-4
+    title: Applying the three labels
+    summary: Separating the skill from the delivery, with four worked examples.
+    check:
+      prompt: A client tracks real-life self-care tasks like daily quests in a game. What's the evidence label?
+      options:
+        - text: Established
+          feedback: The skill is behavioral activation, which is well supported. The game framing is a way of explaining it.
+          correct: true
+        - text: Emerging
+          feedback: Emerging applies when the game itself is being tested for the purpose.
+        - text: Practice-based
+          feedback: The game framing hasn't been tested, and the skill doing the work has.
+  - slug: lesson-5
+    title: Telling clients what you know
+    summary: Plain-language informed consent for game-informed work, and how to document it.
+    check:
+      prompt: What should a brief explanation of a practice-based intervention include?
+      options:
+        - text: What you're proposing, why it might help, and how much research stands behind it
+          feedback: Then invite questions and offer the alternative.
+          correct: true
+        - text: A full review of the research literature
+          feedback: Most clients want a short, clear answer and room to ask more.
+        - text: Nothing, as long as the skill itself is well supported
+          feedback: The delivery is part of the service, and clients have a right to know what's newer.
+
+practice:
+  intro: Each scenario shows a moment from practice and three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: Andre's question
+      setup: Andre asks, “If the FDA approved a video game, could I just play games instead of coming to therapy?”
+      options:
+        - text: “That game is for kids with ADHD, so it doesn't apply to you.”
+          feedback: Accurate and incomplete. Andre hears that his idea was wrong, and he doesn't hear what the research does say or what could help.
+        - text: “The FDA-approved game is for children with ADHD, and the depression study was small and short. Games may help, and the strongest evidence for your depression is for skills like scheduling activities. Want to see if we can use your gaming to practice those?”
+          feedback: You correct the overreach, describe the evidence accurately, and offer a way to bring his interest into the work. That's informed consent and collaboration at once.
+          best: true
+        - text: “Sure, if it helps, give it a try and check back in a month.”
+          feedback: You affirm his interest and drop treatment that has stronger support. That overstates what the research shows.
+    - title: The headline
+      setup: A colleague forwards a press release saying casual video games cut depression symptoms by 57% and asks if you've started prescribing them.
+      options:
+        - text: “That's huge. I'll start recommending them.”
+          feedback: You're acting on a headline. The trial was small, short, compared against web browsing, and funded by the game publisher.
+        - text: “I'd want to check who funded it, how many people were in it, and what the comparison group did before I'd change anything.”
+          feedback: You apply the six questions. That's how you'd treat any other press release about a treatment.
+          best: true
+        - text: “Press releases about games are always hype.”
+          feedback: Dismissing it unread is the same error in the other direction. The trial found something real, and it's narrow.
+    - title: Introducing a metaphor
+      setup: You want to use a client's favorite game, Elden Ring, to talk about pacing energy across a hard week. The client hasn't asked about research.
+      options:
+        - text: Start using the metaphor without explaining anything, since it's just a way of talking
+          feedback: The metaphor is part of the service. A brief explanation respects the client's right to know what's newer.
+        - text: “Pacing your energy is a well-supported skill. Using your flasks to think about it is my own approach, and there's no research on that part yet. Want to try it and see if it helps?”
+          feedback: Two sentences cover what's established, what's practice-based, and the client's choice.
+          best: true
+        - text: Tell the client the approach is evidence-based, because pacing is
+          feedback: That blurs the skill and the delivery. The skill is supported; the game framing isn't tested.
+    - title: Tetris after the accident
+      setup: A client was in a car accident four days ago. They read about the Tetris study and ask if playing Tetris now will stop the flashbacks.
+      options:
+        - text: “Yes, the research shows Tetris prevents flashbacks.”
+          feedback: The trial tested Tetris within six hours of the accident, in one small study. It doesn't show what happens days later.
+        - text: “That study tested Tetris within a few hours of an accident, so we don't know if it works four days later. There are well-supported ways we can work on the flashbacks together.”
+          feedback: You're precise about what was tested, honest about the gap, and you keep established care at the center.
+          best: true
+        - text: “Video games won't help with trauma.”
+          feedback: That's inaccurate. One trial found an effect under specific conditions. The honest answer is narrower than either yes or no.
+    - title: The supervisor's question
+      setup: Your supervisor reads a note that says “used Stardew Valley with client” and asks what the evidence base for that intervention is.
+      options:
+        - text: “Games are good for mental health, so it's evidence-based.”
+          feedback: That's a general claim about gaming, and it doesn't describe the intervention.
+        - text: “The skill was behavioral activation. I used her farm routine in the game to structure an activity schedule. The skill is well supported, and the game framing is my teaching tool. I'll rewrite the note to say that.”
+          feedback: You separate the skill from the delivery, label the evidence accurately, and fix the documentation.
+          best: true
+        - text: “It's practice-based, so there isn't really an evidence base.”
+          feedback: That undersells it. The skill doing the work is established; only the delivery is untested.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: The APA definition of evidence-based practice integrates the best available research with clinical expertise and what else?
+      options:
+        - {text: "The client's characteristics, culture, and preferences", correct: true}
+        - {text: The treatment manual}
+        - {text: Insurance requirements}
+        - {text: The clinician's theoretical orientation}
+      explanation: Research, clinical expertise, and the client's characteristics, culture, and preferences are the three parts.
+    - prompt: What does the APA task force say about interventions that haven't been tested in controlled trials?
+      options:
+        - {text: It's important not to assume they're ineffective, correct: true}
+        - {text: They shouldn't be used}
+        - {text: They're equivalent to tested treatments}
+        - {text: They require a supervisor's written approval}
+      explanation: Untested and disproven are different things.
+    - prompt: Under ACA standard C.7.b, what do counselors do when using developing or innovative techniques?
+      options:
+        - {text: "Explain the potential risks, benefits, and ethical considerations, and work to minimize harm", correct: true}
+        - {text: Avoid them until research is published}
+        - {text: Use them only with a referral from another provider}
+        - {text: Use them only in group settings}
+      explanation: Innovative techniques are allowed, with disclosure and care.
+    - prompt: What can large studies of ordinary game play tell you?
+      options:
+        - {text: Whether gaming in general is linked to well-being, correct: true}
+        - {text: Which game treats depression best}
+        - {text: How to dose a game as treatment}
+        - {text: That gaming causes improvement in mood}
+      explanation: These studies describe gaming in general. They don't test games as treatment.
+    - prompt: SPARX was tested with which group?
+      options:
+        - {text: Adolescents seeking help for depression, correct: true}
+        - {text: Adults with anxiety}
+        - {text: Older adults with memory loss}
+        - {text: Children with ADHD}
+      explanation: The trial included 187 adolescents in primary care in New Zealand.
+    - prompt: What was EndeavorRx authorized to do?
+      options:
+        - {text: "Improve attention function in children ages 8 to 12 with ADHD, as measured by computer-based testing", correct: true}
+        - {text: Treat depression in adults}
+        - {text: Replace ADHD medication}
+        - {text: Treat anxiety in adolescents}
+      explanation: The authorization is narrower than “treats ADHD.”
+    - prompt: In the 2024 youth meta-analysis, what effect did gamified interventions show for anxiety?
+      options:
+        - {text: Small and nonsignificant, correct: true}
+        - {text: Large}
+        - {text: Moderate and significant}
+        - {text: Harmful}
+      explanation: Effects for ADHD and depression were modest (0.28). Effects for anxiety were small and nonsignificant.
+    - prompt: In the 2014 game-based depression meta-analysis, when were effects larger?
+      options:
+        - {text: When the comparison group was a waiting list, correct: true}
+        - {text: When the comparison was an active treatment}
+        - {text: When studies lasted longer than a year}
+        - {text: When participants were older adults}
+      explanation: Weaker comparisons make interventions look more effective.
+    - prompt: A client uses Elden Ring's healing flasks as a metaphor for pacing energy. What's the evidence label?
+      options:
+        - {text: Practice-based, correct: true}
+        - {text: Established}
+        - {text: Emerging}
+        - {text: Not allowed under the ACA Code}
+      explanation: The metaphor delivery hasn't been tested. Use clinical judgment and say what kind of approach it is.
+    - prompt: When documenting a game-informed intervention, what comes first?
+      options:
+        - {text: "The skill, in standard clinical language", correct: true}
+        - {text: The name of the game}
+        - {text: The client's score or progress in the game}
+        - {text: The game's genre}
+      explanation: Skill, delivery, what you told the client, and what happened.
+
+case_return:
+  intro: Andre asked whether he could play games instead of coming to therapy. Return to that session.
+  questions:
+    - What would Sam need to tell Andre about the FDA-authorized game and the depression trial for Andre to make an informed choice?
+    - Which established skill could Sam offer to practice through Andre's morning gaming, and what label would that intervention get?
+    - How could Sam respond to the driving problem Andre named without dismissing his interest in games?
+
+takeaways:
+  - Evidence-based practice combines research, clinical expertise, and the client's preferences.
+  - Untested and disproven are different. Counselors can use newer techniques with disclosure and care.
+  - Games research comes in three kinds, and the most rigorous trials are of designed games with young people.
+  - Before you cite a study, check funding, sample, duration, comparison, measures, and effect size.
+  - Label each intervention by separating the skill from the delivery.
+  - Tell clients what's well supported and what's newer, in two sentences, and invite questions.
+
+closing: |
+  The evidence for game-informed therapy is uneven. A few well-designed trials, many small ones, and a lot of clinical experience sit alongside well-established skills that work regardless of how you teach them. Your job is to know which is which, say so plainly, and let the client choose. The next module covers the ethics and boundaries of bringing games into session.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - When you last told a client an approach was “evidence-based,” what did you mean by it?
+    - Think of a technique you use often. Which part is the skill, and which part is the delivery? What label would it get?
+    - Which of the six study questions do you skip most often when you read a headline?
+    - How comfortable are you saying “there isn't research on this part yet” to a client? What makes it easier or harder?
+    - What would you want a client to understand about the evidence before they agree to a game-informed intervention?

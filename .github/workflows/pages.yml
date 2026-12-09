@@ -1,0 +1,61 @@
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Generate narration"]
+    types: [completed]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python build.py 2>&1 | tee build.log; exit ${PIPESTATUS[0]}
+        shell: bash
+      - name: Open an issue if the build failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "The site didn't rebuild after the latest change, so the live site still shows the previous version."
+            echo
+            echo "Commit: ${{ github.sha }} by ${{ github.actor }}"
+            echo
+            echo "Last lines of the build output:"
+            echo '```'
+            tail -n 20 build.log 2>/dev/null || echo "(no build output)"
+            echo '```'
+            echo
+            echo "Usually this is a formatting slip in the file you just edited. Fix it in the editor and save again; this issue can be closed once the site builds."
+          } > body.md
+          gh issue create --repo "${{ github.repository }}" --title "Site build failed" --body-file body.md
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

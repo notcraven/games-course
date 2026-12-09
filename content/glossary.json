@@ -1,0 +1,84 @@
+{
+ "intro": [
+  "Definitions for key terms used in this course, with notes on how each one shows up in clinical work.",
+  "Terms are linked to the modules that cover them."
+ ],
+ "note": "This glossary grows as modules are added.",
+ "entries": [
+  {
+   "term": "Commercial off-the-shelf (COTS) games",
+   "definition": "Games made for entertainment and sold to the public, as opposed to games designed for treatment.",
+   "context": "Most of the games your clients play are COTS games. Module 1 covers the small research base on using them in interventions."
+  },
+  {
+   "term": "Digital therapeutic",
+   "definition": "Software, including a game, designed and tested to treat a medical or psychological condition, sometimes authorized by a regulator such as the FDA.",
+   "context": "EndeavorRx was the first game-based therapeutic the FDA authorized. See Module 2."
+  },
+  {
+   "term": "Effect size",
+   "definition": "A number describing how large a difference between groups is, separate from whether it's statistically significant.",
+   "context": "Lets you compare findings across studies. See Module 2."
+  },
+  {
+   "term": "Emerging (evidence label)",
+   "definition": "This course's label for an intervention where controlled research has tested games for that specific purpose, usually with small samples, short follow-up, or a different population.",
+   "context": "See Module 2."
+  },
+  {
+   "term": "Established (evidence label)",
+   "definition": "This course's label for an intervention whose underlying skill has strong research support, with the game used to explain or practice it.",
+   "context": "See Module 2 for how to assign labels."
+  },
+  {
+   "term": "Evidence-based practice",
+   "definition": "The integration of the best available research with clinical expertise in the context of the client's characteristics, culture, and preferences.",
+   "context": "It's broader than a list of tested treatments. See Module 2."
+  },
+  {
+   "term": "Game mechanic",
+   "definition": "A rule or system a game uses to create play, such as health bars, save points, inventory limits, or approval ratings.",
+   "context": "Mechanics give clients concrete words for abstract concepts. See Module 1."
+  },
+  {
+   "term": "Game-informed therapy",
+   "definition": "Using a client's games as assessment material, shared language, and a setting for practicing skills that transfer to daily life.",
+   "context": "It doesn't require playing games in session. Module 1 introduces the approach."
+  },
+  {
+   "term": "Gaming disorder",
+   "definition": "An ICD-11 diagnosis describing impaired control over gaming, increasing priority given to gaming over other interests and activities, and continued or escalating gaming despite negative consequences. The pattern must cause significant impairment in personal, family, social, educational, occupational, or other important areas of functioning, and is normally evident for at least 12 months.",
+   "context": "Prevalence estimates depend heavily on the screening tool. Module 1 covers the numbers."
+  },
+  {
+   "term": "Gaming life fit",
+   "definition": "A player's own assessment of how well gaming fits into the rest of their life.",
+   "context": "In a large play-log study, gaming life fit predicted well-being and hours played didn't. See Module 1."
+  },
+  {
+   "term": "Practice-based (evidence label)",
+   "definition": "This course's label for an intervention drawn from clinical experience and theory without direct research testing.",
+   "context": "Use clinical judgment and tell clients what kind of approach it is. See Module 2."
+  },
+  {
+   "term": "Self-client attitude asymmetry",
+   "definition": "The tendency for clinicians to view their own gaming positively and their clients' gaming as a problem.",
+   "context": "Described in a 2026 study of mental health professionals. See Module 1."
+  },
+  {
+   "term": "Serious games",
+   "definition": "Games designed for a purpose beyond entertainment, such as education or treatment.",
+   "context": "This course focuses on commercial games clients already play, with serious games as a point of comparison."
+  },
+  {
+   "term": "Transfer",
+   "definition": "Carrying a skill practiced in one setting, such as a game, into another setting where it's needed.",
+   "context": "Transfer is the therapeutic work in game-informed therapy. See Module 1."
+  },
+  {
+   "term": "Waitlist control",
+   "definition": "A comparison group that receives no intervention during the study and is offered it afterward.",
+   "context": "Tends to make interventions look more effective than an active comparison would. See Module 2."
+  }
+ ]
+}

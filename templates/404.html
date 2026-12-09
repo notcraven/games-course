@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Page not found · {{ site.title }}{% endblock %}
+{% block body %}
+<main id="main" class="reading">
+  <header class="page-head">
+    <p class="kicker">Error 404</p>
+    <h1>This page isn’t here</h1>
+    <p class="lede">The link may be old, or the address may have a typo. Your saved progress is fine; it lives in your browser.</p>
+  </header>
+  <form class="search-form card" role="search" action="{{ root }}search.html" method="get">
+    <label for="nf-q">Search the course for what you were looking for</label>
+    <div class="search-row">
+      <input id="nf-q" name="q" type="search" autocomplete="off">
+      <button class="btn btn-primary" type="submit">Search</button>
+    </div>
+  </form>
+  <ul class="nf-links">
+    <li><a href="{{ root }}index.html#curriculum">All modules</a></li>
+    <li><a href="{{ root }}progress.html">My progress</a></li>
+    <li><a href="{{ root }}glossary.html">Glossary</a></li>
+    <li><a href="{{ root }}index.html">Home page</a></li>
+  </ul>
+</main>
+{% endblock %}

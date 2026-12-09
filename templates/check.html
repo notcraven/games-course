@@ -1,0 +1,29 @@
+{% extends "module_base.html" %}
+{% block main %}
+<header class="page-head">
+  <p class="kicker">Module {{ m.number }} · Knowledge check</p>
+  <h1>Knowledge check</h1>
+  <p class="lede">{{ data.quiz.intro }}</p>
+</header>
+
+<form class="quiz" data-quiz data-pass="{{ data.quiz.pass }}" data-key="{{ mkey }}/check">
+  {% for q in data.quiz.questions %}
+  {% set qi = loop.index %}
+  <fieldset class="card qz" data-qz>
+    <legend><span class="qz-n">{{ qi }}.</span> {{ q.prompt }}</legend>
+    {% for o in q.options %}
+    <label class="opt">
+      <input type="radio" name="q{{ qi }}" value="{{ loop.index0 }}" {% if o.correct %}data-correct{% endif %}>
+      <span>{{ o.text }}</span>
+    </label>
+    {% endfor %}
+    <p class="fb qz-ex" hidden><strong data-verdict></strong> {{ q.explanation }}</p>
+  </fieldset>
+  {% endfor %}
+  <div class="quiz-foot">
+    <button class="btn btn-primary" type="submit">Submit answers</button>
+    <button class="btn btn-ghost" type="reset" data-retake hidden>Retake</button>
+  </div>
+  <div class="quiz-result" aria-live="polite" tabindex="-1"></div>
+</form>
+{% endblock %}

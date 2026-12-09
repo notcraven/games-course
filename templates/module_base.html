@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}{{ step.title }} · Module {{ m.number }} · {{ site.title }}{% endblock %}
+{% block body %}
+<div class="mod-shell part-{{ m.part.number }}" data-module="{{ mkey }}">
+  <aside class="mod-nav" aria-label="Module {{ m.number }} contents">
+    <details class="mod-nav-d" open>
+      <summary><span class="mod-nav-k">Module {{ m.number }}</span> <span class="mod-nav-t">{{ m.title }}</span></summary>
+      <ol class="steps">
+        {% for s in steps %}
+        <li class="step step-{{ s.kind }}" data-step="{{ mkey }}/{{ s.slug }}">
+          <a href="{{ s.slug }}.html" {% if s.slug == step.slug %}aria-current="page"{% endif %}>
+            <span class="step-dot" aria-hidden="true"></span>
+            <span class="step-t">{% if s.kind == 'lesson' %}<span class="step-n">{{ m.number }}.{{ s.n }}</span> {% endif %}{{ s.title }}</span>
+            <span class="vh step-done-label">(completed)</span><span class="vh step-started-label">(in progress)</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ol>
+    </details>
+  </aside>
+  <main id="main" class="mod-main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="{{ root }}index.html#curriculum">Part {{ m.part.number }}: {{ m.part.title }}</a> <span aria-hidden="true">›</span>
+      {% if step.kind == 'overview' %}<span>Module {{ m.number }}</span>{% else %}<a href="index.html">Module {{ m.number }}</a> <span aria-hidden="true">›</span> <span>{{ step.title }}</span>{% endif %}
+    </nav>
+    {% block main %}{% endblock %}
+    <nav class="pager" aria-label="Module pages">
+      {% if step.prev %}<a class="pager-prev" href="{{ step.prev.slug }}.html"><span class="pager-l">Previous</span>{{ step.prev.title }}</a>{% else %}<span></span>{% endif %}
+      {% if step.next %}<a class="pager-next" href="{{ step.next.slug }}.html"><span class="pager-l">Next</span>{{ step.next.title }}</a>{% endif %}
+    </nav>
+  </main>
+</div>
+{% endblock %}

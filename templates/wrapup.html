@@ -1,0 +1,63 @@
+{% extends "module_base.html" %}
+{% block main %}
+<header class="page-head">
+  <p class="kicker">Module {{ m.number }} · Wrap up</p>
+  <h1>Reflect and wrap up</h1>
+</header>
+
+<section class="card takeaways" aria-labelledby="tk-h">
+  <h2 id="tk-h">Key takeaways</h2>
+  <ul>
+    {% for t in data.takeaways %}<li>{{ t }}</li>{% endfor %}
+  </ul>
+</section>
+
+<div class="reflect" data-reflect="{{ mkey }}">
+{% if data.case_return %}
+<section class="case-return" aria-labelledby="cr-h">
+  <h2 id="cr-h">Back to the opening case</h2>
+  <p>{{ data.case_return.intro }}</p>
+  <details class="case-reread">
+    <summary>Reread the opening case</summary>
+    <div class="vignette-body">{{ data.opening | md | safe }}</div>
+  </details>
+  {% for cq in data.case_return.questions %}
+  <div class="rq">
+    <label for="cq{{ loop.index }}"><span class="rq-n">{{ "ABC"[loop.index0] }}</span> {{ cq }}</label>
+    <textarea id="cq{{ loop.index }}" rows="4" data-note="case{{ loop.index }}" data-q="Opening case: {{ cq }}"></textarea>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+<section aria-labelledby="rf-h">
+  <h2 id="rf-h">Reflection questions</h2>
+  <p class="muted">{{ data.reflection.intro }}</p>
+  {% for rq in data.reflection.questions %}
+  <div class="rq">
+    <label for="rq{{ loop.index }}"><span class="rq-n">{{ loop.index }}</span> {{ rq }}</label>
+    <textarea id="rq{{ loop.index }}" rows="4" data-note="{{ loop.index }}" data-q="{{ rq }}"></textarea>
+  </div>
+  {% endfor %}
+  <div class="rq-tools">
+    <button class="btn btn-small" type="button" data-notes-copy>Copy my notes</button>
+    <button class="btn btn-small btn-ghost" type="button" data-notes-download>Download as text</button>
+    <button class="btn btn-small btn-ghost" type="button" data-notes-clear>Clear notes</button>
+    <p class="rq-status" aria-live="polite"></p>
+  </div>
+</section>
+</div>
+
+<section class="closing prose" aria-label="Looking ahead">
+  {{ closing_html | safe }}
+</section>
+
+<div class="complete-row">
+  <button class="btn btn-primary" type="button" data-complete="{{ mkey }}/wrap-up">Mark wrap-up complete</button>
+  <p class="complete-msg" aria-live="polite"></p>
+</div>
+
+<details class="refs">
+  <summary>References for this module</summary>
+  <div class="prose refs-list">{{ refs_html | safe }}</div>
+</details>
+{% endblock %}

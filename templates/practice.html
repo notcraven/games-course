@@ -1,0 +1,40 @@
+{% extends "module_base.html" %}
+{% block main %}
+<header class="page-head">
+  <p class="kicker">Module {{ m.number }} · Practice</p>
+  <h1>Practice scenarios</h1>
+  <p class="lede">{{ data.practice.intro }}</p>
+</header>
+
+{% for sc in data.practice.scenarios %}
+{% set si = loop.index %}
+<section class="scenario card" aria-labelledby="sc{{ si }}-h" data-scenario>
+  <p class="sc-k">Scenario {{ si }} of {{ data.practice.scenarios|length }}</p>
+  <h2 id="sc{{ si }}-h">{{ sc.title }}</h2>
+  <p class="sc-setup">{{ sc.setup }}</p>
+  <form class="question" data-question data-practice>
+    <fieldset>
+      <legend>What would you say or do next?</legend>
+      {% for o in sc.options %}
+      <label class="opt">
+        <input type="radio" name="sc{{ si }}" value="{{ loop.index0 }}" {% if o.best %}data-correct{% endif %}>
+        <span>{{ o.text }}</span>
+      </label>
+      {% endfor %}
+    </fieldset>
+    <button class="btn btn-small" type="submit">See feedback</button>
+    <div class="fb-wrap" aria-live="polite">
+      {% for o in sc.options %}
+      <p class="fb {% if o.best %}fb-right{% else %}fb-wrong{% endif %}" data-fb="{{ loop.index0 }}" hidden><strong>{% if o.best %}Strongest response.{% else %}Consider this.{% endif %}</strong> {{ o.feedback }}</p>
+      {% endfor %}
+    </div>
+    <button class="linkish" type="button" data-show-all hidden>Show feedback for every option</button>
+  </form>
+</section>
+{% endfor %}
+
+<div class="complete-row">
+  <button class="btn btn-primary" type="button" data-complete="{{ mkey }}/practice">Mark practice complete</button>
+  <p class="complete-msg" aria-live="polite"></p>
+</div>
+{% endblock %}

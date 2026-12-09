@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}{{ site.title }}: evidence-based skills through video games{% endblock %}
+{% block head_extra %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course",
+ "name":"Game World Therapy: Evidence-Based Skills Through the Games Your Clients Already Play",
+ "description":"{{ description }}",
+ "url":"{{ page_url }}","inLanguage":"en","isAccessibleForFree":true,
+ "educationalLevel":"Professional",
+ "audience":{"@type":"EducationalAudience","educationalRole":"Mental health clinicians"},
+ "author":{"@type":"Person","name":"Cort Craven"},
+ "provider":{"@type":"Organization","name":"Creative Mode Counseling","url":"https://creativemodecounseling.com/"},
+ "offers":{"@type":"Offer","price":0,"priceCurrency":"USD","category":"Free"},
+ "hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online","courseWorkload":"Self-paced, 21 modules"}}
+</script>
+{% endblock %}
+{% block body %}
+<main id="main">
+<section class="hero">
+  <div class="hero-in">
+    <div class="hero-text">
+      <p class="kicker">A free learning resource for therapists</p>
+      <h1>{{ site.title }}</h1>
+      <p class="lede">How to deliver evidence-based interventions and skills through the video games your clients already play, in 21 self-paced modules.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="modules/01/index.html" data-resume>Start Module 1</a>
+        <a class="btn btn-ghost" href="glossary.html">Glossary</a>
+      </div>
+      <p class="hero-resume" data-resume-note hidden></p>
+    </div>
+    <div class="hero-pic">{{ hero | safe }}</div>
+  </div>
+</section>
+
+<section class="band how">
+  <div class="wrap">
+    <h2>How each module works</h2>
+    <ol class="how-steps">
+      <li><h3>Read</h3><p>Short lessons, each followed by a quick check of what you just learned.</p></li>
+      <li><h3>Practice</h3><p>Session moments with choices to make. Feedback explains what each response communicates.</p></li>
+      <li><h3>Check</h3><p>A ten-question knowledge check. Score 80% to mark the module complete.</p></li>
+      <li><h3>Reflect</h3><p>Reflection questions with private notes you can copy or download.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band curriculum" id="curriculum" aria-labelledby="curr-h">
+  <div class="wrap">
+    <h2 id="curr-h">Curriculum</h2>
+    <p class="muted">Start with Part One. Later parts assume the foundation it builds. Modules marked “In development” are being built now.</p>
+    {% for part in parts %}
+    <div class="part part-{{ part.number }}">
+      <div class="part-head">
+        <p class="part-num">Part {{ part.number }}</p>
+        <h3>{% if part.has_intro %}<a href="parts/part-{{ part.number }}.html">{{ part.title }}</a>{% else %}{{ part.title }}{% endif %}</h3>
+        <p>{{ part.blurb }}</p>
+      </div>
+      <ul class="mod-list">
+        {% for m in part.modules %}
+        <li class="mod {% if m.live %}is-live{% else %}is-soon{% endif %}">
+          <a href="modules/{{ m.slug }}/index.html">
+            <span class="mod-n">{{ m.number }}</span>
+            <span class="mod-t"><span class="mod-title">{{ m.title }}</span><span class="mod-sub">{{ m.subtitle }}</span></span>
+            {% if m.live %}<span class="mod-prog" data-progress="{{ m.slug }}" aria-hidden="true"><span></span></span>{% else %}<span class="tag">In development</span>{% endif %}
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="band glossary-band" aria-labelledby="tools-h">
+  <div class="wrap">
+    <h2 id="tools-h">Tools and references</h2>
+    <p class="tools-intro">Keep these open while you work. More tools, like a gaming history intake guide and a companion guide template, are planned.</p>
+    <div class="tools-grid">
+      <div class="tool">
+        <h3>Glossary</h3>
+        <p>Key terms for game-informed therapy, with definitions and clinical context. Searchable, with links to the modules that cover each term. It grows as modules are added.</p>
+        <p><a class="btn btn-ghost" href="glossary.html">Open the glossary</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+{% endblock %}

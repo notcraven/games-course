@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Search · {{ site.title }}{% endblock %}
+{% block body %}
+<main id="main" class="reading" data-search>
+  <header class="page-head">
+    <h1>Search the course</h1>
+    <p class="lede">Search every lesson, module page, and the glossary.</p>
+  </header>
+  <form class="search-form" role="search" action="search.html" method="get" data-search-form>
+    <label for="sq">Search for</label>
+    <div class="search-row">
+      <input id="sq" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Try “binding” or “surgery letter”">
+      <button class="btn btn-primary" type="submit">Search</button>
+    </div>
+  </form>
+  <p class="search-status" aria-live="polite" data-search-status></p>
+  <ol class="search-results" data-search-results></ol>
+  <noscript><p>Search needs JavaScript. You can browse every module from the <a href="index.html#curriculum">home page</a>.</p></noscript>
+</main>
+<script src="{{ root }}assets/js/search.js" defer></script>
+{% endblock %}

@@ -1,0 +1,49 @@
+# Curriculum map. One entry per module; "live: true" once the module folder is built.
+site:
+  title: Game World Therapy
+  subtitle: Evidence-based skills through the games your clients already play
+  author: Cort Craven
+  year: 2026
+
+parts:
+  - number: 1
+    title: Foundations
+    blurb: Why games belong in the room, what the evidence supports, the ethics, and how to ask about gaming.
+    modules:
+      - {number: 1, title: Why Games Belong in the Therapy Room, subtitle: "Your clients already have a save file. This module teaches you how to open it.", live: true}
+      - {number: 2, title: "What the Evidence Does and Doesn't Support", subtitle: "Established, emerging, and practice-based", live: true}
+      - {number: 3, title: "Ethics, Competence, and Boundaries", subtitle: "Screenshots, clips, and the question of playing in session"}
+      - {number: 4, title: The Gaming History Interview, subtitle: "What the save file knows"}
+  - number: 2
+    title: Reading the Game
+    blurb: Game mechanics as shared language, and playstyle as clinical information.
+    modules:
+      - {number: 5, title: Mechanics as Metaphor, subtitle: "Save points, stamina bars, and fog of war"}
+      - {number: 6, title: Playstyle as Clinical Data, subtitle: "The class you choose and the approval you chase"}
+  - number: 3
+    title: Interventions by Modality
+    blurb: Established skills delivered through game examples, each labeled by evidence level.
+    modules:
+      - {number: 7, title: CBT Through Play, subtitle: "Respawning as feedback"}
+      - {number: 8, title: "Distress Tolerance and Resourcing", subtitle: "Flasks, summons, and getting unstuck"}
+      - {number: 9, title: Behavioral Activation, subtitle: "Side quests for real life"}
+      - {number: 10, title: "Mindfulness and Interoception", subtitle: "Small jobs and other senses"}
+      - {number: 11, title: "Narrative Therapy and Moral Agency", subtitle: "Who you become"}
+      - {number: 12, title: "Values and Boundaries", subtitle: "The clock doesn't care if you're nice"}
+      - {number: 13, title: "Attachment and Relational Patterns", subtitle: "What the approval meter mirrors"}
+      - {number: 14, title: Grief and Loss, subtitle: "The person who made us possible"}
+      - {number: 15, title: "Parts and Inner Child Work", subtitle: "Making a vague concept concrete"}
+  - number: 4
+    title: Populations
+    blurb: Adapting game-informed work for neurodivergent clients, identity work, and trauma.
+    modules:
+      - {number: 16, title: Neurodivergent Clients, subtitle: "Why games speak their language"}
+      - {number: 17, title: Gender and Identity, subtitle: "Becoming real"}
+      - {number: 18, title: Trauma-Informed Game Choices, subtitle: "You can't save everyone"}
+  - number: 5
+    title: The Clinician's Toolkit
+    blurb: Building your own companion guides, documenting the work, and knowing when gaming is the concern.
+    modules:
+      - {number: 19, title: Writing Your Own Companion Guide, subtitle: "A template for any game"}
+      - {number: 20, title: Documenting Game-Informed Interventions, subtitle: "Clinical language for game-based work"}
+      - {number: 21, title: When Gaming Is the Clinical Concern, subtitle: "From comfort to avoidance"}

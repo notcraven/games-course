@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#131117">
+<title>{% block title %}{{ site.title }}{% endblock %}</title>
+<link rel="icon" href="{{ root }}favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ root }}assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="{{ root }}assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="{{ root }}assets/img/apple-touch-icon.png">
+{% set desc = (description or (site.subtitle ~ ". A free, self-paced course for therapists created by " ~ site.author ~ "."))|striptags %}
+<meta name="description" content="{{ desc }}">
+{% if noindex %}<meta name="robots" content="noindex, follow">{% else %}<link rel="canonical" href="{{ page_url }}">{% endif %}
+<meta property="og:type" content="{{ 'website' if page_id == 'home' else 'article' }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ self.title()|striptags|trim }}">
+<meta property="og:description" content="{{ desc }}">
+<meta property="og:url" content="{{ page_url }}">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+{% block head_extra %}{% endblock %}
+<link rel="preload" href="{{ root }}assets/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ root }}assets/css/site.css">
+<script>try{var r=JSON.parse(localStorage.getItem("ba-reading")||"{}"),h=document.documentElement;for(var k in r)h.setAttribute("data-rs-"+k,r[k]);}catch(e){}</script>
+</head>
+<body class="page-{{ page_id }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+<div class="homebar"><div class="homebar-in">
+  <a class="homebar-back" href="https://creativemodecounseling.com/"><span aria-hidden="true">←</span> Creative Mode Counseling</a>
+  <a class="quick-exit" href="https://weather.com/" rel="noreferrer" data-quick-exit aria-describedby="qe-help">Quick exit<span class="vh">: leave this site now</span></a>
+</div></div>
+  <div class="topbar-in">
+    <a class="brand" href="{{ root }}index.html"><img class="brand-logo" src="{{ root }}assets/img/logo-48.png" srcset="{{ root }}assets/img/logo-96.png 2x, {{ root }}assets/img/logo-144.png 3x" width="44" height="44" alt=""><span class="brand-text"><span class="brand-name">{{ site.title }}</span><span class="brand-sub">a course from Creative Mode Counseling</span></span></a>
+    <nav aria-label="Site">
+      <ul>
+        <li><a href="{{ root }}index.html#curriculum" {% if page_id == 'modules' %}aria-current="page"{% endif %}>Modules</a></li>
+        <li><a href="{{ root }}glossary.html" {% if page_id == 'glossary' %}aria-current="page"{% endif %}>Glossary</a></li>
+        <li><a href="{{ root }}search.html" {% if page_id == 'search' %}aria-current="page"{% endif %}>Search</a></li>
+        <li><a href="{{ root }}progress.html" {% if page_id == 'progress' %}aria-current="page"{% endif %}>My progress</a></li>
+        <li class="nav-theme"><button type="button" class="theme-btn" data-theme-toggle hidden><svg class="ico-moon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ico-sun" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span class="vh" data-theme-label>Light mode</span></button></li>
+      </ul>
+    </nav>
+    <div class="rs">
+      <button type="button" class="rs-btn" aria-expanded="false" aria-controls="rs-panel" data-rs-toggle hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle cx="16" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        Reading settings
+      </button>
+      <div class="rs-panel" id="rs-panel" role="region" aria-label="Reading settings" hidden>
+        <fieldset>
+          <legend>Text size</legend>
+          <div class="rs-opts">
+            <label><input type="radio" name="rs-size" value="md" checked> Default</label>
+            <label><input type="radio" name="rs-size" value="lg"> Large</label>
+            <label><input type="radio" name="rs-size" value="xl"> Larger</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Line spacing</legend>
+          <div class="rs-opts">
+            <label><input type="radio" name="rs-spacing" value="md" checked> Default</label>
+            <label><input type="radio" name="rs-spacing" value="lg"> Relaxed</label>
+            <label><input type="radio" name="rs-spacing" value="xl"> Loose</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Line width</legend>
+          <div class="rs-opts">
+            <label><input type="radio" name="rs-width" value="sm"> Narrow</label>
+            <label><input type="radio" name="rs-width" value="md" checked> Default</label>
+            <label><input type="radio" name="rs-width" value="lg"> Wide</label>
+          </div>
+        </fieldset>
+        <label class="rs-switch"><input type="checkbox" name="rs-focus"> <span><strong>Focus mode</strong><br>Dims everything except the paragraph you’re reading</span></label>
+        <div class="rs-foot">
+          <button type="button" class="linkish" data-rs-reset>Reset to defaults</button>
+          <button type="button" class="btn btn-small" data-rs-close>Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+{% block body %}{% endblock %}
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="foot-logo" href="https://creativemodecounseling.com/">
+        <img src="{{ root }}assets/img/creative-mode-240.webp" srcset="{{ root }}assets/img/creative-mode-240.webp 1x, {{ root }}assets/img/creative-mode-480.webp 2x" width="240" height="160" loading="lazy" decoding="async" alt="Creative Mode Counseling">
+      </a>
+      <p><strong>{{ site.title }}</strong>: {{ site.subtitle }}. Created by {{ site.author }}, {{ site.year }}, as part of <a href="https://creativemodecounseling.com/">Creative Mode Counseling</a>.</p>
+    </div>
+    {% set fb_body = "Page: " ~ page_url ~ "\n\nWhat I noticed (an error, a broken link, an accessibility barrier, or a suggestion):\n\n" %}
+    <p class="foot-links"><a data-feedback="{{ page_url }}" href="mailto:cort@creativemodecounseling.com?subject={{ ('Feedback: ' ~ site.title)|urlencode }}&amp;body={{ fb_body|urlencode }}">Send feedback or report a problem</a> <span aria-hidden="true">·</span> <a href="{{ root }}accessibility.html">Accessibility statement</a></p>
+    <p>© {{ site.year }} Cort Craven. All rights reserved. You’re welcome to read the course and take its checks for your own learning. Copying, republishing, adapting, translating, or using any part of the course in your own trainings or materials requires written permission. To ask, email <a href="mailto:cort@creativemodecounseling.com">cort@creativemodecounseling.com</a>.</p>
+    <p>An educational resource for mental health professionals. It does not replace clinical supervision or consultation, and completing modules does not award continuing education credit.</p>
+    <p id="qe-help"><strong>Quick exit</strong> (top right, or press Esc twice) leaves this site at once and opens a weather site. It doesn’t erase your browser history or the progress saved in this browser. For more privacy, use a private or incognito window.</p>
+    <p>Your progress and notes are saved only in this browser. Nothing is collected or sent anywhere. To move them to another device, <a href="{{ root }}progress.html">save your progress to a file</a>.</p>
+  </div>
+</footer>
+<script src="{{ root }}assets/js/curriculum.js"></script>
+<script src="{{ root }}assets/js/audio-index.js"></script>
+<script src="{{ root }}assets/js/site.js"></script>
+</body>
+</html>

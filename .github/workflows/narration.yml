@@ -1,0 +1,53 @@
+name: Generate narration
+
+# Creates Heart-voice audio (Kokoro, open source) for any paragraph that doesn't have it yet,
+# commits it to assets/audio, and lets "Build and deploy site" publish it.
+# Runs after content changes and can be started by hand from the Actions tab.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "templates/**"
+      - "build.py"
+      - "tools/narration.py"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: narration
+  cancel-in-progress: false
+
+jobs:
+  narrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt kokoro-onnx soundfile
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/kokoro
+          key: kokoro-v1.0
+      - run: python build.py
+      - run: python tools/make_audio.py --budget-minutes 300 --prune
+      - name: Commit new audio
+        run: |
+          git config user.name "narration-bot"
+          git config user.email "narration-bot@users.noreply.github.com"
+          git add -A assets/audio
+          if git diff --cached --quiet; then echo "No new audio"; exit 0; fi
+          git commit -m "Narration: add audio for $(git diff --cached --name-only --diff-filter=A | wc -l) paragraphs"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: Continue if there's more to do
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(cat .narration-remaining 2>/dev/null || echo 0)" != "0" ]; then gh workflow run narration.yml --ref main; fi

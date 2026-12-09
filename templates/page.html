@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}{{ title }} · {{ site.title }}{% endblock %}
+{% block body %}
+<main id="main" class="reading">
+  <header class="page-head">
+    {% if kicker %}<p class="kicker">{{ kicker }}</p>{% endif %}
+    <h1>{{ title }}</h1>
+  </header>
+  <div class="listen-row">
+  {% include "_listen.html" %}
+  </div>
+  <article class="prose" data-listen-read>
+    {{ body | safe }}
+  </article>
+  {% if next_link %}
+  <nav class="pager" aria-label="Next">
+    <a class="pager-next" href="{{ next_link.href }}"><span class="pager-l">Next</span>{{ next_link.label }}</a>
+  </nav>
+  {% endif %}
+</main>
+{% endblock %}

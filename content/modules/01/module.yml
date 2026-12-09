@@ -1,0 +1,243 @@
+number: 1
+part: 1
+title: Why Games Belong in the Therapy Room
+subtitle: Your clients already have a save file. This module teaches you how to open it.
+time: About 40 to 60 minutes (10 to 15 reading, 30 to 45 practice and reflection)
+
+objectives:
+  - Describe how common gaming is among U.S. adults, using current industry data and its limits.
+  - Summarize what large-scale research shows about time spent gaming and well-being.
+  - Explain the skills-transfer framing that underlies game-informed therapy.
+  - Identify your own assumptions about gaming and how they could shape your responses to clients.
+  - Distinguish game-informed therapy from playing games in session and from treating gaming disorder.
+  - Respond to a client's mention of gaming in a way that invites more information.
+
+opening: |
+  Theo is thirty-eight and came to therapy after a layoff. He describes himself as someone who "can't stick with anything." He's started and dropped three job-search plans, a running app, and a budget spreadsheet. His therapist, Lena, has been working on small, structured goals, and they keep falling apart by midweek.
+
+  In session six, Theo apologizes for being tired. "I was up too late trying to beat this one boss in Elden Ring. I've died on him something like forty times." He laughs, then catches himself. "Which is probably part of the problem, right?"
+
+  Lena has a choice. She can agree that the late night is part of the problem and steer back to the goals. Or she can notice what Theo just told her: a man who says he can't stick with anything has tried the same hard thing forty times, and he's planning to try again tonight.
+
+lessons:
+  - slug: lesson-1
+    title: Your clients already play
+    summary: How common gaming is among adults, the limits of industry data, and why clients leave it out.
+    check:
+      prompt: A client has never mentioned gaming in six sessions. What's the most likely explanation?
+      options:
+        - text: You don't know yet, because you haven't asked
+          feedback: Most adults play something, and many expect a therapist to disapprove. Silence tells you very little until you ask directly.
+          correct: true
+        - text: They don't play games
+          feedback: Maybe, but about two-thirds of Americans play weekly. You can't tell without asking.
+        - text: Gaming isn't relevant to their concerns
+          feedback: You can't judge relevance before you know what they play and what it does for them.
+  - slug: lesson-2
+    title: What games already ask of players
+    summary: The skills games demand, and the bridge from the skill in the game to the same skill in daily life.
+    check:
+      prompt: A client describes retrying a hard level dozens of times without quitting. What's the most useful clinical frame?
+      options:
+        - text: A demonstrated capacity for persistence that can be named and transferred
+          feedback: Persistence after repeated failure is a skill. Start by naming it. You may still want to keep an eye on it if other signs of problematic play show up.
+          correct: true
+        - text: Evidence of compulsive play to monitor
+          feedback: Repeated attempts alone aren't a warning sign. Look at function and cost before reaching for concern.
+        - text: An irrelevant detail to redirect away from
+          feedback: Redirecting skips the clearest evidence you have that the client can persist.
+  - slug: lesson-3
+    title: What the research says, briefly
+    summary: Large play-log studies on hours and well-being, the small intervention literature, and the course's evidence labels.
+    check:
+      prompt: According to large play-log studies, which factor best predicts a gamer's well-being?
+      options:
+        - text: How the player experiences their play and how it fits their life
+          feedback: Motivation and gaming life fit predicted well-being in these studies.
+          correct: true
+        - text: Total hours played per week
+          feedback: Hours played had little to no relationship with well-being.
+        - text: The genre of game played
+          feedback: These studies didn't find genre to be the deciding factor.
+  - slug: lesson-4
+    title: The lens you bring
+    summary: How clinicians' attitudes toward gaming vary, the self-client asymmetry, and two paths from gaming to problems.
+    check:
+      prompt: What did the 2026 Finnish study find about therapists who play games themselves?
+      options:
+        - text: They tend to view their own play as recreation and their clients' play as a problem
+          feedback: Personal experience with games didn't prevent a more negative view of clients' gaming. Everyone brings a lens, gamers included.
+          correct: true
+        - text: They view all gaming more positively than non-gamers do
+          feedback: Their positive view applied to their own play more than to clients'.
+        - text: They avoid discussing gaming with clients
+          feedback: The study described how they framed clients' gaming, often as a problem.
+  - slug: lesson-5
+    title: What game-informed therapy includes, and where it stops
+    summary: Assessment, shared language, and transfer; why you don't need to play in session; and how to tell when gaming has become a problem.
+    check:
+      prompt: Which question best helps distinguish healthy play from problematic play?
+      options:
+        - text: “What is gaming doing for you right now, and what is it costing you?”
+          feedback: Function and cost tell you more than hours.
+          correct: true
+        - text: “How many hours a day do you play?”
+          feedback: Hours alone don't tell you whether there's a problem.
+        - text: “Do you think you're addicted?”
+          feedback: A label like “addicted” tends to produce defensiveness or a quick yes or no.
+
+practice:
+  intro: Each scenario shows a client statement and three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: The apology
+      setup: Dana, 29, is describing a hard week. She stops partway through and says, “Sorry, this is going to sound dumb. The only part of the week that felt okay was playing Stardew Valley. It's just a farming game.”
+      options:
+        - text: “It doesn't sound dumb. Let's get back to what happened at work, though.”
+          feedback: You reassure her, then move on. She learns it's safe to mention the game, and that it isn't worth talking about. You lose the one part of the week that felt okay, which is useful information about what regulates her.
+        - text: “You don't need to apologize. What made that part of the week feel okay?”
+          feedback: You remove the apology and invite her to describe what the game gives her. Her answer (routine, predictability, small wins, quiet) points toward what she needs more of elsewhere.
+          best: true
+        - text: “Games can be a good escape. Do you think you might be using it to avoid things?”
+          feedback: You confirm her worry that the game is something to explain away. Avoidance may be worth exploring later, after you know what the game does for her.
+    - title: The number
+      setup: Marcus, 34, mentions he played Elden Ring “probably six hours last night.” His partner keeps telling him it's too much.
+      options:
+        - text: “Six hours is a lot. How do you think that's affecting your relationship?”
+          feedback: You join the partner's position before you understand his. Marcus may defend the game and stop talking about it. Hours alone don't tell you whether there's a problem.
+        - text: “Tell me about last night. What was going on before you started, and how did you feel when you stopped?”
+          feedback: You ask about function and context. If he played to wind down after a calm day, that differs from playing to avoid a fight. You can address the partner's concern once you know which it was.
+          best: true
+        - text: “I've heard that game is really hard. Are you good at it?”
+          feedback: You show interest, which builds rapport. You also skip the concern he raised. It's a good follow-up question, just not the first one.
+    - title: The game you don't know
+      setup: Jordan, 41, says, “I've been playing a lot of Hades. I keep dying in the same spot, but I keep going back.” You've never heard of the game.
+      options:
+        - text: Nod and say, “That sounds frustrating.”
+          feedback: You stay safe, and you also miss what Jordan offered. The part worth exploring is “but I keep going back.”
+        - text: “I don't know that one. What happens when you die, and what makes you go back?”
+          feedback: Saying you don't know the game puts Jordan in the expert role, which many clients enjoy. Asking what happens after a death and what pulls them back gets at the meaning without you needing game knowledge.
+          best: true
+        - text: “I'll look it up before next session so I can understand.”
+          feedback: Learning the game can help later. Right now it stalls the conversation, and it makes your understanding depend on research instead of on what Jordan's telling you.
+    - title: Comfort or avoidance
+      setup: Priya, 26, has been looking for work for four months. She says, “I sit down to do applications and somehow end up playing Final Fantasy XIV for the whole afternoon.”
+      options:
+        - text: “It sounds like gaming is getting in the way. Would it help to set a limit?”
+          feedback: A limit may help eventually. Proposing it first treats the game as the problem before you know what the job search feels like for her.
+        - text: “What happens right before you switch over? What does the game give you that the applications don't?”
+          feedback: You look for the moment of avoidance and what it protects her from (rejection, uncertainty, feeling stuck). You also learn what the game supplies, such as progress, community, or competence, which can guide how you structure the job search.
+          best: true
+        - text: “Everyone needs a break. Try not to be too hard on yourself.”
+          feedback: Self-compassion matters. Offering it this early can also close off a pattern that's costing her something she wants.
+    - title: The skeptical colleague
+      setup: In peer consultation, you mention asking a client about her favorite game. A colleague says, “Isn't that just indulging avoidance?”
+      options:
+        - text: “Maybe. I'll stop bringing it up.”
+          feedback: You drop a source of clinical information without weighing the concern. Avoidance is a real question, and it's answered by looking at function.
+        - text: “Large play-log studies find hours played don't predict well-being. I'm asking what the game does for her and what it costs, the same way I'd look at any coping strategy.”
+          feedback: You name the evidence briefly and describe a functional assessment your colleague will recognize. That keeps the conversation clinical.
+          best: true
+        - text: “Games are good for people. The research proves it.”
+          feedback: That overstates the evidence. Most of the research shows hours don't predict harm, and a few targeted uses have controlled support.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: According to the ESA's 2026 survey, about what share of Americans ages 5 to 90 play video games at least an hour a week?
+      options:
+        - {text: Two-thirds, correct: true}
+        - {text: One-third}
+        - {text: One-half}
+        - {text: Nine in ten}
+      explanation: The 2026 survey reported 67%, about 212.3 million people.
+    - prompt: Why should clinicians interpret ESA figures with some caution?
+      options:
+        - {text: The ESA is an industry trade group and defines play broadly, correct: true}
+        - {text: The surveys only include teenagers}
+        - {text: The data are more than ten years old}
+        - {text: The ESA only surveys console players}
+      explanation: The ESA represents the industry, and its definition of play includes brief casual games.
+    - prompt: What's the core framing of game-informed therapy in this course?
+      options:
+        - {text: Clients often practice skills in games that they can learn to use elsewhere, correct: true}
+        - {text: Games replace traditional therapy}
+        - {text: Clinicians should play games with every client}
+        - {text: Gaming should be reduced before therapy can begin}
+      explanation: The course frames games as a place where clients already practice skills, with therapy supporting transfer.
+    - prompt: In Vuorre and colleagues' 2022 study of 38,935 players, what was the relationship between time played and well-being?
+      options:
+        - {text: Little to no evidence of a causal connection, correct: true}
+        - {text: Strongly negative}
+        - {text: Strongly positive}
+        - {text: Negative only for players over 30}
+      explanation: The authors found little to no evidence of a causal connection, while motivations appeared to matter.
+    - prompt: In the 2025 Nintendo Switch study, which factor predicted well-being?
+      options:
+        - {text: Gaming life fit, correct: true}
+        - {text: Hours played}
+        - {text: Number of games owned}
+        - {text: Multiplayer versus single-player play}
+      explanation: Players' own sense of how gaming fit into their lives predicted well-being. Hours played didn't.
+    - prompt: In the Tetris trial by Iyadurai and colleagues, what did the intervention reduce?
+      options:
+        - {text: Intrusive memories in the following week, correct: true}
+        - {text: Depressive symptoms at one month}
+        - {text: All PTSD symptom clusters}
+        - {text: Time spent gaming}
+      explanation: Participants reported fewer intrusive memories over the following week. Effects didn't extend to other symptom clusters or to one month.
+    - prompt: What's the self-client attitude asymmetry?
+      options:
+        - {text: Therapists see their own gaming as recreation and their clients' gaming as a problem, correct: true}
+        - {text: Clients rate their gaming more negatively than therapists do}
+        - {text: Clients overestimate their play time}
+        - {text: Therapists who game refuse to discuss it}
+      explanation: Therapists described their own play positively and linked clients' play with problems.
+    - prompt: Which two pathways from gaming to problems did the 2026 Finnish study describe?
+      options:
+        - {text: "Connection to loneliness, and comfort to avoidance", correct: true}
+        - {text: "Fun to boredom, and skill to frustration"}
+        - {text: "Casual to competitive, and offline to online"}
+        - {text: "Solo to social, and short to long sessions"}
+      explanation: Both pathways describe a change in what play does for a person.
+    - prompt: Stevens and colleagues' 2021 meta-analysis estimated the global prevalence of gaming disorder at about what level in higher-quality studies?
+      options:
+        - {text: Under 2%, correct: true}
+        - {text: About 10%}
+        - {text: About 20%}
+        - {text: About 35%}
+      explanation: The pooled estimate was 3.05%, and 1.96% in higher-quality studies.
+    - prompt: A client mentions a game you've never heard of. What's the most useful first response?
+      options:
+        - {text: Say you don't know it and ask what the experience is like for them, correct: true}
+        - {text: Change the subject until you can research it}
+        - {text: Pretend to know it to protect rapport}
+        - {text: Ask how many hours they play it}
+      explanation: Admitting you don't know puts the client in the expert role and keeps the focus on their experience.
+
+case_return:
+  intro: Theo told Lena he's died on the same boss forty times. Return to that session.
+  questions:
+    - What could Lena ask about the boss fight to learn what keeps Theo going back?
+    - How might Lena use Theo's persistence in the game to rethink the goals that keep falling apart by midweek?
+    - What would Theo learn if Lena agreed that the late night was “part of the problem” and moved on?
+
+takeaways:
+  - Most adults play video games, and many leave it out of therapy unless you ask.
+  - Clients often show skills in games, like persistence and pacing, that they believe they lack.
+  - Hours played don't predict well-being. How play fits a client's life does.
+  - A few targeted uses of games have controlled evidence; most of this course pairs established skills with game examples.
+  - Everyone brings a lens to gaming, gamers included. Notice your first reaction and ask the next question.
+  - Gaming disorder is real and uncommon. Ask what the play does for the client and what it costs.
+
+closing: |
+  Your clients are already practicing skills in places you haven't looked. Game-informed therapy starts with asking about those places with curiosity, reading what the client's play shows you, and helping them carry what works there into the rest of their life. The next module looks more closely at the evidence, so you can match your confidence to what the research supports.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - What was your first reaction the last time a client mentioned gaming? Where do you think that reaction came from?
+    - Think of a client who describes themselves as lacking a skill (patience, planning, persistence). Where in their life might they already use it?
+    - If you play games, how do you describe your own play compared with how you describe clients' play? If you don't, what games or game culture do you know least about?
+    - What would you need to feel comfortable asking every new adult client about gaming at intake?
+    - How would you explain game-informed therapy to a skeptical colleague in two or three sentences?

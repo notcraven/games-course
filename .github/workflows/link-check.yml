@@ -1,0 +1,18 @@
+name: Check links
+# Run by hand (Actions → Check links → Run workflow). Builds the site and checks every
+# internal link and every outside URL; the report is in the run log.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python build.py
+      - run: python tools/checks/links.py --external

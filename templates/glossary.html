@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Glossary · {{ site.title }}{% endblock %}
+{% block body %}
+<main id="main" class="reading wide">
+  <header class="page-head">
+    <p class="kicker">Reference</p>
+    <h1>Glossary</h1>
+    <p class="lede">Terms, definitions, and clinical context for mental health professionals.</p>
+  </header>
+  <div class="gl-tools" role="search">
+    <label for="gl-q">Search terms and definitions</label>
+    <input id="gl-q" type="search" autocomplete="off" placeholder="Try “binding” or “minority stress”">
+    <p class="gl-count" aria-live="polite"><span data-gl-count>{{ gl.entries|length }}</span> terms</p>
+  </div>
+  <nav class="az" aria-label="Jump to letter">
+    {% for l in letters %}<a href="#letter-{{ l }}">{{ l }}</a>{% endfor %}
+  </nav>
+
+  <details class="refs gl-about">
+    <summary>About this glossary</summary>
+    <div class="prose gl-intro">
+    {% for p in intro_html %}<p>{{ p | safe }}</p>{% endfor %}
+    <div class="admonition note"><p class="admonition-title">A note on completeness</p><p>{{ note_html | safe }}</p></div>
+  </div>
+  </details>
+  <div class="gl">
+    {% for L, group in gl.entries|groupby('letter') %}
+    <section class="gl-group" aria-labelledby="letter-{{ L }}">
+      <h2 class="gl-letter" id="letter-{{ L }}">{{ L }}</h2>
+      <dl>
+        {% for e in group %}
+        <div class="gl-e" id="{{ e.id }}" data-gl>
+          <dt>{{ e.term }}</dt>
+          {% if e.see %}
+          <dd>See <a href="#{{ e.see_id }}">{{ e.see }}</a>.</dd>
+          {% else %}
+          <dd>
+            <p>{{ e.definition_html | safe }}</p>
+            {% if e.context_html %}<p class="gl-ctx"><span class="gl-ctx-l">Clinical context</span> {{ e.context_html | safe }}</p>{% endif %}
+          </dd>
+          {% endif %}
+        </div>
+        {% endfor %}
+      </dl>
+    </section>
+    {% endfor %}
+  </div>
+  <p class="gl-none" hidden>No terms match. If a client uses a term you don’t recognize, ask them what it means to them.</p>
+</main>
+{% endblock %}

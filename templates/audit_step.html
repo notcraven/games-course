@@ -1,0 +1,61 @@
+{% extends "module_base.html" %}
+{% import "_audit.html" as audit %}
+{% block main %}
+<header class="page-head">
+  <p class="kicker">Module {{ m.number }} · {{ data.audit.step_title or "Practice audit" }}</p>
+  <h1>{{ data.audit.title }}</h1>
+  <p class="lede">{{ data.audit.intro | mdi | safe }}</p>
+</header>
+
+{% if variants|length > 1 %}
+<fieldset class="card audit-version" data-audit-version>
+  <legend>Where do you see clients?</legend>
+  {% for v in variants %}
+  <label class="audit-opt"><input type="radio" name="audit-version" value="{{ v.key }}"{% if loop.first %} checked{% endif %}><span>{{ v.label }}</span></label>
+  {% endfor %}
+  <p class="muted">Each version saves its answers separately. If you see clients both in person and by video, complete the office version, then add the telehealth version’s Virtual Space items.</p>
+</fieldset>
+{% endif %}
+
+{% for v in variants %}
+<div class="audit" data-audit="{{ v.aid }}" data-audit-mode="condensed" data-audit-variant="{{ v.key }}"{% if not loop.first %} hidden{% endif %}>
+  <section class="card audit-how" aria-labelledby="{{ v.aid }}-key-h">
+    <h2 id="{{ v.aid }}-key-h">How to mark each item{% if variants|length > 1 %}: {{ v.label|lower }} version{% endif %}</h2>
+    {{ audit.status_key(full.statuses) }}
+    <p class="muted">Your answers save in this browser as you go, and each section keeps a running tally. Nothing is sent anywhere.</p>
+  </section>
+
+  {{ audit.domains(v.aid, v.domains, heading="h2", show_intro=false, numbered=false) }}
+
+  <section class="card audit-priorities" aria-labelledby="{{ v.aid }}-pri-h">
+    <h2 id="{{ v.aid }}-pri-h">{{ data.audit.priorities_title or "Your top three priorities" }}</h2>
+    <p>{{ data.audit.priorities_intro or "Pick the three changes that would matter most to your clients and that you can start soon." }}</p>
+    {% for i in range(1, 4) %}
+    <div class="audit-field">
+      <label for="{{ v.aid }}-pri{{ i }}">Priority {{ i }}</label>
+      <input type="text" id="{{ v.aid }}-pri{{ i }}" data-audit-field="priority{{ i }}" autocomplete="off">
+    </div>
+    {% endfor %}
+  </section>
+
+  {% if data.audit.full_link %}
+  <section class="card audit-next" aria-labelledby="{{ v.aid }}-full-h">
+    <h2 id="{{ v.aid }}-full-h">{{ data.audit.full_link.title }}</h2>
+    <p>{{ data.audit.full_link.text }} <a href="{{ data.audit.full_link.href }}">{{ data.audit.full_link.label }}</a>.</p>
+  </section>
+  {% elif data.audit.full_audit_link is not defined or data.audit.full_audit_link %}
+  <section class="card audit-next" aria-labelledby="{{ v.aid }}-full-h">
+    <h2 id="{{ v.aid }}-full-h">The full practice audit</h2>
+    <p>The <a href="{{ v.full_href }}">complete practice audit (Appendix C){% if variants|length > 1 %}, {{ v.label|lower }} version{% endif %}</a> covers 68 items across nine domains, including clinical practice, referrals, training, policies, and advocacy. It scores your results and builds an action plan you can print and share with your team.</p>
+  </section>
+  {% endif %}
+
+  {{ audit.tools("answers") }}
+</div>
+{% endfor %}
+
+<div class="complete-row">
+  <button class="btn btn-primary" type="button" data-complete="{{ mkey }}/audit">{{ data.audit.complete_label or "Mark audit complete" }}</button>
+  <p class="complete-msg" aria-live="polite"></p>
+</div>
+{% endblock %}

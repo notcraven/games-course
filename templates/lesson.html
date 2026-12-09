@@ -1,0 +1,61 @@
+{% extends "module_base.html" %}
+{% block main %}
+{% set total = les.screens|length %}
+<header class="page-head">
+  <p class="kicker">Lesson {{ m.number }}.{{ les.n }} · {{ les.minutes }} min · {{ total }} section{% if total > 1 %}s{% endif %}</p>
+  <h1>{{ les.title }}</h1>
+</header>
+
+<div class="lesson" data-lesson="{{ mkey }}/{{ les.slug }}" data-total="{{ total }}">
+  <div class="lesson-bar" data-lesson-bar hidden>
+    <div class="view-switch" role="group" aria-label="How to show this lesson">
+      <button type="button" class="vs-btn" data-view="step" aria-pressed="true">One section at a time</button>
+      <button type="button" class="vs-btn" data-view="all" aria-pressed="false">Whole lesson</button>
+    </div>
+    {% include "_listen.html" %}
+    <div class="step-meter" data-step-meter>
+      <p class="step-label" aria-live="polite" data-step-label>Section 1 of {{ total }}</p>
+      <div class="step-track" aria-hidden="true"><span data-step-fill></span></div>
+    </div>
+  </div>
+
+  <details class="toc" data-toc open>
+    <summary>Sections in this lesson <span class="toc-count">({{ total }})</span></summary>
+    <nav aria-label="Sections in this lesson">
+    <ol>
+      {% for s in les.screens %}
+      <li><a href="#s{{ s.n }}" data-goto="{{ s.n }}" data-title="{{ s.title | striptags }}"><span class="toc-n" aria-hidden="true">{{ s.n }}</span><span class="toc-t">{{ s.title | safe }}</span><span class="toc-min">{{ s.minutes }} min</span></a></li>
+      {% endfor %}
+    </ol>
+    </nav>
+  </details>
+
+  <article class="prose" data-lesson-body>
+    {% for s in les.screens %}
+    <section class="screen" id="s{{ s.n }}" data-screen="{{ s.n }}" tabindex="-1" aria-label="Section {{ s.n }} of {{ total }}">
+      {{ s.html | safe }}
+    </section>
+    {% endfor %}
+  </article>
+
+  <nav class="step-nav" data-step-nav aria-label="Section navigation" hidden>
+    <button type="button" class="btn btn-ghost" data-step-prev>Back</button>
+    <button type="button" class="btn btn-primary step-next" data-step-next>Next section</button>
+  </nav>
+
+  <div class="lesson-end" data-lesson-end>
+    {% if les.check %}
+    <section class="qcheck card" aria-labelledby="qc-h">
+      <h2 id="qc-h">Check your understanding</h2>
+      {% set q = les.check %}{% set qid = 'qc' %}
+      {% include "_question.html" %}
+    </section>
+    {% endif %}
+
+    <div class="complete-row">
+      <button class="btn btn-primary" type="button" data-complete="{{ mkey }}/{{ les.slug }}">Mark lesson complete</button>
+      <p class="complete-msg" aria-live="polite"></p>
+    </div>
+  </div>
+</div>
+{% endblock %}

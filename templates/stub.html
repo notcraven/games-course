@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Module {{ m.number }}: {{ m.title }} · {{ site.title }}{% endblock %}
+{% block body %}
+<main id="main" class="reading part-{{ m.part.number }}">
+  <header class="page-head">
+    <p class="kicker">Module {{ m.number }} · Part {{ m.part.number }}: {{ m.part.title }}</p>
+    <h1>{{ m.title }}</h1>
+    <p class="lede">{{ m.subtitle }}</p>
+  </header>
+  <div class="card soon">
+    <p class="tag">In development</p>
+    <p>This module is being built now. It will follow the same format as Module 1: lessons with quick checks, practice scenarios, a knowledge check, and reflection.</p>
+    <p><a class="btn btn-primary" href="{{ root }}modules/01/index.html">Go to Module 1</a> <a class="btn btn-ghost" href="{{ root }}index.html#curriculum">See all modules</a></p>
+  </div>
+</main>
+{% endblock %}

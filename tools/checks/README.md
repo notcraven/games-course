@@ -6,14 +6,15 @@ Browser checks run against a local build. They need Playwright and axe-core:
 pip install playwright && python -m playwright install chromium
 npm install --prefix /tmp axe-core@4
 python build.py
-python -m http.server 8765 -d _site &      # restart after every build; the build replaces _site
-python tools/checks/accessibility.py        # axe audit, light and dark, default and maxed reading settings
+python tools/checks/accessibility.py        # axe audit of every page in _site, four reading setups; serves the site itself
+                                            #   add a path prefix (modules/21) or --quick for a shorter run; exits 1 on any violation
+python -m http.server 8765 -d _site &      # the checks below need this; restart after every build, since the build replaces _site
 python tools/checks/stepper.py              # one-section-at-a-time view, reading settings, focus mode
 python tools/checks/save_restore.py         # My progress: save, clear, bad file, restore on a fresh browser
 python tools/checks/interactions.py         # quick check, practice, quiz, notes, glossary search
 ```
 
-Screenshots go to /tmp/ba-shots-*.png. The page lists inside each script name Modules 1 and 2; add new modules as they go live.
+Screenshots go to /tmp/gwt-shots-*.png. `accessibility.py` and `contrast.py` find every page in `_site` on their own. The page lists inside the other scripts name Modules 1 and 2.
 
 ## Contrast (WCAG 2.1 AA)
 

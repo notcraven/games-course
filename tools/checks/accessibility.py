@@ -1,31 +1,145 @@
+"""Accessibility audit: axe-core on every page the build produces, in four reading setups.
+
+Builds nothing itself. Run after `python build.py`:
+
+    python tools/checks/accessibility.py              # every page in _site
+    python tools/checks/accessibility.py modules/21   # only pages whose path starts with modules/21
+    python tools/checks/accessibility.py --quick      # one setup (default dark) instead of four
+
+It serves _site on its own local port, so there's nothing to start or restart first.
+Exits with status 1 if axe reports any violation, so it can gate a push.
+
+axe-core is found at --axe PATH, the AXE_PATH environment variable, ./node_modules/axe-core,
+or /tmp/node_modules/axe-core (from `npm install --prefix /tmp axe-core@4`).
+"""
+import argparse
 import asyncio
+import functools
+import http.server
+import os
+import pathlib
+import socketserver
+import sys
+import threading
+
 from playwright.async_api import async_playwright
-src=open('/tmp/node_modules/axe-core/axe.min.js').read()
-pages=['progress.html','modules/01/index.html','index.html','before-you-begin.html','glossary.html']+[f'modules/0{m}/lesson-{i}.html' for m in (1,2,3,4,5) for i in range(1,8)]+['modules/01/practice.html','parts/part-2.html','modules/04/index.html','modules/04/practice.html','modules/04/check.html','modules/04/wrap-up.html','modules/05/index.html','modules/05/practice.html','modules/05/check.html','modules/05/wrap-up.html','modules/07/index.html','modules/07/practice.html','modules/07/check.html','modules/07/wrap-up.html','modules/07/lesson-1.html','modules/07/lesson-2.html','modules/07/lesson-3.html','modules/07/lesson-4.html','modules/07/lesson-5.html','modules/07/lesson-6.html','modules/07/lesson-7.html','modules/08/index.html','modules/08/practice.html','modules/08/check.html','modules/08/wrap-up.html','modules/08/lesson-1.html','modules/08/lesson-2.html','modules/08/lesson-3.html','modules/08/lesson-4.html','modules/08/lesson-5.html','modules/08/lesson-6.html','modules/08/lesson-7.html','modules/08/lesson-8.html','parts/part-3.html','modules/09/index.html','modules/09/practice.html','modules/09/check.html','modules/09/wrap-up.html','modules/09/lesson-1.html','modules/09/lesson-2.html','modules/09/lesson-3.html','modules/09/lesson-4.html','modules/09/lesson-5.html','modules/09/lesson-6.html','modules/09/lesson-7.html','modules/09/lesson-8.html','modules/09/lesson-9.html','modules/10/index.html','modules/10/practice.html','modules/10/check.html','modules/10/wrap-up.html','modules/10/lesson-1.html','modules/10/lesson-2.html','modules/10/lesson-3.html','modules/10/lesson-4.html','modules/10/lesson-5.html','modules/10/lesson-6.html','modules/10/lesson-7.html','modules/10/lesson-8.html','modules/10/lesson-9.html','modules/13/index.html','modules/13/practice.html','modules/13/check.html','modules/13/wrap-up.html','modules/13/lesson-1.html','modules/13/lesson-2.html','modules/13/lesson-3.html','modules/13/lesson-4.html','modules/13/lesson-5.html','modules/13/lesson-6.html','modules/13/lesson-7.html','modules/13/lesson-8.html','modules/13/lesson-9.html','modules/13/lesson-10.html','modules/12/index.html','modules/12/practice.html','modules/12/check.html','modules/12/wrap-up.html','modules/12/lesson-1.html','modules/12/lesson-2.html','modules/12/lesson-3.html','modules/12/lesson-4.html','modules/12/lesson-5.html','modules/12/lesson-6.html','modules/12/lesson-7.html','modules/12/lesson-8.html','modules/11/index.html','modules/11/practice.html','modules/11/check.html','modules/11/wrap-up.html','modules/11/lesson-1.html','modules/11/lesson-2.html','modules/11/lesson-3.html','modules/11/lesson-4.html','modules/11/lesson-5.html','modules/11/lesson-6.html','modules/11/lesson-7.html','modules/11/lesson-8.html','modules/06/index.html','modules/06/practice.html','modules/06/check.html','modules/06/wrap-up.html','modules/06/lesson-1.html','modules/06/lesson-2.html','modules/06/lesson-3.html','modules/06/lesson-4.html','modules/06/lesson-5.html','modules/06/lesson-6.html','modules/06/lesson-7.html','modules/06/lesson-8.html','modules/02/check.html','modules/02/wrap-up.html','modules/03/index.html','modules/03/audit.html','modules/03/practice.html','modules/03/check.html','modules/03/wrap-up.html','modules/14/index.html','modules/14/practice.html','modules/14/check.html','modules/14/wrap-up.html','modules/14/lesson-1.html','modules/14/lesson-2.html','modules/14/lesson-3.html','modules/14/lesson-4.html','modules/14/lesson-5.html','modules/14/lesson-6.html','modules/14/lesson-7.html','modules/14/lesson-8.html','modules/14/lesson-9.html','modules/14/lesson-10.html','modules/14/lesson-11.html','parts/part-4.html','modules/15/index.html','modules/15/practice.html','modules/15/check.html','modules/15/wrap-up.html','modules/15/lesson-1.html','modules/15/lesson-2.html','modules/15/lesson-3.html','modules/15/lesson-4.html','modules/15/lesson-5.html','modules/15/lesson-6.html','modules/15/lesson-7.html','modules/16/index.html','modules/16/practice.html','modules/16/check.html','modules/16/wrap-up.html','modules/16/lesson-1.html','modules/16/lesson-2.html','modules/16/lesson-3.html','modules/16/lesson-4.html','modules/16/lesson-5.html','modules/16/lesson-6.html','modules/16/lesson-7.html','modules/16/lesson-8.html','modules/16/lesson-9.html','modules/16/lesson-10.html','modules/17/index.html','modules/17/audit.html','modules/17/practice.html','modules/17/check.html','modules/17/wrap-up.html','modules/17/lesson-1.html','modules/17/lesson-2.html','modules/17/lesson-3.html','modules/17/lesson-4.html','modules/17/lesson-5.html','modules/17/lesson-6.html','modules/18/index.html','modules/18/practice.html','modules/18/check.html','modules/18/wrap-up.html','modules/18/lesson-1.html','modules/18/lesson-2.html','modules/18/lesson-3.html','modules/18/lesson-4.html','modules/18/lesson-5.html','modules/18/lesson-6.html','modules/18/lesson-7.html','parts/part-5.html','modules/19/index.html','modules/19/practice.html','modules/19/check.html','modules/19/wrap-up.html','modules/19/lesson-1.html','modules/19/lesson-2.html','modules/19/lesson-3.html','modules/19/lesson-4.html','modules/19/lesson-5.html','modules/19/lesson-6.html','modules/19/lesson-7.html','modules/19/lesson-8.html','modules/20/index.html','modules/20/practice.html','modules/20/check.html','modules/20/wrap-up.html','modules/20/lesson-1.html','modules/20/lesson-2.html','modules/20/lesson-3.html','modules/20/lesson-4.html','modules/20/lesson-5.html','modules/20/lesson-6.html','modules/20/lesson-7.html','modules/21/index.html','modules/21/practice.html','modules/21/check.html','modules/21/wrap-up.html','modules/21/lesson-1.html','modules/21/lesson-2.html','modules/21/lesson-3.html','modules/21/lesson-4.html','modules/21/lesson-5.html','modules/21/lesson-6.html','modules/21/lesson-7.html','modules/22/index.html','modules/22/practice.html','modules/22/check.html','modules/22/wrap-up.html','modules/22/lesson-1.html','modules/22/lesson-2.html','modules/22/lesson-3.html','modules/22/lesson-4.html','modules/22/lesson-5.html','modules/22/lesson-6.html','modules/22/lesson-7.html','modules/22/lesson-8.html','practice-audit.html','appendix-b.html','appendix-d.html','final-assessment.html','practice-audit-telehealth.html','afterword.html','search.html','404.html','accessibility.html','advocacy-assessment.html','pre-course-quiz.html']
-async def run(b,scheme,setup):
-    ctx=await b.new_context(color_scheme=scheme); pg=await ctx.new_page()
-    await pg.goto('http://localhost:8765/index.html'); await pg.evaluate(setup)
-    n=0
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+SITE = ROOT / "_site"
+RULES = ["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa", "best-practice"]
+
+# Each setup is (label, color scheme, script run once before the pages are visited).
+SETUPS = [
+    ("dark, default settings", "dark", "localStorage.clear()"),
+    ("light theme", "light", "localStorage.clear();localStorage.setItem('gwt-reading',JSON.stringify({theme:'light'}))"),
+    ("dark, whole-lesson view, largest text and spacing, focus mode", "dark",
+     "localStorage.clear();localStorage.setItem('gwt-view',JSON.stringify('all'));"
+     "localStorage.setItem('gwt-reading',JSON.stringify({size:'xl',spacing:'xl',width:'sm',focus:'on'}))"),
+    ("light, whole-lesson view, focus mode", "light",
+     "localStorage.clear();localStorage.setItem('gwt-view',JSON.stringify('all'));"
+     "localStorage.setItem('gwt-reading',JSON.stringify({theme:'light',focus:'on'}))"),
+]
+
+
+def find_axe(explicit):
+    for cand in [explicit, os.environ.get("AXE_PATH"),
+                 ROOT / "node_modules" / "axe-core" / "axe.min.js",
+                 pathlib.Path("/tmp/node_modules/axe-core/axe.min.js")]:
+        if cand and pathlib.Path(cand).is_file():
+            return pathlib.Path(cand).read_text(encoding="utf-8")
+    sys.exit("axe-core not found. Run `npm install --prefix /tmp axe-core@4`, or pass --axe PATH.")
+
+
+def serve(directory):
+    class Quiet(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+    handler = functools.partial(Quiet, directory=str(directory))
+    httpd = socketserver.ThreadingTCPServer(("127.0.0.1", 0), handler)
+    httpd.daemon_threads = True
+    threading.Thread(target=httpd.serve_forever, daemon=True).start()
+    return httpd, f"http://127.0.0.1:{httpd.server_address[1]}/"
+
+
+async def audit(browser, base, pages, axe, label, scheme, setup):
+    ctx = await browser.new_context(color_scheme=scheme, viewport={"width": 1280, "height": 900})
+    page = await ctx.new_page()
+    await page.goto(base + "index.html")
+    await page.evaluate(setup)
+    found = 0
     for path in pages:
-        await pg.goto('http://localhost:8765/'+path); await pg.add_script_tag(content=src)
-        r=await pg.evaluate("axe.run({runOnly:['wcag2a','wcag2aa','wcag21aa','wcag22aa','best-practice']}).then(r=>r.violations.map(v=>[v.id,v.impact,v.nodes.length,v.nodes[0].target.join(' ')]))")
-        for v in r: print(scheme,setup[:40],path,v); n+=1
-    await ctx.close(); return n
+        await page.goto(base + path)
+        await page.add_script_tag(content=axe)
+        result = await page.evaluate(
+            "rules => axe.run({runOnly: rules}).then(r => r.violations.map(v =>"
+            " [v.id, v.impact, v.nodes.length, v.nodes[0].target.join(' ')]))", RULES)
+        for rule, impact, count, target in result:
+            print(f"  [{label}] {path}: {rule} ({impact}, {count} element{'s' if count != 1 else ''}) at {target}")
+            found += 1
+    await ctx.close()
+    return found
+
+
+async def keyboard_check(browser, base):
+    """Tab to a lesson's Next button, press Enter, and confirm focus moves to the new section."""
+    page = await browser.new_page()
+    for lesson in sorted(SITE.glob("modules/*/lesson-*.html")):
+        await page.goto(base + lesson.relative_to(SITE).as_posix())
+        # use the first lesson with more than one section, where Next is showing
+        if await page.evaluate("[...document.querySelectorAll('[data-step-next]')].some(e => e.offsetParent !== null)"):
+            break
+    else:
+        await page.close()
+        return 0
+    for _ in range(80):
+        await page.keyboard.press("Tab")
+        if await page.evaluate("document.activeElement.matches('[data-step-next]')"):
+            break
+    else:
+        print("  keyboard: couldn't reach the Next button with Tab")
+        return 1
+    await page.keyboard.press("Enter")
+    await page.wait_for_timeout(150)
+    ok = await page.evaluate("!!document.activeElement.closest('[data-screen]')")
+    await page.close()
+    if not ok:
+        print("  keyboard: focus didn't move into the next section after pressing Next")
+        return 1
+    return 0
+
+
 async def main():
-    async with async_playwright() as p:
-        b=await p.chromium.launch(); total=0
-        for scheme in ('dark',):
-            total+=await run(b,scheme,"localStorage.clear()")
-            total+=await run(b,scheme,"localStorage.setItem('ba-reading',JSON.stringify({theme:'light'}))")
-            total+=await run(b,scheme,"localStorage.setItem('ba-view',JSON.stringify('all'));localStorage.setItem('ba-reading',JSON.stringify({size:'xl',spacing:'xl',width:'sm',focus:'on'}))")
-            total+=await run(b,scheme,"localStorage.setItem('ba-view',JSON.stringify('all'));localStorage.setItem('ba-reading',JSON.stringify({theme:'light',focus:'on'}))")
-        print('violations:',total)
-        # keyboard-only: tab to Next, press Enter, check focus lands on section
-        pg=await b.new_page(); await pg.goto('http://localhost:8765/modules/02/lesson-4.html')
-        for _ in range(60):
-            await pg.keyboard.press('Tab')
-            if await pg.evaluate("document.activeElement.matches('[data-step-next]')"): break
-        await pg.keyboard.press('Enter'); await pg.wait_for_timeout(100)
-        print('keyboard next ->', await pg.evaluate("document.activeElement.id"), await pg.inner_text('[data-step-label]'))
-        await b.close()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("prefix", nargs="*", help="only check pages whose path starts with one of these")
+    ap.add_argument("--quick", action="store_true", help="run the default dark setup only")
+    ap.add_argument("--axe", help="path to axe.min.js")
+    args = ap.parse_args()
+
+    if not (SITE / "index.html").is_file():
+        sys.exit("No _site build found. Run `python build.py` first.")
+    pages = sorted(p.relative_to(SITE).as_posix() for p in SITE.rglob("*.html"))
+    if args.prefix:
+        pages = [p for p in pages if any(p.startswith(x.strip("/")) for x in args.prefix)]
+    if not pages:
+        sys.exit("No pages matched.")
+    axe = find_axe(args.axe)
+    setups = SETUPS[:1] if args.quick else SETUPS
+
+    httpd, base = serve(SITE)
+    total = 0
+    try:
+        async with async_playwright() as p:
+            browser = await p.chromium.launch()
+            for label, scheme, setup in setups:
+                n = await audit(browser, base, pages, axe, label, scheme, setup)
+                print(f"{label}: {len(pages)} pages, {n} violation{'s' if n != 1 else ''}")
+                total += n
+            total += await keyboard_check(browser, base)
+            await browser.close()
+    finally:
+        httpd.shutdown()
+    print(f"\nTotal: {total} problem{'s' if total != 1 else ''} across {len(pages)} pages and {len(setups)} setup{'s' if len(setups) != 1 else ''}.")
+    sys.exit(1 if total else 0)
+
+
 asyncio.run(main())

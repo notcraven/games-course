@@ -18,11 +18,18 @@
 <meta property="og:description" content="{{ desc }}">
 <meta property="og:url" content="{{ page_url }}">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{{ site_url }}assets/img/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ site.title }}: a free course for therapists. Comic-style panels show a game controller, pixel hearts over a health bar, a save icon, and a level-up starburst.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ site_url }}assets/img/og-image.png">
+<meta name="twitter:image:alt" content="{{ site.title }}: a free course for therapists. Comic-style panels show a game controller, pixel hearts over a health bar, a save icon, and a level-up starburst.">
 {% block head_extra %}{% endblock %}
 <link rel="preload" href="{{ root }}assets/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ root }}assets/css/site.css">
-<script>try{var r=JSON.parse(localStorage.getItem("ba-reading")||"{}"),h=document.documentElement;for(var k in r)h.setAttribute("data-rs-"+k,r[k]);}catch(e){}</script>
+<script>(function(){function m(s){try{var o=[],i,k,n;for(i=0;i<s.length;i++){k=s.key(i);if(k&&k.indexOf("ba-")===0)o.push(k);}for(i=0;i<o.length;i++){n="gwt-"+o[i].slice(3);if(s.getItem(n)===null)s.setItem(n,s.getItem(o[i]));s.removeItem(o[i]);}}catch(e){}}m(window.localStorage);m(window.sessionStorage);})();try{var r=JSON.parse(localStorage.getItem("gwt-reading")||"{}"),h=document.documentElement;for(var k in r)h.setAttribute("data-rs-"+k,r[k]);}catch(e){}</script>
 </head>
 <body class="page-{{ page_id }}">
 <a class="skip" href="#main">Skip to content</a>

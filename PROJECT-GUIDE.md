@@ -53,10 +53,11 @@ Every intervention gets one label, assigned by separating the skill from the del
 - Separate subdomain and repo from Beyond Acceptance (December 9, 2026).
 - Writing rules: lean, concrete, conversational, contractions; no em dashes; no "not X but Y".
 - Home hero: four generic game-object comic panels in `hero_svg()` (controller, pixel hearts and HP bar, save icon, LEVEL UP!). No game IP.
+- Browser storage keys start with `gwt-` (December 9, 2026; previously `ba-`). An inline script in `templates/base.html` moves any old `ba-` keys to `gwt-` on first visit, and progress files and transfer codes with `ba-` keys still restore.
+- Link-preview image: `assets/img/og-image.png` (1200 by 630), drawn from the home hero art by `tools/make_og_image.py`. Rerun that script if the course name, tagline, or hero changes.
+- Accessibility gate: `python tools/checks/accessibility.py` checks every page in `_site` in four reading setups, serves the site itself, and exits non-zero on any violation. Add a path prefix (for example `modules/21`) or `--quick` for a shorter run.
 
 ## Open items
 
 - Course name: "Game World Therapy" is a placeholder.
-- localStorage keys still start with `ba-` (harmless on a separate subdomain).
-- No link-preview image yet; the og:image tags were removed until one is made.
 - Module 1's site-only additions (opening case, fifth scenario, takeaways, closing, case_return) need adding to its Google Doc.

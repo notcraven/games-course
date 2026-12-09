@@ -41,6 +41,11 @@
    "context": "From cognitive therapy (Bennett-Levy et al., 2004). Module 6 describes in-game versions."
   },
   {
+   "term": "Bull's-Eye Values Survey",
+   "definition": "An ACT tool that asks clients to write values in four life areas and mark how close they're living to them (Lundgren et al., 2012).",
+   "context": "Module 12 pairs it with in-game choices about whom to help."
+  },
+  {
    "term": "Clinical perfectionism",
    "definition": "Self-evaluation that depends too much on pursuing and meeting demanding, self-imposed standards, despite adverse consequences.",
    "context": "Defined by Shafran, Cooper, and Fairburn (2002). See Module 7 for how it shows up in play."
@@ -64,6 +69,11 @@
    "term": "Content descriptors",
    "definition": "ESRB labels indicating content that may have triggered a game's rating or may be of interest or concern, such as violence, blood, or strong language.",
    "context": "See Module 3."
+  },
+  {
+   "term": "DEAR MAN",
+   "definition": "A DBT interpersonal effectiveness skill for asking for something or saying no: Describe, Express, Assert, Reinforce, stay Mindful, Appear confident, Negotiate (Linehan, 2015).",
+   "context": "Module 12 builds a ladder from game choices to real conversations."
   },
   {
    "term": "Digital therapeutic",
@@ -99,6 +109,11 @@
    "term": "Evidence-based practice",
    "definition": "The integration of the best available research with clinical expertise in the context of the client's characteristics, culture, and preferences.",
    "context": "It's broader than a list of tested treatments. See Module 2."
+  },
+  {
+   "term": "Experiential avoidance",
+   "definition": "Unwillingness to stay in contact with uncomfortable inner experiences, and steps taken to change or escape them (Hayes et al., 1996).",
+   "context": "Saying yes to escape guilt can be one form. The relief keeps the pattern going. See Module 12."
   },
   {
    "term": "External anchor",
@@ -254,6 +269,11 @@
    "term": "Unique outcome",
    "definition": "An event the problem story wouldn't predict, like a time the person resisted the problem (Carr, 1998).",
    "context": "Ask what happened, then what it meant. Game choices can be a starting point. See Module 11."
+  },
+  {
+   "term": "Values (ACT)",
+   "definition": "Chosen life directions that guide action and can't be completed, unlike goals (Hayes et al., 1999).",
+   "context": "Values help clients choose when they can't do everything. See Module 12."
   },
   {
    "term": "Waitlist control",

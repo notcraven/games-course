@@ -5,7 +5,7 @@
     - What a client reaches for when they're hurting may match their state or push against it.
     - Ask about their body state when they choose, and what the class gives them.
 
-Diablo IV is a useful example. Its classes include the Barbarian, Necromancer, Rogue, Sorcerer, Druid, Spiritborn, and Paladin, and each one feels very different to play. Here's one way to listen for what a class might be doing for a client:
+Diablo IV is a useful example. Its classes include the Barbarian, Necromancer, Rogue, Sorcerer, Druid, Spiritborn, Paladin, and Warlock, and each one feels very different to play. Here's one way to listen for what a class might be doing for a client:
 
 - **Barbarian:** close-up, physical, loud. Some players reach for it to discharge built-up activation.
 - **Necromancer:** commanding minions from a distance. Some players like the structure and control, a buffer between feeling and response.
@@ -13,6 +13,7 @@ Diablo IV is a useful example. Its classes include the Barbarian, Necromancer, R
 - **Sorcerer:** big, bright, explosive. Some players use it to express intensity they keep contained elsewhere.
 - **Druid:** shifting between forms. It can reflect comfort with moving between different ways of being.
 - **Spiritborn and Paladin:** connection to something larger, and purpose or conviction.
+- **Warlock:** chains, fire, and demons pulled from hell to fight other demons. Some players may be drawn to taking something dangerous and making it work for them.
 
 **These are starting points for questions.** A client who plays Barbarian may simply like big hits. The meaning comes from what they tell you.
 

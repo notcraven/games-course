@@ -25,7 +25,7 @@ parts:
     blurb: Established skills delivered through game examples, each labeled by evidence level.
     modules:
       - {number: 7, title: CBT Through Play, subtitle: "Respawning as feedback", live: true}
-      - {number: 8, title: "Distress Tolerance and Resourcing", subtitle: "Flasks, summons, and getting unstuck"}
+      - {number: 8, title: "Distress Tolerance and Resourcing", subtitle: "Flasks, summons, and getting unstuck", live: true}
       - {number: 9, title: Behavioral Activation, subtitle: "Side quests for real life"}
       - {number: 10, title: "Mindfulness and Interoception", subtitle: "Small jobs and other senses"}
       - {number: 11, title: "Narrative Therapy and Moral Agency", subtitle: "Who you become"}

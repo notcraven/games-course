@@ -1,0 +1,243 @@
+number: 8
+part: 3
+title: Distress Tolerance and Resourcing
+subtitle: Flasks, summons, and getting unstuck
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Describe DBT distress tolerance and its crisis survival skills, and summarize the evidence for DBT accurately.
+  - Distinguish between using a game as a crisis distraction and using it to avoid.
+  - Build a game into a written crisis plan with a stopping point and a next step, alongside standard safety planning.
+  - Explain the window of tolerance and stabilization, and use Sites of Grace and the return cycle to teach resourcing.
+  - Use the summon mechanic and research on social regulation to explore a client's support and their beliefs about asking for help.
+  - Use leaving, fog gates, and loadouts to talk about getting unstuck, with appropriate cautions and documentation.
+
+opening: |
+  Rosa is forty-two, a middle school teacher in the middle of a divorce. At night, when the house is quiet and everything hits at once, she either scrolls her phone until 2 a.m. or plays Elden Ring for hours.
+
+  She's proud that she's beaten every boss so far without summoning. "Summoning is cheating," she says. "If I can't do it alone, it doesn't count."
+
+  Her therapist, Kwame, has been trying to help her lean on her sister more. Rosa keeps saying she doesn't want to be a burden.
+
+lessons:
+  - slug: lesson-1
+    title: Distress tolerance in a crisis
+    summary: DBT distress tolerance, the crisis survival skills, and an honest look at the evidence.
+    check:
+      prompt: What does Linehan (2015) say crisis survival skills need to be balanced with?
+      options:
+        - text: Problem solving
+          feedback: Without it, crisis skills can turn into avoidance.
+          correct: true
+        - text: Medication
+          feedback: The manual's warning is about balancing crisis skills with problem solving.
+        - text: More distraction
+          feedback: Overusing distraction is the problem the warning is about.
+  - slug: lesson-2
+    title: Distraction or avoidance?
+    summary: Games as ACCEPTS distractions, how to tell distraction from avoidance, and building a game into a crisis plan.
+    check:
+      prompt: What makes a game a distraction instead of avoidance?
+      options:
+        - text: It gets the client through the peak so they can come back to the problem later
+          feedback: Distraction is a bridge back to the problem.
+          correct: true
+        - text: It's played for less than an hour
+          feedback: Time matters less than what happens after.
+        - text: It's a relaxing game
+          feedback: Any game can be either, depending on its function.
+  - slug: lesson-3
+    title: Resourcing and the window of tolerance
+    summary: The window of tolerance, stabilization, and Sites of Grace and the return cycle as a model for resourcing.
+    check:
+      prompt: In the return cycle, what is flooding?
+      options:
+        - text: Charging back again and again without adjusting
+          feedback: The other failure mode is avoidance, never going back.
+          correct: true
+        - text: Never going back to something hard
+          feedback: That's avoidance, the other failure mode.
+        - text: Resting at a Site of Grace
+          feedback: Resting is part of the healthy cycle.
+  - slug: lesson-4
+    title: Summons and co-regulation
+    summary: The summon mechanic, research on social regulation of threat, and building a summons inventory.
+    check:
+      prompt: What did Coan, Schaefer, and Davidson (2006) find?
+      options:
+        - text: Holding a husband's hand reduced threat-related brain activity, most for women in higher-quality marriages
+          feedback: A trusted person's presence can change how the body handles threat.
+          correct: true
+        - text: Social support has no effect on threat responses
+          feedback: The study found a clear effect.
+        - text: Being alone reduces threat responses most
+          feedback: The opposite. Hand-holding with a spouse reduced them.
+  - slug: lesson-5
+    title: Getting unstuck
+    summary: Leaving and returning, fog gates, loadouts, cautions, and documentation.
+    check:
+      prompt: In this module, what's the difference between leaving a boss and giving up?
+      options:
+        - text: Leaving includes building capacity and coming back
+          feedback: Leveling up and returning is problem solving.
+          correct: true
+        - text: There's no difference
+          feedback: Leaving forever is avoidance. Leaving to build capacity is a plan.
+        - text: Giving up is healthier
+          feedback: Coming back with more capacity is the goal.
+
+practice:
+  intro: Each scenario shows distress tolerance or resourcing coming up in session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: Summoning is cheating
+      setup: Rosa says, “Summoning is cheating. If I can't do it alone, it doesn't count.”
+      options:
+        - text: “That's a really high standard. Is that something you'd say to your sister if she needed help?”
+          feedback: You gently connect the game belief to her relationships and invite her to look at it.
+          best: true
+        - text: “You should summon. It's easier.”
+          feedback: You skip the belief behind the refusal.
+        - text: “That's just how you play games.”
+          feedback: You miss how closely it matches what she says about her sister.
+    - title: Until 2 a.m.
+      setup: Rosa says that on bad nights she plays Elden Ring for four hours and then can't sleep.
+      options:
+        - text: “You need to stop gaming at night.”
+          feedback: That removes a coping tool without replacing it.
+        - text: “Let's look at what the game does for you on those nights, and whether a different plan might work better.”
+          feedback: You explore the function and open the door to a planned version.
+          best: true
+        - text: “Four hours is fine if it helps.”
+          feedback: It may be turning into avoidance, and it's costing her sleep.
+    - title: The crisis plan
+      setup: A client wants to add gaming to their crisis plan.
+      options:
+        - text: “Great, just play whenever you're upset.”
+          feedback: Without a stopping point or a next step, it can become avoidance.
+        - text: “Gaming isn't a coping skill.”
+          feedback: It can be one, with a plan.
+        - text: “Let's pick which game, a natural stopping point, and what you'll do right after.”
+          feedback: You build the game into a plan that leads back to the problem.
+          best: true
+    - title: Charging back in
+      setup: A client describes confronting their ex over and over, each time ending in the same fight.
+      options:
+        - text: “In Elden Ring, what do you do when the same boss keeps beating you?”
+          feedback: You use the return cycle to open a conversation about adjusting before re-engaging.
+          best: true
+        - text: “You should stop talking to your ex.”
+          feedback: That may be right eventually, and it skips the pattern.
+        - text: “Try harder next time.”
+          feedback: That's the flooding pattern.
+    - title: Too far out of the window
+      setup: A client is shaking and can't follow the conversation after a hard week.
+      options:
+        - text: Introduce the Sites of Grace metaphor
+          feedback: They need stabilization first. A metaphor needs some room in the window.
+        - text: Help them settle with paced breathing and grounding, then come back to the work
+          feedback: Stabilize first. Metaphor work can wait.
+          best: true
+        - text: Ask them to describe the hardest moment in detail
+          feedback: That may push them further out of their window.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What are distress tolerance skills for?
+      options:
+        - {text: "Tolerating and surviving crises, and accepting life as it is in the moment", correct: true}
+        - {text: Solving problems quickly}
+        - {text: Eliminating all distress}
+        - {text: Avoiding hard situations}
+      explanation: Linehan (2015) describes them as crisis survival and reality acceptance skills.
+    - prompt: What does TIP stand for?
+      options:
+        - {text: "Temperature, Intense exercise, Paced breathing, Paired muscle relaxation", correct: true}
+        - {text: "Think, Imagine, Practice"}
+        - {text: "Tolerate, Ignore, Persist"}
+        - {text: "Time, Interest, Patience"}
+      explanation: TIP skills change body chemistry when arousal is extreme.
+    - prompt: How did the 2020 Cochrane review rate the evidence that DBT helps people with borderline personality disorder?
+      options:
+        - {text: Promising but low quality, correct: true}
+        - {text: Conclusive and high quality}
+        - {text: Showing no benefit}
+        - {text: Not studied}
+      explanation: Be honest about the strength of the evidence.
+    - prompt: Which ACCEPTS skills can a game fit?
+      options:
+        - {text: Activities and Thoughts, correct: true}
+        - {text: Contributing only}
+        - {text: Comparisons only}
+        - {text: None of them}
+      explanation: A game can take up attention or fill the mind with something else.
+    - prompt: What should a game in a crisis plan include?
+      options:
+        - {text: "A specific game, a stopping point, and a next step", correct: true}
+        - {text: As much play time as needed}
+        - {text: Only competitive games}
+        - {text: Nothing else on the plan}
+      explanation: Games don't replace a safety plan.
+    - prompt: What is the window of tolerance?
+      options:
+        - {text: The range of emotional intensity a person can experience and still function, correct: true}
+        - {text: The time between sessions}
+        - {text: A measure of pain tolerance}
+        - {text: How long someone can play a game}
+      explanation: Siegel (1999) introduced the idea. Above it is hyperarousal, below it is hypoarousal.
+    - prompt: What is the central task of the first stage of trauma recovery in Herman's model?
+      options:
+        - {text: Establishing safety, correct: true}
+        - {text: Remembrance and mourning}
+        - {text: Reconnection}
+        - {text: Forgiveness}
+      explanation: Stabilization comes before processing.
+    - prompt: In the return cycle, what is avoidance?
+      options:
+        - {text: Never going back to the hard thing, correct: true}
+        - {text: Resting before trying again}
+        - {text: Changing strategy}
+        - {text: Asking for help}
+      explanation: Flooding is the other failure mode, charging back without adjusting.
+    - prompt: What does the summon mechanic offer clients who see asking for help as weakness?
+      options:
+        - {text: "A picture of help as an ordinary, unpenalized part of facing hard things", correct: true}
+        - {text: Proof that they should play alone}
+        - {text: A way to avoid relationships}
+        - {text: A replacement for real support}
+      explanation: Coan et al. (2006) found a trusted person's presence changed the brain's threat response.
+    - prompt: When should you hold off on game metaphors?
+      options:
+        - {text: When the client is in acute crisis and far outside their window, correct: true}
+        - {text: When the client likes games}
+        - {text: When the client is calm}
+        - {text: Never}
+      explanation: Stabilize first. Metaphor work needs some room in the window.
+
+case_return:
+  intro: Rosa plays Elden Ring for hours on bad nights and refuses to summon. “If I can't do it alone, it doesn't count.” Return to her sessions.
+  questions:
+    - How would you help Rosa build Elden Ring into a crisis plan for bad nights, with a stopping point and a next step?
+    - How might the summon mechanic help Rosa look at her belief about being a burden to her sister?
+    - Using the return cycle, what might Rosa's Sites of Grace be?
+
+takeaways:
+  - Distress tolerance skills help people survive a crisis without making it worse. Balance them with problem solving.
+  - DBT has the most research of any therapy for borderline personality disorder, though much of it is low quality.
+  - A game can be a crisis distraction. Plan which game, how long, and what comes next, and keep it on a full safety plan.
+  - Resourcing builds anchors that help clients return to their window of tolerance. Stabilization comes first.
+  - Summoning is an ordinary part of play. A trusted person's presence can change how the body handles threat.
+  - Getting unstuck means leaving to build capacity, then coming back.
+
+closing: |
+  Elden Ring builds rest, help, and retreat into how it's played, and that makes it a useful mirror for clients who think they have to face everything alone and all at once. Module 9 turns to behavioral activation, and side quests for real life.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - What are your own Sites of Grace? How do you know when you need one?
+    - How do you feel about asking for help? How might that shape how you respond to clients who won't?
+    - Think of a client who games when distressed. Is it working more like distraction or avoidance?
+    - How would you build a game into a crisis plan without letting it replace safety planning?
+    - How confident are you in teaching DBT skills? What training would help?

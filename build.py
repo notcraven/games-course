@@ -1,4 +1,4 @@
-"""Build the Game World Therapy course site into _site/.
+"""Build the Co-op Mode course site into _site/.
 
     python build.py            # build
     python build.py --serve    # build, then serve at http://localhost:8000
@@ -197,12 +197,12 @@ SITEMAP = []   # pages search engines should index, collected as they render
 
 PAGE_DESCRIPTIONS = {
     "index.html": "A free, self-paced course for therapists on delivering evidence-based skills through the video games clients already play.",
-    "accessibility.html": "How Game World Therapy is built and tested for accessibility, its known limitations, and how to report a barrier.",
+    "accessibility.html": "How Co-op Mode is built and tested for accessibility, its known limitations, and how to report a barrier.",
     "gaming-history-interview.html": "A printable gaming history interview guide for therapists: intake openers, six areas to explore, signs that call for a closer look, and a note template.",
     "companion-guide-template.html": "A companion guide template for therapists: game basics, content and safety notes, mechanics mapped to skills with evidence labels, session ideas, cautions, and documentation language.",
     "glossary.html": "Key terms for game-informed therapy, with definitions, clinical context, and links to the modules that cover each one.",
-    "progress.html": "Your progress through Game World Therapy, saved in this browser, with options to save it to a file or move it to another device.",
-    "search.html": "Search every lesson and the glossary of Game World Therapy.",
+    "progress.html": "Your progress through Co-op Mode, saved in this browser, with options to save it to a file or move it to another device.",
+    "search.html": "Search every lesson and the glossary of Co-op Mode.",
 }
 STEP_DESC = {
     "practice.html": "Practice scenarios for Module {n}: {t}. Choose a response and see why it works or doesn’t.",
@@ -227,9 +227,9 @@ def describe(rel, ctx):
         if name in STEP_DESC:
             return STEP_DESC[name].format(n=n, t=t)
         if name == "index.html":
-            return f"Module {n} of Game World Therapy: {t}. {m.get('subtitle', '')}".strip()
+            return f"Module {n} of Co-op Mode: {t}. {m.get('subtitle', '')}".strip()
     if rel.startswith("parts/") and ctx.get("title"):
-        return f"{ctx['title']}: an introduction to this part of Game World Therapy."
+        return f"{ctx['title']}: an introduction to this part of Co-op Mode."
     return None
 
 

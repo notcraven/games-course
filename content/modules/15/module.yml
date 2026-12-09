@@ -1,0 +1,243 @@
+number: 15
+part: 3
+title: Parts and Inner Child Work
+subtitle: Making a vague concept concrete
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Describe parts and modes approaches and summarize their evidence, including where inner child work stands.
+  - Use a game character like Celeste's Part of Me to help clients picture and relate to a part.
+  - Use caretaking in cozy games to make inner child work concrete, and bridge it to real life.
+  - Approach protective parts with curiosity before inviting change.
+  - Screen for dissociation, pace the work, and keep parts language a metaphor.
+  - Document parts-informed work delivered through games.
+
+opening: |
+  Nora is thirty-eight. Every evening, she plays Disney Dreamlight Valley for an hour. She waters every crop, cooks for her character, and checks on every villager. "I like taking care of them."
+
+  When her therapist, Jordan, asks how she takes care of herself, she laughs. "I don't. There's a voice in my head that tells me I'm lazy if I sit down."
+
+  Jordan notices she knows exactly how to care for something. She just hasn't pointed that care inward.
+
+lessons:
+  - slug: lesson-1
+    title: Parts, modes, and the evidence
+    summary: Schema therapy modes, IFS, what "inner child" means, and evidence labels.
+    check:
+      prompt: What did the 2026 randomized trial of an online group IFS program for PTSD find?
+      options:
+        - text: It was feasible and well liked, and PTSD reductions didn't differ from an active control
+          feedback: That's why IFS is labeled Emerging.
+          correct: true
+        - text: IFS was far more effective than any other treatment
+          feedback: The trial didn't show a difference from the control.
+        - text: IFS made PTSD worse
+          feedback: Both groups improved.
+  - slug: lesson-2
+    title: Making parts visible
+    summary: Celeste's Part of Me, and getting curious about a part.
+    check:
+      prompt: In Celeste, what happens when Madeline tries to get rid of Part of Me?
+      options:
+        - text: Things fall apart, and she moves forward only when the two work together
+          feedback: Fighting a part often makes it louder.
+          correct: true
+        - text: She wins easily
+          feedback: Trying to get rid of the part doesn't work.
+        - text: Part of Me disappears forever
+          feedback: The two move forward together.
+  - slug: lesson-3
+    title: Making inner child work concrete
+    summary: Caretaking in Dreamlight Valley and bridging it to the client's week.
+    check:
+      prompt: What makes cozy caretaking games useful for inner child work?
+      options:
+        - text: They turn care into concrete actions a client can name and transfer
+          feedback: Then you find the real-life version.
+          correct: true
+        - text: They replace therapy
+          feedback: They're a tool within therapy.
+        - text: They're proven to heal childhood wounds
+          feedback: The game delivery is Practice-based.
+  - slug: lesson-4
+    title: Protective parts and villains
+    summary: Coping modes, protective parts, and Dreamlight Valley's villains.
+    check:
+      prompt: How do parts-based approaches see a harsh inner critic?
+      options:
+        - text: As a protector that developed for a reason
+          feedback: Ask what it's protecting the client from.
+          correct: true
+        - text: As an enemy to defeat
+          feedback: Fighting it tends to make it dig in.
+        - text: As a sign of psychosis
+          feedback: Inner critics are common.
+  - slug: lesson-5
+    title: Cautions and documentation
+    summary: Dissociation screening, pacing, training, and documentation.
+    check:
+      prompt: What should you do before starting parts work?
+      options:
+        - text: Screen for dissociation
+          feedback: Dissociative disorders need specialized treatment.
+          correct: true
+        - text: Name all the client's parts
+          feedback: Start with assessment.
+        - text: Tell the client their parts are separate people
+          feedback: Parts are a metaphor for states within one person.
+
+practice:
+  intro: Each scenario shows parts or inner child work coming up in session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: I like taking care of them
+      setup: Nora says she checks on every villager in Dreamlight Valley every night, and calls herself lazy if she sits down.
+      options:
+        - text: “You should be nicer to yourself.”
+          feedback: True, and too vague to act on.
+        - text: “You're so caring with them. What would it look like to give yourself one of those things this week?”
+          feedback: You name her skill and bridge it to a concrete act of self-care.
+          best: true
+        - text: “Maybe play less and rest more.”
+          feedback: You miss what the game shows about her.
+    - title: The voice
+      setup: Nora says, “There's a voice that tells me I'm lazy.”
+      options:
+        - text: “Ignore it.”
+          feedback: Trying to silence a part often makes it louder.
+        - text: “What do you think that voice is afraid would happen if you rested?”
+          feedback: You get curious about what the part is protecting.
+          best: true
+        - text: “That voice is your abuser.”
+          feedback: You interpret before you know.
+    - title: My Badeline
+      setup: A client says, “My anxiety is like Badeline in Celeste. I just want to kill her off.”
+      options:
+        - text: “Good idea.”
+          feedback: The game's own arc suggests fighting doesn't work.
+        - text: “In the game, what happened when Madeline tried that?”
+          feedback: You use the story to open a different relationship with the part.
+          best: true
+        - text: “Anxiety isn't a character.”
+          feedback: You drop a metaphor the client finds useful.
+    - title: Ursula
+      setup: A client says, “I hate that I'm so controlling. I'm like Ursula.”
+      options:
+        - text: “When did you first need to be in control? What was going on?”
+          feedback: You treat the controlling part as a protector with a history.
+          best: true
+        - text: “You're not like Ursula.”
+          feedback: Reassurance closes the conversation.
+        - text: “Let's work on stopping that.”
+          feedback: You skip understanding the protector first.
+    - title: Lost time
+      setup: During parts work, a client says they sometimes "lose time" and find things they don't remember buying.
+      options:
+        - text: “That's just another part. Let's talk to it.”
+          feedback: You may be missing a dissociative disorder.
+        - text: “Thank you for telling me. Let's slow down and talk more about those times before we go further.”
+          feedback: You pause and assess for dissociation.
+          best: true
+        - text: “Everyone forgets things.”
+          feedback: You dismiss a possible red flag.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What are modes in schema therapy?
+      options:
+        - {text: Recognizable emotional states, correct: true}
+        - {text: Separate personalities}
+        - {text: Diagnoses}
+        - {text: Game settings}
+      explanation: Examples include child modes, coping modes, and the Healthy Adult.
+    - prompt: What did Arntz et al. (2022) find?
+      options:
+        - {text: Combined individual and group schema therapy outperformed treatment as usual for BPD, correct: true}
+        - {text: Schema therapy didn't help}
+        - {text: Group-only schema therapy was best}
+        - {text: Schema therapy was tested only for depression}
+      explanation: Schema therapy is labeled Established for BPD.
+    - prompt: How is IFS labeled in this course?
+      options:
+        - {text: Emerging, correct: true}
+        - {text: Established}
+        - {text: Practice-based}
+        - {text: Disproven}
+      explanation: Its research base is small.
+    - prompt: What's the closest tested version of inner child work?
+      options:
+        - {text: Schema therapy's work with the Vulnerable Child mode, correct: true}
+        - {text: Exposure therapy}
+        - {text: Behavioral activation}
+        - {text: There is none}
+      explanation: The Healthy Adult cares for the Vulnerable Child.
+    - prompt: What is Part of Me in Celeste?
+      options:
+        - {text: A dark reflection of Madeline tied to her anxiety and self-criticism, correct: true}
+        - {text: A boss with no story}
+        - {text: Madeline's friend}
+        - {text: A hidden collectible}
+      explanation: The two move forward when they stop fighting.
+    - prompt: What does schema therapy's Healthy Adult do for the child modes?
+      options:
+        - {text: Gives nurturance and protection, correct: true}
+        - {text: Punishes them}
+        - {text: Ignores them}
+        - {text: Replaces them}
+      explanation: Caretaking games can picture that care.
+    - prompt: How do you bridge game caretaking to real life?
+      options:
+        - {text: Name the caring action and find its real-life version, correct: true}
+        - {text: Play more}
+        - {text: Skip the game}
+        - {text: Assign a long self-care plan}
+      explanation: Keep it small and specific.
+    - prompt: How should you approach a protective part?
+      options:
+        - {text: With curiosity and appreciation before inviting change, correct: true}
+        - {text: By exiling it}
+        - {text: By arguing with it}
+        - {text: By ignoring it}
+      explanation: A protector that feels judged tends to dig in.
+    - prompt: Why screen for dissociation before parts work?
+      options:
+        - {text: Dissociative disorders need specialized treatment, correct: true}
+        - {text: Dissociation makes parts work faster}
+        - {text: It's required by every game}
+        - {text: It isn't necessary}
+      explanation: Pause and assess if a client describes lost time.
+    - prompt: How is the game delivery of parts work labeled in this course?
+      options:
+        - {text: Practice-based, correct: true}
+        - {text: Established}
+        - {text: Emerging}
+        - {text: Proven}
+      explanation: Inner child work is also Practice-based.
+
+case_return:
+  intro: Nora cares for every villager in Dreamlight Valley and calls herself lazy if she rests. Return to her sessions.
+  questions:
+    - How would you use Nora's caretaking in the game to make self-care concrete?
+    - What might the "lazy" voice be protecting Nora from?
+    - What would you assess before going further with parts work?
+
+takeaways:
+  - Schema therapy is Established for borderline personality disorder. IFS is Emerging. Inner child work is Practice-based.
+  - Game characters like Celeste's Part of Me can help clients picture a part and change their relationship with it.
+  - Cozy caretaking games turn vague self-care into concrete actions.
+  - Harsh parts are often protectors. Get curious before inviting change.
+  - Screen for dissociation, keep parts a metaphor, and pace the work.
+  - Name the approach, the delivery, and the response.
+
+closing: |
+  A client who tends every crop in Dreamlight Valley already knows how to care for something. The work is turning that care inward. This completes Part 3. Part 4 begins with Module 16, on neurodivergent clients.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - What does your own inner critic sound like? What is it trying to protect?
+    - How do you talk about "inner child" work with clients? How do you describe its evidence?
+    - What game character could stand in for a part of you?
+    - How do you screen for dissociation before parts work?
+    - What training in schema therapy or IFS would help you?

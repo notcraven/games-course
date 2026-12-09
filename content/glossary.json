@@ -191,9 +191,19 @@
    "context": "Module 10 uses rhythmic minigames, then moves the practice to real tasks like folding laundry."
   },
   {
+   "term": "Inner child work",
+   "definition": "Practices that aim to care for the hurt, younger feelings a person carries. A popular term without its own research base.",
+   "context": "Cozy caretaking games can make it concrete. The closest tested version is schema therapy's Vulnerable Child mode. See Module 15."
+  },
+  {
    "term": "Integrated grief",
    "definition": "Grief in which the loss stays in the background and the person can re-engage with life (Szuhany et al., 2021).",
    "context": "Most bereaved people move toward it. See Module 14."
+  },
+  {
+   "term": "Internal Family Systems (IFS)",
+   "definition": "An approach that describes the mind as a system of parts led by a calm, curious Self.",
+   "context": "Popular, with a small research base. This course labels it Emerging. See Module 15."
   },
   {
    "term": "Interoception",
@@ -246,6 +256,11 @@
    "context": "About 1 in 10 bereaved people develop a prolonged grief condition. It calls for grief-targeted treatment. See Module 14."
   },
   {
+   "term": "Protective part",
+   "definition": "A part that developed to keep a person from pain, such as an inner critic or a numbing part.",
+   "context": "Approach with curiosity and appreciation before inviting change. See Module 15."
+  },
+  {
    "term": "Re-authoring",
    "definition": "Developing unique outcomes into a fuller story the client prefers, linked to the past and extended into the future (Carr, 1998).",
    "context": "Let the client choose the story. A redemption arc isn't required. See Module 11."
@@ -269,6 +284,11 @@
    "term": "Rupture repair",
    "definition": "Working through a strain in a relationship so the connection is restored, in therapy or elsewhere.",
    "context": "A repaired rupture in therapy can be a new relational experience. See Module 13."
+  },
+  {
+   "term": "Schema modes",
+   "definition": "Recognizable emotional states in schema therapy, such as child modes, critical parent modes, coping modes, and the Healthy Adult (Edwards, 2022).",
+   "context": "Schema therapy is Established for borderline personality disorder. See Module 15."
   },
   {
    "term": "Self-client attitude asymmetry",

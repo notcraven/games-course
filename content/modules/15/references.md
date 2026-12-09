@@ -1,0 +1,7 @@
+Arntz, A., Jacob, G. A., Lee, C. W., Brand-de Wilde, O. M., Fassbinder, E., Harper, R. P., Lavender, A., Lockwood, G., Malogiannis, I. A., Ruths, F. A., Schweiger, U., Shaw, I. A., Zarbock, G., & Farrell, J. M. (2022). Effectiveness of predominantly group schema therapy and combined individual and group schema therapy for borderline personality disorder: A randomized clinical trial. *JAMA Psychiatry, 79*(4), 287–299. https://doi.org/10.1001/jamapsychiatry.2022.0010
+
+Edwards, D. J. A. (2022). Using schema modes for case conceptualization in schema therapy: An applied clinical approach. *Frontiers in Psychology, 12*, Article 763670. https://doi.org/10.3389/fpsyg.2021.763670
+
+Joss, D., Comeau, A., Chevannes, R., Parry, G., Rea, H. S., Barria, J., Bumpus, C., Rector, A., Rajan, A., Rosansky, J., Rice, F. K., Ward, M. C., Tobiasz Veltz, L., Ally, D., Rosenberg, L. G., Sweezy, M., Lovas, D., & Schuman-Olivier, Z. (2026). A randomized controlled trial of an online group-based internal family systems treatment for posttraumatic stress disorder: The Program for Alleviating and Resolving Trauma and Stress (PARTS) study. *Psychological Trauma: Theory, Research, Practice, and Policy*. Advance online publication. https://doi.org/10.1037/tra0002089
+
+Yakın, D., & Arntz, A. (2023). Understanding the reparative effects of schema modes: An in-depth analysis of the healthy adult mode. *Frontiers in Psychiatry, 14*, Article 1204177. https://doi.org/10.3389/fpsyt.2023.1204177

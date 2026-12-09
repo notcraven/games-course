@@ -21,6 +21,11 @@
    "context": "A core BA technique. Module 9 uses quest structure."
   },
   {
+   "term": "Alexithymia",
+   "definition": "Difficulty identifying and describing one's own emotions. About half of autistic people experience it (Kinnaird et al., 2019).",
+   "context": "Game meters like health and stamina bars can be a bridge to naming internal states. See Module 16."
+  },
+  {
    "term": "Alliance rupture",
    "definition": "Tension or breakdown in the collaborative relationship between client and therapist (Safran et al., 2011).",
    "context": "Repairing ruptures is linked to better outcomes. Validate and explore in the moment. See Module 13."
@@ -99,6 +104,11 @@
    "term": "Distress tolerance",
    "definition": "DBT skills for tolerating and surviving crises without making them worse, and for accepting life as it is in the moment.",
    "context": "Includes STOP, pros and cons, TIP, distraction, self-soothing, and improving the moment (Linehan, 2015). See Module 8."
+  },
+  {
+   "term": "Double empathy",
+   "definition": "The idea that communication difficulties between autistic and non-autistic people come from a mismatch between them, more than a deficit on one side (Crompton et al., 2020a).",
+   "context": "Autistic people shared information with each other as well as non-autistic people did. See Module 16."
   },
   {
    "term": "Dual process model",
@@ -211,6 +221,11 @@
    "context": "Natural pauses in play, like a respawn screen, are good moments for a brief body check-in. See Module 10."
   },
   {
+   "term": "Masking",
+   "definition": "Hiding autistic traits and using learned strategies to fit in socially, also called camouflaging (Hull et al., 2017).",
+   "context": "It can be exhausting. Gaming may be connection without masking, or recovery after it. See Module 16."
+  },
+  {
    "term": "Mechanics, dynamics, and aesthetics (MDA)",
    "definition": "A game design framework that splits games into mechanics (rules and components), dynamics (how those rules play out as the player acts), and aesthetics (the emotional responses the game aims to produce).",
    "context": "Players meet a game through aesthetics first, so a mechanic metaphor works best starting from how it feels. See Module 5."
@@ -239,6 +254,11 @@
    "term": "Narrative therapy",
    "definition": "An approach set out by White and Epston (1990) that treats the stories people tell about themselves as shaping their lives, and helps clients build stories they prefer.",
    "context": "Module 11 uses game character arcs and choices as shared references. Its evidence is Emerging."
+  },
+  {
+   "term": "Neurodiversity-affirming practice",
+   "definition": "An approach that treats autistic, ADHD, and other neurodivergent differences as differences to understand and accommodate.",
+   "context": "Adapt the session itself and ask clients what language they use. See Module 16."
   },
   {
    "term": "Personal virtual relationship",

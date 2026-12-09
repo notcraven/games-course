@@ -1,0 +1,243 @@
+number: 16
+part: 4
+title: Neurodivergent Clients
+subtitle: Why games speak their language
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Describe a neurodiversity-affirming frame, including the double empathy idea.
+  - Explain why games often fit neurodivergent players, and use game meters as a bridge to naming internal states.
+  - Recognize masking and its costs, and explore gaming as connection and recovery.
+  - Treat deep interests as strengths, borrow game design for daily tasks, and screen thoughtfully for ADHD and gaming disorder.
+  - Weigh the evidence on problematic gaming and violent games in autistic adults without pathologizing play.
+  - Adapt sessions and document neurodiversity-affirming, game-informed work.
+
+opening: |
+  Rowan is twenty-seven, autistic, and works in IT. After work, he plays an online co-op game with the same three friends for most of the evening. His mother keeps telling him he's "addicted."
+
+  In session, he's quiet and gives short answers. When his therapist, Mara, asks how his week went, he says "fine." When she asks how his raid went, he talks for ten minutes.
+
+  Mara realizes the game might be the clearest way to understand Rowan's week, and maybe the place he gets to stop performing.
+
+lessons:
+  - slug: lesson-1
+    title: A neurodiversity-affirming frame
+    summary: Differences to understand, the double empathy idea, and language.
+    check:
+      prompt: What did Crompton et al. (2020a) find when stories were passed along chains of people?
+      options:
+        - text: Autistic chains shared information as well as non-autistic chains, and mixed chains lost more
+          feedback: That supports the double empathy idea.
+          correct: true
+        - text: Autistic chains lost the most information
+          feedback: Autistic chains did as well as non-autistic chains.
+        - text: There were no differences at all
+          feedback: Mixed chains lost more information.
+  - slug: lesson-2
+    title: Why games often fit
+    summary: Clear rules, predictable feedback, sensory control, and feelings on the outside.
+    check:
+      prompt: About what share of autistic participants met criteria for alexithymia in Kinnaird et al. (2019)?
+      options:
+        - text: About half
+          feedback: Common, and not universal.
+          correct: true
+        - text: Almost all
+          feedback: About half did.
+        - text: Fewer than 5%
+          feedback: That's closer to the non-autistic rate.
+  - slug: lesson-3
+    title: Connection and rest
+    summary: Masking, autistic connection, and gaming as recovery.
+    check:
+      prompt: What did autistic adults in Hull et al. (2017) describe as a cost of camouflaging?
+      options:
+        - text: Exhaustion
+          feedback: Gaming afterward may be recovery.
+          correct: true
+        - text: Better sleep
+          feedback: Camouflaging had costs, including exhaustion.
+        - text: No costs
+          feedback: Participants described real costs.
+  - slug: lesson-4
+    title: Focus, interests, and ADHD
+    summary: Deep interests as strengths, borrowing game design, and ADHD and gaming disorder.
+    check:
+      prompt: What did Dullur et al. (2021) find about ADHD and gaming disorder?
+      options:
+        - text: Every included study found a positive association
+          feedback: They recommend screening for ADHD when evaluating gaming disorder.
+          correct: true
+        - text: No association
+          feedback: All 29 studies found one.
+        - text: Gaming causes ADHD
+          feedback: The studies show association, not cause.
+  - slug: lesson-5
+    title: Cautions and documentation
+    summary: Problematic gaming evidence, the violent games myth, session adaptations, and documentation.
+    check:
+      prompt: What did Engelhardt et al. (2015) find about violent games and autistic adults?
+      options:
+        - text: Violent games didn't affect autistic participants' aggression differently
+          feedback: The myth isn't supported by the evidence.
+          correct: true
+        - text: Autistic participants became much more aggressive
+          feedback: That wasn't found.
+        - text: Violent games reduced autistic traits
+          feedback: The study looked at aggression.
+
+practice:
+  intro: Each scenario shows a neurodivergent client in session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: Fine
+      setup: Rowan answers "fine" about his week but talks for ten minutes about his raid.
+      options:
+        - text: “Let's stay focused on your week, not the game.”
+          feedback: You close the door he just opened.
+        - text: “That sounds like a big raid. What happened? And what was the rest of your week like compared to that?”
+          feedback: You follow his interest and use it as a bridge.
+          best: true
+        - text: “You seem more interested in games than in therapy.”
+          feedback: You judge his way of engaging.
+    - title: Addicted
+      setup: Rowan says, “My mom says I'm addicted.”
+      options:
+        - text: “She's probably right.”
+          feedback: You judge from hours alone.
+        - text: “What does gaming do for you after work? Is anything getting pushed out?”
+          feedback: You explore function and impairment.
+          best: true
+        - text: “Parents always worry.”
+          feedback: You dismiss a concern worth checking.
+    - title: I don't know what I feel
+      setup: A client says, “I never know what I'm feeling. People ask and I just say I don't know.”
+      options:
+        - text: “Try harder to notice.”
+          feedback: That gives no tool.
+        - text: “If you had a stamina bar and status effects right now, what would they show?”
+          feedback: You offer an external frame to start from.
+          best: true
+        - text: “Everyone knows what they feel.”
+          feedback: You dismiss a common experience in autism.
+    - title: Can't do paperwork
+      setup: An ADHD client says, “I can play for six hours straight but I can't fill out one form.”
+      options:
+        - text: “You just need more discipline.”
+          feedback: You miss how attention works for this client.
+        - text: “What about the game keeps you locked in? Could we make the form more like that?”
+          feedback: You borrow the design that works.
+          best: true
+        - text: “Then stop gaming until the form is done.”
+          feedback: You remove a reward without solving the problem.
+    - title: Lights
+      setup: A client squints and shifts in their seat during the first session.
+      options:
+        - text: “Is the lighting or sound in here okay? I can adjust it.”
+          feedback: You offer a sensory adaptation.
+          best: true
+        - text: Say nothing.
+          feedback: You may miss a sensory need.
+        - text: “You seem uncomfortable. Is it me?”
+          feedback: You make it about you.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What does the double empathy idea suggest?
+      options:
+        - {text: Communication difficulties come from a mismatch between neurotypes, correct: true}
+        - {text: Autistic people lack empathy}
+        - {text: Non-autistic people always communicate better}
+        - {text: Empathy can't be measured}
+      explanation: Autistic chains shared information as well as non-autistic chains.
+    - prompt: How should you choose between identity-first and person-first language?
+      options:
+        - {text: Ask the client, correct: true}
+        - {text: Always use person-first}
+        - {text: Always use identity-first}
+        - {text: Avoid any label}
+      explanation: Preferences vary.
+    - prompt: Which is a feature of many games that can help neurodivergent players?
+      options:
+        - {text: Explicit rules and predictable feedback, correct: true}
+        - {text: Unpredictable punishments}
+        - {text: Constant social pressure}
+        - {text: No way to pause}
+      explanation: Sensory control and pausing help too.
+    - prompt: What is alexithymia?
+      options:
+        - {text: Difficulty identifying and describing emotions, correct: true}
+        - {text: Lack of emotions}
+        - {text: A type of ADHD}
+        - {text: Fear of games}
+      explanation: About half of autistic people experience it.
+    - prompt: What is camouflaging or masking?
+      options:
+        - {text: Hiding autistic traits and using learned strategies to fit in, correct: true}
+        - {text: Wearing a mask in a game}
+        - {text: Avoiding eye contact}
+        - {text: Lying}
+      explanation: It can be exhausting.
+    - prompt: What did autistic adults in Crompton et al. (2020b) say about time with autistic friends?
+      options:
+        - {text: "It felt easier, less tiring, with less need to mask", correct: true}
+        - {text: It was harder}
+        - {text: They avoided it}
+        - {text: It made no difference}
+      explanation: Online games can be one of those easier spaces.
+    - prompt: How should you treat a client's deep interest in a game?
+      options:
+        - {text: As a strength and a possible bridge to goals, correct: true}
+        - {text: As a symptom to reduce}
+        - {text: As off-topic}
+        - {text: As proof of addiction}
+      explanation: Pattern-finding and persistence can carry into therapy.
+    - prompt: What did Dullur et al. (2021) recommend?
+      options:
+        - {text: Screening for ADHD when evaluating gaming disorder, correct: true}
+        - {text: Banning games for ADHD clients}
+        - {text: Ignoring ADHD}
+        - {text: Treating ADHD with games}
+      explanation: All included studies found an association.
+    - prompt: In Engelhardt et al. (2017), what was linked to more problematic gaming symptoms in both groups?
+      options:
+        - {text: Playing to escape, correct: true}
+        - {text: Playing with friends}
+        - {text: Playing puzzle games}
+        - {text: Playing on weekends}
+      explanation: Hours alone aren't the measure.
+    - prompt: How is the game delivery labeled in this module?
+      options:
+        - {text: Practice-based, correct: true}
+        - {text: Established}
+        - {text: Emerging}
+        - {text: Proven}
+      explanation: Most of the research here is descriptive.
+
+case_return:
+  intro: Rowan games most evenings with the same three friends. His mother calls it addiction. He says "fine" about his week and lights up about his raid. Return to his sessions.
+  questions:
+    - How would you use Rowan's raid to understand his week?
+    - What questions would help you tell recovery from masking apart from problematic gaming?
+    - What session adaptations might help Rowan?
+
+takeaways:
+  - Treat neurodivergent differences as differences to understand. Communication problems often run both ways.
+  - Games offer clear rules, predictable feedback, sensory control, and a pause button.
+  - Game meters can help clients who struggle to name internal states.
+  - Masking is exhausting. Gaming can be a place to connect without it and to recover after it.
+  - Deep interests are strengths. ADHD is associated with gaming disorder, so screen thoughtfully.
+  - Look at impairment and escapism, not hours alone, and adapt the session itself.
+
+closing: |
+  A client who says "fine" about his week and talks for ten minutes about a raid is telling you how he communicates best. Module 17 turns to gender and identity.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - Where do you mask or perform in your own life? What helps you recover?
+    - How do you adapt sessions for neurodivergent clients now? What could you add?
+    - How do you decide whether a client's gaming is recovery or a problem?
+    - What do you know about the games your neurodivergent clients love?
+    - What training in neurodiversity-affirming practice would help you?

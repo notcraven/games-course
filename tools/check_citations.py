@@ -13,7 +13,7 @@ for grp in re.findall(r'\(([^()]*(?:\d{4}|n\.d\.)[^()]*)\)',text):
     for c in grp.split(';'):
         mm=re.search(r'([A-Z][\w’\'\- ]+?|[a-z]+)(?: et al\.| & [\w’\- ]+| and [\w’\- ]+)?, (\d{4}[a-z]?|n\.d\.)',c)
         if mm: cites.add((mm.group(1).strip().split(' [')[0],mm.group(2)))
-for mm in re.finditer(r'([A-Z][\w’\'\-]+)(?: et al\.| and [A-Z][\w’\-]+| & [A-Z][\w’\-]+)? \((\d{4})',text): cites.add((mm.group(1),mm.group(2)))
+for mm in re.finditer(r'([A-Z][\w’\'\-]+)(?: et al\.| and [A-Z][\w’\-]+| & [A-Z][\w’\-]+)? \((\d{4}[a-z]?)',text): cites.add((mm.group(1),mm.group(2)))
 for mm in re.finditer(r'([A-Z][\w’\'\-]+), [A-Z][\w’\-]+,? and ([A-Z][\w’\-]+) \((\d{4})',text):
     cites.discard((mm.group(2),mm.group(3))); cites.add((mm.group(1),mm.group(3)))
 rk=[rkey(e) for e in refs]

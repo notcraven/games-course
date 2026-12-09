@@ -1,0 +1,243 @@
+number: 17
+part: 4
+title: Gender and Identity
+subtitle: Becoming real
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Summarize research on how transgender and gender diverse players use avatars, and where this module fits with affirming care.
+  - Use character creators as a starting point for conversations about gender, including what a creator leaves out.
+  - Support low-stakes exploration of names, pronouns, and presentation without pushing toward a conclusion.
+  - Apply the gender minority stress framework to online play, and help clients plan for privacy and safety.
+  - Avoid assumptions, follow the client's lead, and know the limits of your training.
+  - Document gender-related work protectively.
+
+opening: |
+  Quinn is thirty-four and works in accounting. In session, Quinn uses she/her pronouns, as she always has at work and with family.
+
+  Lately she's been playing Baldur's Gate 3. She built a non-binary character with they/them pronouns and says, a little embarrassed, "It's silly, but every time someone in the game says 'they,' something in me relaxes."
+
+  Her therapist, Dana, notices how carefully Quinn says it, and how much it seems to matter.
+
+lessons:
+  - slug: lesson-1
+    title: Becoming real
+    summary: How trans and gender diverse players use avatars, and the scope of this module.
+    check:
+      prompt: What did Lolansen et al. (2025) find across 14 studies?
+      options:
+        - text: Matching avatars were linked with less dysphoria and more euphoria, especially when others affirmed them
+          feedback: Effects were strongest in highly customizable, story-driven games.
+          correct: true
+        - text: Avatars had no effect on wellbeing
+          feedback: The review found benefits.
+        - text: Avatars caused dysphoria
+          feedback: Matching avatars were linked with less dysphoria.
+  - slug: lesson-2
+    title: Character creators as mirrors
+    summary: What creators allow and leave out, and questions that help.
+    check:
+      prompt: What can Baldur's Gate 3 players choose independently?
+      options:
+        - text: "Body type, gender identity, voice, and pronouns"
+          feedback: Many games still tie these to one binary choice.
+          correct: true
+        - text: Only male or female
+          feedback: Identity includes a non-binary option.
+        - text: Nothing about gender
+          feedback: It offers several independent options.
+  - slug: lesson-3
+    title: Trying it out
+    summary: Low-stakes exploration and bridging to daily life.
+    check:
+      prompt: A client plays a character of a different gender. What should you assume?
+      options:
+        - text: Nothing. Ask what the choice means to them
+          feedback: Many players choose different-gender avatars for many reasons.
+          correct: true
+        - text: They're transgender
+          feedback: Don't read identity from an avatar.
+        - text: It means nothing
+          feedback: It might mean a lot. Ask.
+  - slug: lesson-4
+    title: Minority stress and online safety
+    summary: The gender minority stress framework, harassment, and safety planning.
+    check:
+      prompt: What did Hendricks and Testa (2012) adapt for clinical work with transgender clients?
+      options:
+        - text: The minority stress model
+          feedback: It links discrimination and rejection to mental health risk.
+          correct: true
+        - text: Exposure therapy
+          feedback: Their framework adapted the minority stress model.
+        - text: The dual process model
+          feedback: That's a grief model.
+  - slug: lesson-5
+    title: Cautions and documentation
+    summary: Following the client's lead, training, and protective documentation.
+    check:
+      prompt: How should you document names and identity information?
+      options:
+        - text: Ask the client how they want it recorded, and document what's clinically needed
+          feedback: Records may be seen by insurers or family.
+          correct: true
+        - text: Record everything in detail
+          feedback: Protective documentation records what's needed.
+        - text: Never record identity information
+          feedback: Ask the client and record what's needed.
+
+practice:
+  intro: Each scenario shows gender and identity coming up in session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: Something relaxes
+      setup: Quinn says, “It's silly, but every time someone in the game says 'they,' something in me relaxes.”
+      options:
+        - text: “It's not silly. Tell me more about what relaxes.”
+          feedback: You validate and invite her to explore at her pace.
+          best: true
+        - text: “Sounds like you might be non-binary.”
+          feedback: You jump to a conclusion she hasn't reached.
+        - text: “It's just a game.”
+          feedback: You dismiss something that matters to her.
+    - title: Couldn't build it
+      setup: A client says, “The character creator only had male and female. I gave up and played the default guy.”
+      options:
+        - text: “What did you want to build?”
+          feedback: You open space for what the creator left out.
+          best: true
+        - text: “Try a different game.”
+          feedback: Practical, and it skips the feeling.
+        - text: “Most games are like that.”
+          feedback: True, and it closes the conversation.
+    - title: The guild
+      setup: A client has been using a new name in their guild for months. They ask you to use it in session.
+      options:
+        - text: “Of course. Thank you for telling me.”
+          feedback: You affirm the client's name.
+          best: true
+        - text: “Is that your legal name?”
+          feedback: The client's name is what they use.
+        - text: “Let's wait until you're sure.”
+          feedback: You make the client prove something first.
+    - title: Shaken
+      setup: A client logs into session upset after players in voice chat mocked their voice.
+      options:
+        - text: “Just turn off voice chat.”
+          feedback: Practical, and it skips the harm.
+        - text: “That sounds awful. How are you doing right now? Then, if you want, we can talk about ways to feel safer when you play.”
+          feedback: You attend to the harm, then offer safety planning.
+          best: true
+        - text: “Online people are like that.”
+          feedback: You normalize harassment.
+    - title: My sister's console
+      setup: A client uses a new name in a game on a console they share with their sister, who doesn't know.
+      options:
+        - text: “Do you want to talk about who can see that account, and what you'd want if she did?”
+          feedback: You raise privacy and let the client decide.
+          best: true
+        - text: “You should tell her.”
+          feedback: You set the client's pace for them.
+        - text: “Delete the account.”
+          feedback: You take away a space that may be important.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: How many studies did Lolansen et al. (2025) review?
+      options:
+        - {text: "14", correct: true}
+        - {text: "4"}
+        - {text: "40"}
+        - {text: "140"}
+      explanation: They covered the past decade of research.
+    - prompt: When were the benefits of matching avatars strongest?
+      options:
+        - {text: When other players affirmed them, correct: true}
+        - {text: When players were alone}
+        - {text: In puzzle games}
+        - {text: In games with little customization}
+      explanation: Role-playing and story-driven games showed the strongest effects.
+    - prompt: Where can you learn more about affirming care in general?
+      options:
+        - {text: The APA guidelines and Beyond Acceptance, correct: true}
+        - {text: Game reviews}
+        - {text: Character creators}
+        - {text: Nowhere}
+      explanation: This module focuses on games.
+    - prompt: What's a good first question about a client's character?
+      options:
+        - {text: "“Tell me about the character you made.”", correct: true}
+        - {text: "“Are you trans?”"}
+        - {text: "“Why that one?” in a skeptical tone"}
+        - {text: "“That's not realistic.”"}
+      explanation: Ask about the building and the choices they lingered over.
+    - prompt: What can a character creator's limits tell you?
+      options:
+        - {text: What the client wanted but couldn't choose, correct: true}
+        - {text: Nothing}
+        - {text: The client's diagnosis}
+        - {text: How long they play}
+      explanation: Exclusion is information too.
+    - prompt: How should gender exploration in games be framed?
+      options:
+        - {text: "As open, without pushing toward any conclusion", correct: true}
+        - {text: As proof of identity}
+        - {text: As a phase}
+        - {text: As a symptom}
+      explanation: The client sets the pace.
+    - prompt: What does the gender minority stress framework describe?
+      options:
+        - {text: How discrimination and rejection add to mental health risk, correct: true}
+        - {text: How games cause stress}
+        - {text: A diagnosis}
+        - {text: A treatment protocol}
+      explanation: It was adapted by Hendricks and Testa (2012).
+    - prompt: Which is a privacy risk to discuss?
+      options:
+        - {text: A shared console showing a new name, correct: true}
+        - {text: The game's graphics}
+        - {text: The game's price}
+        - {text: Save file size}
+      explanation: Shared accounts and devices can out a client.
+    - prompt: What name should you use in session?
+      options:
+        - {text: The name the client uses, correct: true}
+        - {text: The legal name only}
+        - {text: No name}
+        - {text: The name family uses}
+      explanation: Even if they haven't used it anywhere else.
+    - prompt: How is the game delivery labeled in this module?
+      options:
+        - {text: Practice-based, correct: true}
+        - {text: Established}
+        - {text: Emerging}
+        - {text: Proven}
+      explanation: The research is mostly descriptive.
+
+case_return:
+  intro: Quinn uses she/her in session and built a non-binary character with they/them pronouns in Baldur's Gate 3. Something in her relaxes when she hears "they." Return to her sessions.
+  questions:
+    - How would you invite Quinn to explore what relaxes, without pushing toward a conclusion?
+    - What questions about her character might help her notice what feels right?
+    - What would you want to know about safety and privacy before she tries anything outside the game?
+
+takeaways:
+  - Many trans and gender diverse players use avatars to explore, express, and affirm gender. Matching avatars are linked with less dysphoria and more euphoria.
+  - Character creators are mirrors. What they leave out matters too.
+  - Games can be a low-stakes rehearsal space. Exploration doesn't need a conclusion.
+  - Don't read identity from an avatar. Ask.
+  - Plan for privacy and safety online, and take harassment seriously.
+  - Use the client's name and pronouns, document protectively, and know the limits of your training.
+
+closing: |
+  For some clients, a character creator is the first place they've been addressed the way they recognize themselves. The work is making room for that, at their pace. Module 18 turns to trauma-informed game choices.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - How do you build your own characters? What do you choose and why?
+    - What assumptions might you bring to a client's avatar choices?
+    - How do you ask about names and pronouns in your practice?
+    - What do you know about safety tools in the games your clients play?
+    - What training in affirming care do you have, and what would help?

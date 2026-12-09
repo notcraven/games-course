@@ -1,0 +1,243 @@
+number: 21
+part: 5
+title: When Gaming Is the Clinical Concern
+subtitle: From comfort to avoidance
+time: About 50 to 65 minutes (15 to 20 reading, 35 to 45 practice and reflection)
+
+objectives:
+  - Distinguish heavy gaming, coping, and gaming disorder using the ICD-11 features and the debate around them.
+  - Assess gaming concerns by impact, control, function, and co-occurring conditions.
+  - Ask about in-game spending and recognize when to screen for gambling problems.
+  - Summarize the evidence for treating gaming disorder, with honest labels.
+  - Set concrete goals with clients and apply CBT strategies from earlier modules.
+  - Respond without shame, refer when needed, and document gaming concerns accurately.
+
+opening: |
+  Ines is 33 and supervises a warehouse shift. Since a breakup last year, she's been playing a competitive online shooter until 3 or 4 a.m. most nights. She has two written warnings for being late, and she's started hiding how much she spends on loot boxes.
+
+  She comes to see Ari, a counselor who uses games in his work. "I know you like games," she says. "So you're probably going to tell me this is fine."
+
+  It might not be. This module covers what to do when gaming itself is the clinical concern.
+
+lessons:
+  - slug: lesson-1
+    title: Comfort, coping, or concern?
+    summary: What gaming disorder is, how common it is, and the risk of overpathologizing.
+    check:
+      prompt: Which describes a likely concern?
+      options:
+        - text: Playing less than before but losing a job over it, after failed attempts to cut back
+          feedback: Impaired control and harm matter more than hours.
+          correct: true
+        - text: Playing 30 hours a week while doing well at work and with friends
+          feedback: Heavy involvement without impairment is a hobby.
+        - text: Playing every evening to unwind
+          feedback: That's ordinary use.
+  - slug: lesson-2
+    title: Assessing gaming as a concern
+    summary: Impact, control, function, screening, and co-occurring conditions.
+    check:
+      prompt: Which motive is most strongly associated with gaming disorder symptoms?
+      options:
+        - text: Playing to escape
+          feedback: Escape motives point to what needs treatment underneath.
+          correct: true
+        - text: Playing to socialize
+          feedback: Escape showed a stronger association.
+        - text: Playing for the story
+          feedback: Escape showed a stronger association.
+  - slug: lesson-3
+    title: Spending and gambling-like features
+    summary: Loot boxes, problem gambling, and questions about spending.
+    check:
+      prompt: What did Zendle and Cairns (2018) find?
+      options:
+        - text: More loot box spending went with more severe problem gambling
+          feedback: The study couldn't show which came first.
+          correct: true
+        - text: Loot boxes cause problem gambling
+          feedback: The direction couldn't be determined.
+        - text: There was no link
+          feedback: There was a link.
+  - slug: lesson-4
+    title: What treatment looks like
+    summary: The evidence for CBT and other treatments, goals, and practical strategies.
+    check:
+      prompt: How should the treatment evidence for gaming disorder be labeled?
+      options:
+        - text: Emerging
+          feedback: Results are promising, and the trials vary and need longer follow-up.
+          correct: true
+        - text: Established
+          feedback: The evidence base is still young.
+        - text: No evidence
+          feedback: Controlled trials show reductions in symptoms.
+  - slug: lesson-5
+    title: Shame, referral, and documentation
+    summary: Responding without shame, when to refer, and documenting the concern.
+    check:
+      prompt: When should you document “gaming disorder”?
+      options:
+        - text: After assessing for it and discussing it with the client
+          feedback: Undiscussed diagnoses erode trust.
+          correct: true
+        - text: Whenever a client plays a lot
+          feedback: Hours alone aren't a finding.
+        - text: Never
+          feedback: It's a recognized ICD-11 diagnosis when criteria are met.
+
+practice:
+  intro: Each scenario shows a decision you might face when gaming is the concern. Choose one to see what it communicates.
+  scenarios:
+    - title: “You like games”
+      setup: Ines says, “You're probably going to tell me this is fine.”
+      options:
+        - text: “Games are great. I'm sure it's fine.”
+          feedback: That dismisses her concern.
+        - text: “I do like games. I also want to understand what's happening for you. Can we look at what gaming gives you and what it's costing?”
+          feedback: You stay curious and take her seriously.
+          best: true
+        - text: “Then you need to quit.”
+          feedback: That skips assessment and her goals.
+    - title: Thirty hours
+      setup: A client plays 30 hours a week, works full time, and sees friends often. His partner wants him assessed for addiction.
+      options:
+        - text: Diagnose gaming disorder.
+          feedback: There's no significant impairment.
+        - text: Assess impact and control, and explore the couple's conflict about it.
+          feedback: You assess before labeling.
+          best: true
+        - text: Tell the partner to accept it.
+          feedback: The conflict deserves attention.
+    - title: The escape
+      setup: A client plays to avoid thinking about her father's death.
+      options:
+        - text: Focus only on cutting play time.
+          feedback: That leaves the grief untreated.
+        - text: Explore the grief and build other ways to cope, while looking at the gaming.
+          feedback: You treat what the gaming is helping her avoid.
+          best: true
+        - text: Ignore the gaming.
+          feedback: It may still be causing harm.
+    - title: The secret spending
+      setup: Ines mentions she's behind on rent after buying loot boxes.
+      options:
+        - text: Move on. It's her money.
+          feedback: Financial harm needs attention.
+        - text: Ask about spending and other gambling, screen for gambling problems, and talk about practical limits.
+          feedback: You assess the harm and offer concrete help.
+          best: true
+        - text: Tell her loot boxes are gambling and she has a gambling disorder.
+          feedback: That skips assessment.
+    - title: The goal
+      setup: Ines wants to keep playing, but not on work nights after midnight.
+      options:
+        - text: Insist she quit entirely.
+          feedback: A goal she doesn't choose is less likely to hold.
+        - text: Agree on that goal, make it concrete, and track sleep and work.
+          feedback: You build on her choice and measure what matters.
+          best: true
+        - text: Leave the goal vague.
+          feedback: Concrete goals are easier to track.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Which is an ICD-11 feature of gaming disorder?
+      options:
+        - {text: Impaired control over gaming, correct: true}
+        - {text: Playing more than 20 hours a week}
+        - {text: Preferring online games}
+        - {text: Spending money on games}
+      explanation: The others are increasing priority and continued play despite harm.
+    - prompt: How does the DSM-5-TR treat internet gaming disorder?
+      options:
+        - {text: As a condition for further study in Section III, correct: true}
+        - {text: As an official diagnosis}
+        - {text: It doesn't mention it}
+        - {text: As a form of gambling disorder}
+      explanation: ICD-11 includes gaming disorder as a diagnosis.
+    - prompt: What is gaming disorder's estimated global prevalence in higher-quality studies?
+      options:
+        - {text: About 2%, correct: true}
+        - {text: About 20%}
+        - {text: About 50%}
+        - {text: Less than 0.1%}
+      explanation: Most gamers don't have gaming disorder.
+    - prompt: According to Kardefelt-Winther et al. (2017), when shouldn't a behavior be called an addiction?
+      options:
+        - {text: When another disorder better explains it, correct: true}
+        - {text: When it happens every day}
+        - {text: When it's enjoyable}
+        - {text: When it's online}
+      explanation: Also when it's intense involvement without impairment, or a coping strategy.
+    - prompt: What should assessment start with?
+      options:
+        - {text: "Impact on work, sleep, relationships, money, and health", correct: true}
+        - {text: Hours played}
+        - {text: Which games the client plays}
+        - {text: The client's rank}
+      explanation: Hours alone aren't a good measure.
+    - prompt: Why does the function of gaming matter?
+      options:
+        - {text: Reducing play without treating what it helps the client avoid leaves less coping and the same pain, correct: true}
+        - {text: It determines the diagnosis}
+        - {text: It doesn't}
+        - {text: It predicts spending}
+      explanation: Escape motives point to what needs treatment.
+    - prompt: What are loot boxes?
+      options:
+        - {text: In-game items bought with real money that contain random contents, correct: true}
+        - {text: Free rewards}
+        - {text: Save files}
+        - {text: Game discs}
+      explanation: Spending on them is linked to problem gambling severity.
+    - prompt: What did Harpas et al. (2025) find?
+      options:
+        - {text: "Treatment reduced symptoms and gaming time, with benefits at follow-up", correct: true}
+        - {text: Only medication worked}
+        - {text: Treatment didn't help}
+        - {text: CBT was far better than all other treatments}
+      explanation: CBT and other interventions had comparable efficacy.
+    - prompt: Who should set the goal for changing gaming?
+      options:
+        - {text: "The client, with the clinician's help", correct: true}
+        - {text: The clinician}
+        - {text: The client's family}
+        - {text: The game's parental controls}
+      explanation: Goals can be stopping a game or playing within limits.
+    - prompt: When should you consider referral?
+      options:
+        - {text: "When severity, co-occurring conditions, or financial harm go beyond your training", correct: true}
+        - {text: Whenever gaming comes up}
+        - {text: Never}
+        - {text: Only if the client asks}
+      explanation: Consult when you're unsure.
+
+case_return:
+  intro: Return to Ines and Ari.
+  questions:
+    - What would Ari need to assess before deciding whether Ines has gaming disorder?
+    - What might her gaming be helping her avoid, and how would that shape treatment?
+    - What would a concrete first goal look like, and how would Ari document it?
+
+takeaways:
+  - Most gaming isn't a disorder. Look for impaired control, rising priority, and harm with significant impairment.
+  - The diagnosis is still debated, so assess carefully before labeling.
+  - Start with impact, then control, function, and co-occurring conditions.
+  - Ask about spending, and screen for gambling problems when spending is heavy.
+  - Treatment evidence is promising and young. Set goals with the client and treat what gaming helps them avoid.
+  - Respond without shame, refer when needed, and document impact, pattern, and plan.
+
+closing: |
+  This is the last module of Game World Therapy. You've learned to treat games as clinical data, as a way to deliver established skills, and sometimes as the concern itself. Keep labeling evidence honestly, keep asking what games mean to your clients, and keep their welfare at the center.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - How do you tell the difference between a client's hobby and a problem?
+    - What are your own beliefs about gaming, and how might they affect your assessment?
+    - Which earlier modules' skills would you draw on for a client cutting back?
+    - Who would you refer to for severe gaming disorder or gambling problems in your area?
+    - What will you take from this course into your practice?

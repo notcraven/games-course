@@ -51,6 +51,11 @@
    "context": "Grew out of Lewinsohn's behavioral model. See Module 9."
   },
   {
+   "term": "Behavioral addiction",
+   "definition": "A repeated behavior causing significant harm or distress that the person doesn't reduce and that persists over time.",
+   "context": "Exclude intense involvement without impairment, coping, or another better explanation. See Module 21."
+  },
+  {
    "term": "Behavioral experiment",
    "definition": "A planned experiential activity, based on experimentation or observation, that tests a client's existing beliefs and helps build and test new ones.",
    "context": "From cognitive therapy (Bennett-Levy et al., 2004). Module 6 describes in-game versions."
@@ -144,6 +149,11 @@
    "term": "Emerging (evidence label)",
    "definition": "This course's label for an intervention where controlled research has tested games for that specific purpose, usually with small samples, short follow-up, or a different population.",
    "context": "See Module 2."
+  },
+  {
+   "term": "Escape motive",
+   "definition": "Playing to get away from painful feelings or problems.",
+   "context": "Strongly associated with gaming disorder symptoms. Ask what gaming helps the client avoid. See Module 21."
   },
   {
    "term": "ESRB rating",
@@ -251,9 +261,19 @@
    "context": "Popular, with a small research base. This course labels it Emerging. See Module 15."
   },
   {
+   "term": "Internet gaming disorder",
+   "definition": "The DSM-5-TR's proposed condition, listed in Section III as a condition for further study.",
+   "context": "ICD-11 lists gaming disorder as a diagnosis. See Module 21."
+  },
+  {
    "term": "Interoception",
    "definition": "How the nervous system senses, interprets, and integrates signals from inside the body, like heartbeat, breathing, and hunger (Khalsa et al., 2018).",
    "context": "Natural pauses in play, like a respawn screen, are good moments for a brief body check-in. See Module 10."
+  },
+  {
+   "term": "Loot box",
+   "definition": "An in-game item bought with real money that contains randomized contents.",
+   "context": "Spending on loot boxes is linked to problem gambling severity. Ask about it. See Module 21."
   },
   {
    "term": "Masking",

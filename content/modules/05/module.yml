@@ -1,0 +1,243 @@
+number: 5
+part: 2
+title: Mechanics as Metaphor
+subtitle: Save points, stamina bars, and fog of war
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Explain why game mechanics can work as shared language in therapy, and what the research on metaphor does and doesn't show.
+  - Describe the mechanics, dynamics, and aesthetics framework, and use it to start from how a mechanic feels to the client.
+  - Use save points and checkpoints to reframe a lapse as a reload instead of a restart.
+  - Use stamina bars and flasks to talk about pacing, rest, and different kinds of energy, while following the client's own language.
+  - Use fog of war to talk about acting with partial information, and recognize when clearing fog is regulating in itself.
+  - Build mechanic metaphors collaboratively, name where they break, and label and document them as practice-based.
+
+opening: |
+  Sam is thirty-four, a project manager three months into a stretch of burnout. Halfway through the session, he stops mid-sentence and laughs. "Honestly? I'm out of flasks, and there's no Site of Grace anywhere on the map."
+
+  His therapist, Lin, has never played Elden Ring. She knows it's a hard game, and that Sam plays it most nights. She doesn't know what a flask does, or why a Site of Grace matters.
+
+  She could nod and move on. Or she could ask Sam to explain, and find out that he just described his week more precisely than anything else he's said today.
+
+lessons:
+  - slug: lesson-1
+    title: Why mechanics make good metaphors
+    summary: What the research on metaphor in therapy shows, and why game mechanics make ready-made metaphors.
+    check:
+      prompt: In their 2023 review, what did McMullen and Tay find most consistently about metaphor in therapy?
+      options:
+        - text: Metaphors developed collaboratively with clients were linked to positive in-session outcomes
+          feedback: The evidence is sparse, and collaboration is where it points.
+          correct: true
+        - text: Therapist-chosen metaphors are more effective than client metaphors
+          feedback: The review pointed toward collaboration with the client.
+        - text: Metaphor use reliably improves end-of-treatment outcomes
+          feedback: The review called the research sparse, and links were mostly to in-session processes.
+  - slug: lesson-2
+    title: Save points and checkpoints
+    summary: Using the save point to reframe a lapse, and setting save points on purpose before hard stretches.
+    check:
+      prompt: In relapse prevention, what is the abstinence violation effect?
+      options:
+        - text: Guilt and a sense of failure after a lapse, more likely when any slip is seen as total failure
+          feedback: The save point metaphor offers another way to see a slip.
+          correct: true
+        - text: The physical effects of returning to a substance
+          feedback: It's a psychological reaction to the lapse.
+        - text: A rule that abstinence must be total
+          feedback: It's the reaction to breaking such a rule.
+  - slug: lesson-3
+    title: Stamina bars and resource meters
+    summary: Stamina, flasks, and Sites of Grace as language for pacing and energy, plus spoon theory.
+    check:
+      prompt: A client says they're “low on spoons.” What's the best response?
+      options:
+        - text: Use spoons, since it's the client's own language
+          feedback: Follow the client's metaphor. Spoon theory is well established among people with chronic illness and disability.
+          correct: true
+        - text: Translate it into a stamina bar, since that's the module's topic
+          feedback: The client already has a working metaphor. Use theirs.
+        - text: Ask them to stop using metaphors and describe it literally
+          feedback: The metaphor is doing useful work. Build on it.
+  - slug: lesson-4
+    title: Fog of war
+    summary: Fog of war as a picture of uncertainty, and why clearing fog can be soothing on its own.
+    check:
+      prompt: A client finds clearing map fog deeply calming. What should you do first?
+      options:
+        - text: Ask what clearing the fog does for them
+          feedback: It may be regulating in itself. Understand its function before turning it into a task.
+          correct: true
+        - text: Use it right away as an exposure metaphor
+          feedback: Ask first. The function matters.
+        - text: Treat it as avoidance
+          feedback: It may be rest. Module 4's questions about the sequence help you tell.
+  - slug: lesson-5
+    title: Using a mechanic metaphor well
+    summary: Building metaphors with clients, naming where they break, cautions, and documentation.
+    check:
+      prompt: A client corrects your metaphor, saying, “I have flasks, I just can't find a Site of Grace.” What does that mean?
+      options:
+        - text: The correction is clinically useful and tells you what's actually missing
+          feedback: Their version points to a lack of rest. Follow it.
+          correct: true
+        - text: You misunderstood the game and should drop the metaphor
+          feedback: The correction makes the metaphor better.
+        - text: The client is being resistant
+          feedback: Correcting a metaphor is collaboration.
+
+practice:
+  intro: Each scenario shows a moment where a game mechanic comes up in session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: Out of flasks
+      setup: Sam says, “I'm out of flasks, and there's no Site of Grace anywhere on the map.” Lin has never played Elden Ring.
+      options:
+        - text: Nod and move on to the next topic
+          feedback: You miss what may be the most precise description of his week.
+        - text: “I don't know the game. What does a flask do, and what happens at a Site of Grace?”
+          feedback: You let Sam be the expert and invite him to build the metaphor with you.
+          best: true
+        - text: “So you're burned out. Let's talk about self-care.”
+          feedback: You translate it away before you know what he meant.
+    - title: Back to square one
+      setup: A client who's been sober for four months had two drinks at a wedding. “I've ruined everything. I'm back at zero.” They play a lot of action games.
+      options:
+        - text: “Four months of work is still there. In your games, when you die, where do you go back to?”
+          feedback: You offer the save point while acknowledging the lapse, and invite the client to fill in what's still saved.
+          best: true
+        - text: “Two drinks isn't a big deal.”
+          feedback: That minimizes the lapse and the client's distress.
+        - text: “You're right, we'll need to start over.”
+          feedback: That reinforces the all-or-nothing view that makes relapse more likely.
+    - title: The empty bar
+      setup: A client describes saying yes to everything at work, then snapping at their partner every evening.
+      options:
+        - text: “You need better boundaries at work.”
+          feedback: Maybe, and you've skipped the client's own understanding.
+        - text: “If your day had a stamina bar, where would it be by 6 p.m.? What's draining it?”
+          feedback: You use a concrete image the client can work with and explore the pattern together.
+          best: true
+        - text: “Your partner probably deserves an apology.”
+          feedback: That jumps to a conclusion and skips the pattern.
+    - title: The fogged map
+      setup: An anxious client has spent three weeks researching graduate programs and can't pick one to apply to.
+      options:
+        - text: “You just need to decide.”
+          feedback: Telling someone to decide rarely helps them decide.
+        - text: “Let's research a few more programs first.”
+          feedback: More planning may keep the map fogged.
+        - text: “What part of this is still fogged? What's one small step that would clear a bit of it?”
+          feedback: You name the uncertainty and point toward learning by moving.
+          best: true
+    - title: Where it breaks
+      setup: A client with a chronic illness responds to the flask metaphor with, “Must be nice. My flasks don't refill.”
+      options:
+        - text: “Let's try a different metaphor.”
+          feedback: You may be dropping the most important thing the client just said.
+        - text: “They do eventually, if you rest enough.”
+          feedback: That dismisses the client's experience of their illness.
+        - text: “That's where the game stops fitting. Tell me what it's like when they don't refill.”
+          feedback: You name the break and follow it into what matters.
+          best: true
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: How did McMullen and Tay (2023) describe the research on metaphor in psychotherapy?
+      options:
+        - {text: "Relatively sparse, with collaborative metaphor linked to in-session engagement", correct: true}
+        - {text: "Extensive and conclusive"}
+        - {text: "Showing that metaphor harms outcomes"}
+        - {text: "Limited to children"}
+      explanation: Clinical claims about metaphor run ahead of the research.
+    - prompt: In the MDA framework, what are mechanics?
+      options:
+        - {text: The game's rules and components, correct: true}
+        - {text: The emotions the game aims to create}
+        - {text: How players behave over time}
+        - {text: The game's story}
+      explanation: Dynamics are how rules play out. Aesthetics are the emotional responses.
+    - prompt: Why start a mechanic metaphor by asking how the mechanic feels?
+      options:
+        - {text: Players experience games first through how they feel, correct: true}
+        - {text: Clients can't explain game rules}
+        - {text: Feelings are easier to document}
+        - {text: Mechanics don't matter clinically}
+      explanation: Designers build from mechanics. Players meet the game from the feeling side.
+    - prompt: In relapse prevention, what can happen after a lapse?
+      options:
+        - {text: "It can grow into a full relapse, or the person can return to their goal", correct: true}
+        - {text: It always leads to a full relapse}
+        - {text: It means treatment has failed}
+        - {text: It resets all progress to zero}
+      explanation: Hendershot et al. (2011) describe a lapse as a fork in the road.
+    - prompt: What does the save point metaphor help a client see?
+      options:
+        - {text: "A setback costs some progress, and most of it is still saved", correct: true}
+        - {text: Mistakes don't matter}
+        - {text: Life can be reloaded without cost}
+        - {text: They should avoid risks}
+      explanation: It counters all-or-nothing thinking. It still needs honesty about real losses.
+    - prompt: In Elden Ring, how do flasks refill?
+      options:
+        - {text: By resting at a Site of Grace, correct: true}
+        - {text: Automatically over time}
+        - {text: By buying them from a merchant}
+        - {text: They never refill}
+      explanation: Resting there also brings enemies back, which can open a talk about why rest feels costly.
+    - prompt: Where did spoon theory come from?
+      options:
+        - {text: "Christine Miserandino's 2003 essay about living with lupus", correct: true}
+        - {text: A cognitive behavioral therapy manual}
+        - {text: A video game resource system}
+        - {text: A study of burnout in nurses}
+      explanation: It's a community metaphor. Follow the client's language.
+    - prompt: According to Carleton (2016), how is fear of the unknown increasingly viewed?
+      options:
+        - {text: As a core transdiagnostic construct, correct: true}
+        - {text: As specific to panic disorder}
+        - {text: As a sign of avoidance only}
+        - {text: As unrelated to anxiety}
+      explanation: Discomfort with not knowing shows up across many kinds of distress.
+    - prompt: A client with chronic illness says their “flasks don't refill.” What's the best response?
+      options:
+        - {text: "Name where the metaphor breaks, and ask about their experience", correct: true}
+        - {text: Reassure them that rest will refill them}
+        - {text: Switch to a different game}
+        - {text: Drop metaphors entirely}
+      explanation: The break is often where the important material is.
+    - prompt: What evidence label fits delivering a clinical concept through a game mechanic metaphor?
+      options:
+        - {text: Practice-based, correct: true}
+        - {text: Established}
+        - {text: Emerging}
+        - {text: Contraindicated}
+      explanation: The clinical concepts may be well supported. The game delivery hasn't been tested.
+
+case_return:
+  intro: Sam told Lin, “I'm out of flasks, and there's no Site of Grace anywhere on the map.” Return to that session.
+  questions:
+    - What would you ask Sam about flasks and Sites of Grace to understand what he meant?
+    - Using Lesson 5.3, how might the two flasks help Sam tell recovering from burnout apart from having capacity for hard things?
+    - Where might the Elden Ring metaphor break for Sam, and how would you raise that?
+
+takeaways:
+  - Metaphor research is sparse, and it favors metaphors built together with the client.
+  - Players meet a mechanic as a feeling first. Start there.
+  - A save point helps clients see a lapse as a reload instead of a restart.
+  - Stamina bars and flasks give words for pacing, rest, and different kinds of energy. Follow the client's own language, including spoons.
+  - Fog of war pictures how unknowns clear by moving into them, and clearing fog can be soothing in itself.
+  - Every metaphor breaks somewhere. Name it, use it, and label the work as practice-based.
+
+closing: |
+  A mechanic the client already knows is a metaphor they've rehearsed for hours. Ask how it feels, let them teach it to you, and notice where it stops fitting. Module 6 turns from the game's rules to the player's choices, and what the class someone picks can tell you.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - What metaphors do you already use in sessions without thinking about it? Where did they come from?
+    - Think of a client who games. Which mechanic in their game might carry meaning for them?
+    - How comfortable are you asking a client to explain a game you don't know? What makes it easier or harder?
+    - Where might a save point, stamina bar, or fog of war break for someone you work with?
+    - How would you document a mechanic metaphor so another clinician could follow what you did?

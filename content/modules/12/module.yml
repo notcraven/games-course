@@ -1,0 +1,243 @@
+number: 12
+part: 3
+title: Values and Boundaries
+subtitle: The clock doesn't care if you're nice
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Define values as ACT describes them, tell values from goals, and summarize the evidence for ACT.
+  - Use games with limited time or resources to explore choosing by values.
+  - Explain experiential avoidance and how it can drive people-pleasing.
+  - Use DBT's DEAR MAN skill and a graded ladder to rehearse boundaries, starting in a game.
+  - Adapt values and boundary work to culture, family, and safety.
+  - Document values work delivered through games.
+
+opening: |
+  June is thirty-three, a project manager who says yes to every request at work and at home. She's exhausted, and she says, "I just can't stand the idea of someone being disappointed in me."
+
+  She's been playing The Blood of Dawnwalker, and it's driving her up the wall. "There isn't enough time to help everyone. I keep reloading, and someone still gets let down."
+
+  Her therapist, Felix, thinks the game might be teaching her something she can't learn by reloading.
+
+lessons:
+  - slug: lesson-1
+    title: What values are
+    summary: Values in ACT, values versus goals, the Bull's-Eye Values Survey, and the evidence.
+    check:
+      prompt: How do values differ from goals in ACT?
+      options:
+        - text: Values are ongoing directions that can't be completed
+          feedback: Goals can be checked off. Values keep guiding action.
+          correct: true
+        - text: Values are the same as goals
+          feedback: A goal can be finished. A value can't.
+        - text: Values are feelings
+          feedback: In ACT, values are about action and direction.
+  - slug: lesson-2
+    title: The clock doesn't care if you're nice
+    summary: Time as a limited resource in The Blood of Dawnwalker, and choosing by values.
+    check:
+      prompt: Why can The Blood of Dawnwalker be useful for a client who says yes to everyone?
+      options:
+        - text: The game's limited time makes the cost of each yes visible
+          feedback: Helping one character can mean another waits too long.
+          correct: true
+        - text: It rewards completing every quest
+          feedback: Completionism doesn't fit the design.
+        - text: It has no consequences
+          feedback: Time spent is gone.
+  - slug: lesson-3
+    title: Saying yes to escape a feeling
+    summary: Experiential avoidance, people-pleasing, and staying with a companion's disapproval.
+    check:
+      prompt: How does experiential avoidance keep people-pleasing going?
+      options:
+        - text: Each yes brings relief, so the person never learns the guilt would pass
+          feedback: The relief reinforces the pattern.
+          correct: true
+        - text: It makes people more assertive
+          feedback: It tends to do the opposite.
+        - text: It removes guilt permanently
+          feedback: The relief is short-term.
+  - slug: lesson-4
+    title: Rehearsing boundaries
+    summary: DBT's DEAR MAN skill and a ladder from game choices to real conversations.
+    check:
+      prompt: What does the A in DEAR MAN stand for?
+      options:
+        - text: Assert
+          feedback: Ask clearly or say no.
+          correct: true
+        - text: Apologize
+          feedback: Apologizing isn't part of DEAR MAN.
+        - text: Avoid
+          feedback: DEAR MAN is about approaching the request.
+  - slug: lesson-5
+    title: Values in context
+    summary: Culture, family, safety, cautions, and documentation.
+    check:
+      prompt: What comes first if a client's yes is protecting them from someone who may hurt them?
+      options:
+        - text: Safety planning
+          feedback: Boundary practice comes after safety is addressed.
+          correct: true
+        - text: A firm boundary right away
+          feedback: That could put the client at risk.
+        - text: DEAR MAN role-play
+          feedback: Start with safety.
+
+practice:
+  intro: Each scenario shows values and boundaries coming up in session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: Someone still gets let down
+      setup: June says, “I keep reloading Dawnwalker, and someone still gets let down.”
+      options:
+        - text: “Maybe try an easier game.”
+          feedback: You help her avoid the very thing she's struggling with.
+        - text: “Let's look at who you chose to help. What does that say about what matters to you?”
+          feedback: You turn the limit into a values conversation.
+          best: true
+        - text: “You're overthinking it.”
+          feedback: You dismiss a pattern that matters in her life.
+    - title: I can't stand it
+      setup: June says, “I just can't stand the idea of someone being disappointed in me.”
+      options:
+        - text: “What happens inside when you picture it?”
+          feedback: You invite her to notice the experience she's avoiding.
+          best: true
+        - text: “People won't be disappointed.”
+          feedback: Reassurance keeps the avoidance going.
+        - text: “Just stop caring what people think.”
+          feedback: That dismisses a value she may hold.
+    - title: It's family
+      setup: A client says, “In my family, you don't say no to your parents. That's how we show respect.”
+      options:
+        - text: “You need better boundaries with them.”
+          feedback: You impose a value the client may not share.
+        - text: “Respect sounds important to you. Are there ways you'd like to show it that also leave room for you?”
+          feedback: You honor the value and explore choice within it.
+          best: true
+        - text: “That's unhealthy.”
+          feedback: You judge a cultural norm.
+    - title: Quest giver
+      setup: A client always accepts every side quest. “It feels rude to say no, even to a game character.”
+      options:
+        - text: “Try turning one down on purpose and notice what comes up.”
+          feedback: You set up a small, safe rep.
+          best: true
+        - text: “That's silly.”
+          feedback: You dismiss a real reaction.
+        - text: “Then just keep accepting them.”
+          feedback: You skip a low-stakes chance to practice.
+    - title: The big no
+      setup: After one session, a client plans to tell their whole extended family they're done hosting holidays.
+      options:
+        - text: “Go for it.”
+          feedback: A big first step may be driven by urgency more than values.
+        - text: “What value is this protecting? Could we start with a smaller no and see how it goes?”
+          feedback: You tie it to values and suggest a graded step.
+          best: true
+        - text: “That's too much. Don't do it.”
+          feedback: You take the choice away from the client.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Which is a value, as ACT describes it?
+      options:
+        - {text: Being a caring sibling, correct: true}
+        - {text: Calling my sister on Sunday}
+        - {text: Getting a promotion}
+        - {text: Feeling happy}
+      explanation: A goal can be completed. A value keeps guiding action.
+    - prompt: What does the Bull's-Eye Values Survey ask clients to do?
+      options:
+        - {text: "Write values in four life areas and mark how close they're living to them", correct: true}
+        - {text: Rank their personality traits}
+        - {text: List their goals for the year}
+        - {text: Rate their symptoms}
+      explanation: The four areas are work or education, leisure, relationships, and personal growth or health.
+    - prompt: What did Gloster et al. (2020) find about ACT?
+      options:
+        - {text: It was efficacious across all conditions examined, correct: true}
+        - {text: It only worked for anxiety}
+        - {text: It outperformed CBT}
+        - {text: It was no better than waitlist}
+      explanation: ACT is labeled Established in this course.
+    - prompt: How does time work in The Blood of Dawnwalker?
+      options:
+        - {text: It moves forward with major actions and is limited, correct: true}
+        - {text: It never passes}
+        - {text: It runs in real time}
+        - {text: Players can buy more}
+      explanation: You can't help everyone.
+    - prompt: How do Hayes et al. (1996) describe experiential avoidance?
+      options:
+        - {text: Unwillingness to stay with inner experiences and steps to change or escape them, correct: true}
+        - {text: Avoiding physical danger}
+        - {text: Avoiding video games}
+        - {text: Forgetting memories}
+      explanation: Many forms of distress can be understood this way.
+    - prompt: Why does saying yes to escape guilt keep people-pleasing going?
+      options:
+        - {text: The relief reinforces it, correct: true}
+        - {text: It makes guilt go away for good}
+        - {text: It builds confidence}
+        - {text: It teaches assertiveness}
+      explanation: The client never learns the feeling would pass.
+    - prompt: What is DEAR MAN for?
+      options:
+        - {text: Asking for something or saying no effectively, correct: true}
+        - {text: Calming down in a crisis}
+        - {text: Mindful breathing}
+        - {text: Challenging thoughts}
+      explanation: It's a DBT interpersonal effectiveness skill.
+    - prompt: What's a good first step on a boundaries ladder?
+      options:
+        - {text: Turning down a request in a game on purpose, correct: true}
+        - {text: Confronting the hardest relationship first}
+        - {text: Cutting off family}
+        - {text: Skipping practice}
+      explanation: Then role-play, then low-stakes real requests.
+    - prompt: What comes before boundary practice with someone who may be dangerous?
+      options:
+        - {text: Safety planning, correct: true}
+        - {text: A confrontation}
+        - {text: A DEAR MAN script}
+        - {text: Nothing}
+      explanation: A boundary can raise risk without a plan.
+    - prompt: How is the game delivery of values work labeled in this course?
+      options:
+        - {text: Practice-based, correct: true}
+        - {text: Established}
+        - {text: Emerging}
+        - {text: Proven}
+      explanation: ACT itself is Established.
+
+case_return:
+  intro: June says yes to everyone and keeps reloading Dawnwalker because someone always gets let down. Return to her sessions.
+  questions:
+    - How would you use June's in-game choices to start a conversation about her values?
+    - What might June feel when a character is disappointed, and how could she practice staying with it?
+    - What would a boundaries ladder look like for June, from the game to her job?
+
+takeaways:
+  - In ACT, values are chosen directions that can't be completed. They help clients choose when they can't do everything.
+  - ACT is Established. The game delivery is Practice-based.
+  - Games with limited time make the cost of each yes visible.
+  - Saying yes to escape guilt is a form of experiential avoidance. The relief keeps the pattern going.
+  - DEAR MAN gives structure to asking and saying no. Start small and build a ladder.
+  - Respect culture and family values, and put safety first.
+
+closing: |
+  The Blood of Dawnwalker won't let anyone save everyone. For a client who has spent years trying, that limit can be a relief and a place to practice. Module 13 turns to attachment and relational patterns.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - When do you say yes to avoid a feeling? What does it cost you?
+    - What are your values as a therapist? How close are you to the bull's-eye?
+    - Think of a client who can't say no. What might they be avoiding?
+    - How do you respect a client's cultural values while supporting their boundaries?
+    - How confident are you in teaching DEAR MAN? What would help?

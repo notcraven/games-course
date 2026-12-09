@@ -28,7 +28,7 @@ parts:
       - {number: 8, title: "Distress Tolerance and Resourcing", subtitle: "Flasks, summons, and getting unstuck", live: true}
       - {number: 9, title: Behavioral Activation, subtitle: "Side quests for real life", live: true}
       - {number: 10, title: "Mindfulness and Interoception", subtitle: "Small jobs and other senses", live: true}
-      - {number: 11, title: "Narrative Therapy and Moral Agency", subtitle: "Who you become"}
+      - {number: 11, title: "Narrative Therapy and Moral Agency", subtitle: "Who you become", live: true}
       - {number: 12, title: "Values and Boundaries", subtitle: "The clock doesn't care if you're nice"}
       - {number: 13, title: "Attachment and Relational Patterns", subtitle: "What the approval meter mirrors"}
       - {number: 14, title: Grief and Loss, subtitle: "The person who made us possible"}

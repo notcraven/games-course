@@ -1,0 +1,243 @@
+number: 11
+part: 3
+title: Narrative Therapy and Moral Agency
+subtitle: Who you become
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Describe the core practices of narrative therapy and summarize the evidence, including research on agency in clients' stories.
+  - Use game language to externalize a problem while keeping the client's choices with the client.
+  - Explain what research shows about moral choices in games, and ask about choices as a window into values.
+  - Use games with real limits to explore agency, and find unique outcomes in and out of play.
+  - Use character arcs to support re-authoring without imposing a story.
+  - Document narrative work delivered through games.
+
+opening: |
+  Tomás is forty-four. His marriage ended a year ago after he had an affair, and he says, "I'm the bad guy in this story. That's just who I am now."
+
+  He's been playing Red Dead Redemption 2 every night. He's careful with Arthur's honor: he helps strangers, pays his debts, and reloads if he slips. "At least Arthur gets to make up for things."
+
+  His therapist, Imani, hears two stories in what he just said.
+
+lessons:
+  - slug: lesson-1
+    title: The stories clients tell
+    summary: What narrative therapy is, research on agency in clients' stories, and the evidence.
+    check:
+      prompt: What did Adler (2012) find about agency in clients' stories during psychotherapy?
+      options:
+        - text: Increases in agency came before improvements in mental health
+          feedback: The study showed timing. It wasn't designed to prove cause.
+          correct: true
+        - text: Agency stayed the same throughout therapy
+          feedback: Agency increased over the course of therapy.
+        - text: Agency only changed after mental health improved
+          feedback: The changes in agency came first.
+  - slug: lesson-2
+    title: Externalizing the problem
+    summary: Separating the person from the problem, relative influence questions, and game language.
+    check:
+      prompt: Which is an externalizing question?
+      options:
+        - text: “When have you dodged one of the depression's moves?”
+          feedback: It treats the problem as separate and asks about the client's influence.
+          correct: true
+        - text: “Why are you so depressed?”
+          feedback: That locates the problem inside the person.
+        - text: “Are you a depressed person?”
+          feedback: That fuses the person and the problem.
+  - slug: lesson-3
+    title: Choices that feel real
+    summary: Research on moral choice in games, morality systems, and asking about choices.
+    check:
+      prompt: What did Weaver and Lewis (2012) find in players of Fallout 3?
+      options:
+        - text: Most treated the characters as if the interactions were real
+          feedback: And their moral values predicted their choices.
+          correct: true
+        - text: Most players ignored moral choices
+          feedback: Most made moral decisions.
+        - text: Harming characters made the game less enjoyable
+          feedback: It increased guilt without lowering enjoyment.
+  - slug: lesson-4
+    title: Agency within limits
+    summary: Games where you can't do everything, and finding unique outcomes.
+    check:
+      prompt: What is a unique outcome in narrative therapy?
+      options:
+        - text: An event the problem story wouldn't predict
+          feedback: Like a time the client resisted the problem.
+          correct: true
+        - text: The best possible ending
+          feedback: Unique outcomes are often small.
+        - text: A rare game achievement
+          feedback: Though a game moment can be one.
+  - slug: lesson-5
+    title: Who you become
+    summary: Re-authoring, character arcs, cautions, and documentation.
+    check:
+      prompt: What's an important caution in re-authoring?
+      options:
+        - text: Let the client choose the story
+          feedback: Pushing a hopeful arc can feel dismissive.
+          correct: true
+        - text: Always aim for a redemption arc
+          feedback: Some clients don't want one, and some harms aren't theirs to make up for.
+        - text: Leave out what the client did
+          feedback: For a client who harmed someone, the new story includes it.
+
+practice:
+  intro: Each scenario shows narrative work coming up in session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: The bad guy
+      setup: Tomás says, “I'm the bad guy in this story. That's just who I am now.”
+      options:
+        - text: “You're not a bad guy.”
+          feedback: Reassurance skips his experience and the harm he's naming.
+        - text: “That sounds like a story that's gotten loud. Are there times this year it hasn't told the whole truth about you?”
+          feedback: You externalize the story and invite unique outcomes.
+          best: true
+        - text: “Well, you did have an affair.”
+          feedback: You confirm the problem story without opening anything new.
+    - title: Make up for things
+      setup: Tomás says, “At least Arthur gets to make up for things.”
+      options:
+        - text: “It's just a game.”
+          feedback: You dismiss what the game means to him.
+        - text: “What does making up for things look like for Arthur? What might it look like for you?”
+          feedback: You use the arc to open a conversation about his own next chapter.
+          best: true
+        - text: “You can make up for it too, so don't worry.”
+          feedback: That promises an outcome and skips the work.
+    - title: The fog
+      setup: A client says their anxiety is “like fog in a game. I can't see anything past the next step.”
+      options:
+        - text: “When has the fog been thinner?”
+          feedback: You use their metaphor to look for unique outcomes.
+          best: true
+        - text: “Let's call it anxiety instead.”
+          feedback: You drop the client's own language.
+        - text: “Fog isn't real.”
+          feedback: You miss the meaning in the metaphor.
+    - title: Only one
+      setup: A client still upset about Virmire in Mass Effect says, “I had to let one of them die. I hate that.”
+      options:
+        - text: “Look up a mod that saves both.”
+          feedback: You help them skip the choice instead of exploring it.
+        - text: “Who did you choose? How did you decide?”
+          feedback: You look at agency inside the limits.
+          best: true
+        - text: “That's a design flaw.”
+          feedback: You skip the client's reaction.
+    - title: Ruthless
+      setup: A client mentions they always play Renegade in Mass Effect. “Being nice is boring.”
+      options:
+        - text: “That's concerning.”
+          feedback: You interpret before you understand.
+        - text: “What's fun about playing Renegade?”
+          feedback: You stay curious about the choice.
+          best: true
+        - text: “You should try being nice for once.”
+          feedback: You push a choice instead of exploring it.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Who set out narrative therapy in Narrative Means to Therapeutic Ends?
+      options:
+        - {text: Michael White and David Epston, correct: true}
+        - {text: Aaron Beck}
+        - {text: Marsha Linehan}
+        - {text: Carl Rogers}
+      explanation: The book was published in 1990.
+    - prompt: What does externalizing do?
+      options:
+        - {text: Separates the person from the problem, correct: true}
+        - {text: Blames other people}
+        - {text: Ignores the problem}
+        - {text: Diagnoses the client}
+      explanation: The problem becomes something to push back against.
+    - prompt: What do relative influence questions map?
+      options:
+        - {text: How much the problem shapes the person and how much the person shapes the problem, correct: true}
+        - {text: Who has more power in a family}
+        - {text: How much a game influences mood}
+        - {text: Symptom severity}
+      explanation: A problem story tends to leave out the client's own influence.
+    - prompt: How did Hu et al. (2024) rate the certainty of evidence for narrative therapy for depressive symptoms?
+      options:
+        - {text: Very low, correct: true}
+        - {text: High}
+        - {text: Moderate}
+        - {text: They didn't rate it}
+      explanation: The effect was large, and the certainty very low. This module labels narrative therapy Emerging.
+    - prompt: What did Adler (2012) find came first?
+      options:
+        - {text: Increases in agency, correct: true}
+        - {text: Improvements in mental health}
+        - {text: Increases in coherence}
+        - {text: Neither changed}
+      explanation: The design shows timing without proving cause.
+    - prompt: In Weaver and Lewis (2012), what predicted players' in-game choices?
+      options:
+        - {text: Their moral values, correct: true}
+        - {text: Their age}
+        - {text: Game difficulty}
+        - {text: How long they played}
+      explanation: Most players treated the characters as if they were real.
+    - prompt: What should stay with the client when you externalize?
+      options:
+        - {text: Their choices and responsibilities, correct: true}
+        - {text: The problem}
+        - {text: Their symptoms}
+        - {text: Nothing}
+      explanation: Externalize depression or shame, and keep choices with the client.
+    - prompt: What can a forced choice like Virmire in Mass Effect show about agency?
+      options:
+        - {text: Agency includes choosing on purpose inside real limits, correct: true}
+        - {text: Agency means doing everything}
+        - {text: Choices don't matter}
+        - {text: Limits make agency impossible}
+      explanation: Every choice costs something.
+    - prompt: What are the two kinds of questions for building out a unique outcome?
+      options:
+        - {text: What happened and what it meant, correct: true}
+        - {text: Why and why not}
+        - {text: Past and present symptoms}
+        - {text: Thoughts and feelings}
+      explanation: Then link the outcome to the rest of the client's life.
+    - prompt: How is the game delivery of narrative therapy labeled in this course?
+      options:
+        - {text: Practice-based, correct: true}
+        - {text: Established}
+        - {text: Emerging}
+        - {text: Proven}
+      explanation: Narrative therapy itself is labeled Emerging.
+
+case_return:
+  intro: Tomás calls himself “the bad guy” and carefully keeps Arthur's honor high so he can “make up for things.” Return to his sessions.
+  questions:
+    - How might you help Tomás externalize the story that he's “the bad guy” while keeping responsibility for the affair with him?
+    - What unique outcomes might you look for in his past year?
+    - How could Arthur's arc help Tomás describe the next chapter he wants?
+
+takeaways:
+  - Narrative therapy separates people from problems and builds the stories clients prefer. Its evidence is Emerging.
+  - Growing agency in clients' stories has been linked to improving mental health.
+  - Game language can give a problem a shape. Externalize the problem and keep choices with the client.
+  - Players tend to treat moral choices in games as real, and their values show up in what they choose.
+  - Games with real limits can show that agency means choosing on purpose.
+  - Let the client choose their story. A redemption arc isn't required.
+
+closing: |
+  A client who keeps Arthur Morgan honorable may be rehearsing the person they want to become. The work is helping them notice the times they've already been that person. Module 12 turns to values and boundaries.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - What story do you tell about yourself as a therapist? Where did it come from?
+    - Think of a client whose problem story is loud. What unique outcomes might you have missed?
+    - What game choice has stuck with you? What does it say about what you value?
+    - How do you balance externalizing with responsibility when a client has harmed someone?
+    - How confident are you in using narrative practices? What training would help?

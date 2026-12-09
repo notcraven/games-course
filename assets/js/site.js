@@ -2,7 +2,7 @@
    Everything is stored in this browser only. */
 {
   const STEPS = window.BA_STEPS || {};
-  const PKEY = "ba-progress-v1";
+  const PKEY = "gwt-progress-v1";
 
   const store = {
     get(k, fallback) {
@@ -22,15 +22,15 @@
   const isDone = (k) => !!progress[k];
   const setDone = (k, v) => { if (v) progress[k] = true; else delete progress[k]; store.set(PKEY, progress); paint(); };
   /* Partial progress: steps the learner has opened, and the exact place they were last. */
-  const started = store.get("ba-started-v1", {});
+  const started = store.get("gwt-started-v1", {});
   const isStarted = (k) => !!started[k] && !isDone(k);
-  const markStarted = (k) => { if (!started[k]) { started[k] = true; store.set("ba-started-v1", started); } };
-  const setLast = (step, screen, total) => store.set("ba-last", { step, screen: screen || null, total: total || null });
-  const lastPlace = () => { const l = store.get("ba-last", null); return l && l.step && !isDone(l.step) ? l : null; };
+  const markStarted = (k) => { if (!started[k]) { started[k] = true; store.set("gwt-started-v1", started); } };
+  const setLast = (step, screen, total) => store.set("gwt-last", { step, screen: screen || null, total: total || null });
+  const lastPlace = () => { const l = store.get("gwt-last", null); return l && l.step && !isDone(l.step) ? l : null; };
   const placeHref = (l) => l.step.split("/")[1] + ".html" + (l.screen ? "#s" + l.screen : "");
   const placeText = (l) => ((window.BA_TITLES || {})[l.step] || "your last step")
     + (l.screen && l.total > 1 ? `, section ${l.screen} of ${l.total}` : "");
-  const canStore = (() => { try { localStorage.setItem("ba-test", "1"); localStorage.removeItem("ba-test"); return true; } catch (e) { return false; } })();
+  const canStore = (() => { try { localStorage.setItem("gwt-test", "1"); localStorage.removeItem("gwt-test"); return true; } catch (e) { return false; } })();
 
   function paint() {
     $$("[data-step]").forEach((el) => {
@@ -159,10 +159,10 @@
     });
   });
 
-  /* ---------- Appendix E: advocacy self-assessment (saved as ba-advocacy) ---------- */
+  /* ---------- Appendix E: advocacy self-assessment (saved as gwt-advocacy) ---------- */
   const adv = $("[data-adv]");
   if (adv) {
-    const KEY = "ba-advocacy";
+    const KEY = "gwt-advocacy";
     let saved = store.get(KEY, { rate: {}, pri: {}, fields: {} });
     const rates = $$("[data-adv-rate]", adv), pris = $$("[data-adv-pri]", adv), fields = $$("[data-adv-field]", adv);
     const advStatus = $("[data-adv-status]", adv);
@@ -214,7 +214,7 @@
 
   /* ---------- final assessment status (home and My progress) ---------- */
   $$("[data-final-status]").forEach((el) => {
-    const best = store.get("ba-quiz-final", null);
+    const best = store.get("gwt-quiz-final", null);
     el.textContent = isDone("final") ? `Passed. Your best score is ${Number(best)}%.`
       : best !== null ? `Your best score so far is ${Number(best)}%. You need 80% to pass.` : "Not taken yet.";
   });
@@ -224,10 +224,10 @@
     const result = $(".quiz-result", form);
     const retake = $("[data-retake]", form);
     const pass = +form.dataset.pass || 80;
-    const best = store.get("ba-quiz-" + form.dataset.key, null);
+    const best = store.get("gwt-quiz-" + form.dataset.key, null);
     if (best !== null) result.innerHTML = `<p>Your best score so far: ${Number(best)}%.</p>`;
     // Long forms (the final assessment) keep unsubmitted answers so a learner can stop partway.
-    const ansKey = form.hasAttribute("data-save-answers") ? "ba-answers-" + form.dataset.key : null;
+    const ansKey = form.hasAttribute("data-save-answers") ? "gwt-answers-" + form.dataset.key : null;
     if (ansKey) {
       const saved = store.get(ansKey, {});
       for (const [name, val] of Object.entries(saved)) {
@@ -267,8 +267,8 @@
       });
       const pct = Math.round((100 * right) / qs.length);
       const passed = pct >= pass;
-      const prevBest = store.get("ba-quiz-" + form.dataset.key, 0);
-      store.set("ba-quiz-" + form.dataset.key, Math.max(prevBest, pct));
+      const prevBest = store.get("gwt-quiz-" + form.dataset.key, 0);
+      store.set("gwt-quiz-" + form.dataset.key, Math.max(prevBest, pct));
       if (passed) setDone(form.dataset.key, true);
       if (ansKey) { try { localStorage.removeItem(ansKey); } catch (e) { /* ignore */ } }
       result.className = "quiz-result" + (passed ? " pass" : "");
@@ -293,7 +293,7 @@
 
   /* ---------- reflection notes ---------- */
   $$("[data-reflect]").forEach((sec) => {
-    const key = "ba-notes-" + sec.dataset.reflect;
+    const key = "gwt-notes-" + sec.dataset.reflect;
     const status = $(".rq-status", sec);
     const areas = $$("textarea[data-note]", sec);
     let notes = store.get(key, {});
@@ -365,7 +365,7 @@
 
 
   /* ---------- reading settings ---------- */
-  const RS_KEY = "ba-reading";
+  const RS_KEY = "gwt-reading";
   const rsDefaults = { theme: "dark", size: "md", spacing: "md", width: "md", focus: "off" };
   let rs = Object.assign({}, rsDefaults, store.get(RS_KEY, {}));
   const html = document.documentElement;
@@ -478,9 +478,9 @@
     if (!allRecorded && !hasSynth) { /* nothing to fall back on */ }
     listen.hidden = false;
     if (iosNote && isIOS && !allRecorded) iosNote.hidden = false;   // silent mode only mutes the device voice
-    rateSel.value = String(store.get("ba-listen-rate", "1"));
+    rateSel.value = String(store.get("gwt-listen-rate", "1"));
     const rate = () => parseFloat(rateSel.value) || 1;
-    rateSel.addEventListener("change", () => { store.set("ba-listen-rate", rateSel.value); player.playbackRate = rate(); });
+    rateSel.addEventListener("change", () => { store.set("gwt-listen-rate", rateSel.value); player.playbackRate = rate(); });
 
     // Keep playing: at the end of a section, go on to the next section, then the next lesson.
     const lessonEl = $("[data-lesson]");
@@ -488,8 +488,8 @@
     const autoBox = $("[data-listen-auto]", listen);
     if (lessonEl && autoWrap) {
       autoWrap.hidden = false;
-      autoBox.checked = !!store.get("ba-listen-auto", false);
-      autoBox.addEventListener("change", () => store.set("ba-listen-auto", autoBox.checked));
+      autoBox.checked = !!store.get("gwt-listen-auto", false);
+      autoBox.addEventListener("change", () => store.set("gwt-listen-auto", autoBox.checked));
     }
     const autoOn = () => !!(lessonEl && autoBox && autoBox.checked);
     const nextLessonLink = () => {
@@ -508,7 +508,7 @@
       const link = nextLessonLink();
       if (link) {
         gen++;
-        try { sessionStorage.setItem("ba-autoplay", String(Date.now())); } catch (e) { /* ignore */ }
+        try { sessionStorage.setItem("gwt-autoplay", String(Date.now())); } catch (e) { /* ignore */ }
         status.textContent = "Going on to the next lesson…";
         window.location.href = link.href;
         return true;
@@ -639,7 +639,7 @@
     }
     // Arriving from "Keep playing": start this lesson from its first section.
     let auto = null;
-    try { auto = sessionStorage.getItem("ba-autoplay"); sessionStorage.removeItem("ba-autoplay"); } catch (e) { /* ignore */ }
+    try { auto = sessionStorage.getItem("gwt-autoplay"); sessionStorage.removeItem("gwt-autoplay"); } catch (e) { /* ignore */ }
     if (auto && autoOn() && Date.now() - Number(auto) < 120000) {
       document.dispatchEvent(new CustomEvent("ba:section", { detail: 1 }));
       setTimeout(() => {
@@ -708,7 +708,7 @@
     const end = $("[data-lesson-end]", lesson);
     const tocLinks = $$("[data-goto]", lesson);
     const toc = $("[data-toc]", lesson);
-    const posKey = "ba-pos-" + lesson.dataset.lesson;
+    const posKey = "gwt-pos-" + lesson.dataset.lesson;
     /* Reaching the end of a lesson counts it as complete; the button below still undoes it. */
     const autoComplete = () => {
       const k = lesson.dataset.lesson;
@@ -717,7 +717,7 @@
       const msg = $(".complete-msg", end);
       if (msg) msg.textContent = "Marked complete because you reached the end. Use the button to undo.";
     };
-    let view = store.get("ba-view", "step");
+    let view = store.get("gwt-view", "step");
     let cur = 1;
     const seen = new Set(store.get(posKey + "-seen", []));
     const fromHash = () => { const m = location.hash.match(/^#s(\d+)$/); return m ? Math.min(Math.max(+m[1], 1), total) : null; };
@@ -771,7 +771,7 @@
       next.addEventListener("click", () => go(cur + 1));
       tocLinks.forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); go(+a.dataset.goto); }));
       $$(".vs-btn", lesson).forEach((b) => b.addEventListener("click", () => {
-        view = b.dataset.view; store.set("ba-view", view); toc.open = view === "all"; render(false);
+        view = b.dataset.view; store.set("gwt-view", view); toc.open = view === "all"; render(false);
         if (view === "all") screens[cur - 1].scrollIntoView();
       }));
       window.addEventListener("hashchange", () => { const h = fromHash(); if (h && h !== cur) go(h); });
@@ -795,12 +795,14 @@
   const ppPage = $("[data-progress-page]");
   if (ppPage) {
     const APP = "game-world-therapy";
+    // progress files and transfer codes made before December 2026 use the old "ba-" key prefix
+    const fromOld = (k) => (typeof k === "string" && k.startsWith("ba-") ? "gwt-" + k.slice(3) : k);
     const ours = () => {
       const out = {};
       try {
         for (let i = 0; i < localStorage.length; i++) {
           const k = localStorage.key(i);
-          if (k && k.startsWith("ba-")) out[k] = localStorage.getItem(k);
+          if (k && k.startsWith("gwt-")) out[k] = localStorage.getItem(k);
         }
       } catch (e) { /* storage unavailable */ }
       return out;
@@ -811,27 +813,27 @@
     };
     const summarize = (data) => {
       let prog = {};
-      try { prog = JSON.parse(data["ba-progress-v1"] || "{}"); } catch (e) { prog = {}; }
+      try { prog = JSON.parse(data["gwt-progress-v1"] || "{}"); } catch (e) { prog = {}; }
       const parts = Object.keys(STEPS).sort().map((slug) => {
         const steps = STEPS[slug];
         const n = steps.filter((k) => prog[k]).length;
         return `Module ${Number(slug)}: ${n} of ${steps.length} steps`;
       });
-      const notes = Object.keys(data).filter((k) => k.startsWith("ba-notes-")).length;
+      const notes = Object.keys(data).filter((k) => k.startsWith("gwt-notes-")).length;
       if (prog["final"]) parts.push("final assessment passed");
       return parts.join("; ") + (notes ? `; reflection notes for ${notes} module${notes > 1 ? "s" : ""}` : "");
     };
 
     // best quiz scores in the summary
     $$("[data-best]", ppPage).forEach((el) => {
-      const best = store.get("ba-quiz-" + el.dataset.best, null);
+      const best = store.get("gwt-quiz-" + el.dataset.best, null);
       if (best !== null) el.textContent = ` · best knowledge check score ${Number(best)}%`;
     });
 
     // flash message after a restore (the page reloads to apply everything)
     try {
-      const flash = JSON.parse(sessionStorage.getItem("ba-flash") || "null");
-      if (flash) { const el = $(`[data-pp-${flash.where}-status]`); if (el) el.textContent = flash.text; sessionStorage.removeItem("ba-flash"); }
+      const flash = JSON.parse(sessionStorage.getItem("gwt-flash") || "null");
+      if (flash) { const el = $(`[data-pp-${flash.where}-status]`); if (el) el.textContent = flash.text; sessionStorage.removeItem("gwt-flash"); }
     } catch (e) { /* ignore */ }
 
     const saveStatus = $("[data-pp-save-status]");
@@ -860,8 +862,8 @@
     const restoreStatus = $("[data-pp-restore-status]");
     let pending = null;
     let pendingMode = "file";
-    const DEVICE_KEYS = ["ba-reading", "ba-view", "ba-listen-rate", "ba-listen-auto"];
-    const isNote = (k) => k.startsWith("ba-notes-");
+    const DEVICE_KEYS = ["gwt-reading", "gwt-view", "gwt-listen-rate", "gwt-listen-auto"];
+    const isNote = (k) => k.startsWith("gwt-notes-");
     const fail = (msg) => { pending = null; preview.hidden = true; restoreStatus.classList.add("is-error"); restoreStatus.textContent = msg; fileInput.value = ""; };
     fileInput.addEventListener("change", () => {
       restoreStatus.textContent = ""; restoreStatus.classList.remove("is-error");
@@ -875,8 +877,9 @@
         if (!parsed || parsed.app !== APP || typeof parsed.data !== "object" || parsed.data === null)
           return fail("That file isn't a Game World Therapy progress file.");
         const data = {};
-        for (const [k, v] of Object.entries(parsed.data)) {
-          if (typeof k === "string" && k.startsWith("ba-") && typeof v === "string") data[k] = v;
+        for (const [k0, v] of Object.entries(parsed.data)) {
+          const k = fromOld(k0);
+          if (typeof k === "string" && k.startsWith("gwt-") && typeof v === "string") data[k] = v;
         }
         if (!Object.keys(data).length) return fail("That progress file is empty.");
         pending = data; pendingMode = "file";
@@ -900,7 +903,7 @@
           localStorage.removeItem(k);
         });
         for (const [k, v] of Object.entries(pending)) localStorage.setItem(k, v);
-        sessionStorage.setItem("ba-flash", JSON.stringify({ where: "restore", text: pendingMode === "transfer"
+        sessionStorage.setItem("gwt-flash", JSON.stringify({ where: "restore", text: pendingMode === "transfer"
           ? "Progress moved. Everything from your other device is now in this browser."
           : "Progress restored. Everything from the file is back in place." }));
       } catch (e) {
@@ -949,7 +952,7 @@
       for (const [k, v] of Object.entries(ours())) {
         if (DEVICE_KEYS.includes(k) || (isNote(k) && !withNotes)) continue;
         // a finished lesson doesn't need its saved section, which keeps the code small enough to scan
-        const pos = k.match(/^ba-pos-(.+?)(-seen)?$/);
+        const pos = k.match(/^gwt-pos-(.+?)(-seen)?$/);
         if (pos && progress[pos[1]]) continue;
         data[k] = v;
       }
@@ -980,7 +983,7 @@
       unpack(code).then((parsed) => {
         if (!parsed || parsed.app !== APP || typeof parsed.data !== "object" || parsed.data === null) throw new Error("bad");
         const data = {};
-        for (const [k, v] of Object.entries(parsed.data)) if (k.startsWith("ba-") && typeof v === "string") data[k] = v;
+        for (const [k0, v] of Object.entries(parsed.data)) { const k = fromOld(k0); if (k.startsWith("gwt-") && typeof v === "string") data[k] = v; }
         if (!Object.keys(data).length) throw new Error("bad");
         pending = data; pendingMode = "transfer";
         const when = new Date(parsed.saved);
@@ -1002,7 +1005,7 @@
     clearBtn.addEventListener("click", () => {
       if (!armed) { armed = true; clearBtn.textContent = "Click again to erase everything"; clearStatus.textContent = ""; return; }
       try { Object.keys(ours()).forEach((k) => localStorage.removeItem(k)); } catch (e) { /* ignore */ }
-      try { sessionStorage.setItem("ba-flash", JSON.stringify({ where: "clear", text: "All progress was cleared from this browser." })); } catch (e) { /* ignore */ }
+      try { sessionStorage.setItem("gwt-flash", JSON.stringify({ where: "clear", text: "All progress was cleared from this browser." })); } catch (e) { /* ignore */ }
       location.reload();
     });
     clearBtn.addEventListener("blur", () => { armed = false; clearBtn.textContent = "Clear all progress"; });
@@ -1010,7 +1013,7 @@
 
   /* ---------- practice audit (Module 3 step and Appendix C page) ---------- */
   $$("[data-audit]").forEach((root) => {
-    const key = "ba-audit-" + root.dataset.audit;
+    const key = "gwt-audit-" + root.dataset.audit;
     const status = $("[data-audit-status]", root);
     const inputs = $$("[data-audit-input]", root);
     const fields = $$("[data-audit-field]", root);
@@ -1077,20 +1080,20 @@
     tally();
   });
 
-  /* practice audit step: office or telehealth version (choice kept in ba-audit-version) */
+  /* practice audit step: office or telehealth version (choice kept in gwt-audit-version) */
   $$("[data-audit-version]").forEach((fs) => {
     const radios = $$("input[type=radio]", fs);
     const show = (key) => {
       $$("[data-audit-variant]").forEach((r) => { r.hidden = r.dataset.auditVariant !== key; });
       radios.forEach((r) => { r.checked = r.value === key; });
     };
-    const savedV = store.get("ba-audit-version", null);
+    const savedV = store.get("gwt-audit-version", null);
     if (savedV && radios.some((r) => r.value === savedV)) show(savedV);
-    radios.forEach((r) => r.addEventListener("change", () => { show(r.value); store.set("ba-audit-version", r.value); }));
+    radios.forEach((r) => r.addEventListener("change", () => { show(r.value); store.set("gwt-audit-version", r.value); }));
   });
 
   /* ---------- pre-course quiz: instant feedback, one question at a time, not scored ---------- */
-  const PRE = "ba-precourse";
+  const PRE = "gwt-precourse";
   const preState = () => { const s = store.get(PRE, {}); s.a = s.a || {}; return s; };
   $$("[data-pre-status]").forEach((el) => {
     const n = Object.keys(preState().a).length, t = +el.dataset.preStatus;

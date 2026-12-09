@@ -7,10 +7,10 @@ SITE = os.path.join(os.path.dirname(__file__), "..", "..", "_site")
 src = open('/tmp/node_modules/axe-core/axe.min.js').read()
 pages = sorted(os.path.relpath(p, SITE) for p in glob.glob(SITE + "/**/*.html", recursive=True))
 MODES = {
-  "dark": "localStorage.setItem('ba-view',JSON.stringify('all'))",
-  "light": "localStorage.setItem('ba-view',JSON.stringify('all'));localStorage.setItem('ba-reading',JSON.stringify({theme:'light'}))",
-  "dark-focus": "localStorage.setItem('ba-view',JSON.stringify('all'));localStorage.setItem('ba-reading',JSON.stringify({focus:'on'}))",
-  "light-focus": "localStorage.setItem('ba-view',JSON.stringify('all'));localStorage.setItem('ba-reading',JSON.stringify({theme:'light',focus:'on'}))",
+  "dark": "localStorage.setItem('gwt-view',JSON.stringify('all'))",
+  "light": "localStorage.setItem('gwt-view',JSON.stringify('all'));localStorage.setItem('gwt-reading',JSON.stringify({theme:'light'}))",
+  "dark-focus": "localStorage.setItem('gwt-view',JSON.stringify('all'));localStorage.setItem('gwt-reading',JSON.stringify({focus:'on'}))",
+  "light-focus": "localStorage.setItem('gwt-view',JSON.stringify('all'));localStorage.setItem('gwt-reading',JSON.stringify({theme:'light',focus:'on'}))",
 }
 REVEAL = """() => {
   document.querySelectorAll('main [hidden], .fb, .audit-yours, [data-show-all], .q-result, .quiz-result').forEach(e => e.hidden = false);

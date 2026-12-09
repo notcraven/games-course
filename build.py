@@ -284,6 +284,7 @@ def build():
     cur = yaml.safe_load((CONTENT / "curriculum.yml").read_text(encoding="utf-8"))
     site = cur["site"]
     env.globals["site"] = site
+    env.globals["site_url"] = SITE_URL
     modules = {}
     for part in cur["parts"]:
         for m in part["modules"]:

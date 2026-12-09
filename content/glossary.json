@@ -11,6 +11,21 @@
    "context": "The save point metaphor offers clients another way to see a lapse. See Module 5."
   },
   {
+   "term": "Approval system",
+   "definition": "A game mechanic that tracks how companion characters feel about the player's choices, often opening or closing relationships.",
+   "context": "Can make a client's reactions to disapproval visible. See Module 6."
+  },
+  {
+   "term": "Attachment anxiety and avoidance",
+   "definition": "The two broad dimensions of adult attachment. Anxiety involves worry about being underappreciated or abandoned; avoidance involves discomfort with closeness and reliance on oneself.",
+   "context": "They can change over time, and a game choice can't assess them. See Module 6."
+  },
+  {
+   "term": "Behavioral experiment",
+   "definition": "A planned experiential activity, based on experimentation or observation, that tests a client's existing beliefs and helps build and test new ones.",
+   "context": "From cognitive therapy (Bennett-Levy et al., 2004). Module 6 describes in-game versions."
+  },
+  {
    "term": "Commercial off-the-shelf (COTS) games",
    "definition": "Games made for entertainment and sold to the public, as opposed to games designed for treatment.",
    "context": "Most of the games your clients play are COTS games. Module 1 covers the small research base on using them in interventions."
@@ -89,6 +104,11 @@
    "term": "Mechanics, dynamics, and aesthetics (MDA)",
    "definition": "A game design framework that splits games into mechanics (rules and components), dynamics (how those rules play out as the player acts), and aesthetics (the emotional responses the game aims to produce).",
    "context": "Players meet a game through aesthetics first, so a mechanic metaphor works best starting from how it feels. See Module 5."
+  },
+  {
+   "term": "Mood management theory",
+   "definition": "Zillmann's (1988) proposal that people arrange their media environment to ease and shorten bad moods and prolong good ones, often without conscious intent.",
+   "context": "Helps explain why clients reach for certain games or classes when they're hurting. See Module 6."
   },
   {
    "term": "Personal virtual relationship",

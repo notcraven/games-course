@@ -19,7 +19,7 @@ parts:
     blurb: Game mechanics as shared language, and playstyle as clinical information.
     modules:
       - {number: 5, title: Mechanics as Metaphor, subtitle: "Save points, stamina bars, and fog of war", live: true}
-      - {number: 6, title: Playstyle as Clinical Data, subtitle: "The class you choose and the approval you chase"}
+      - {number: 6, title: Playstyle as Clinical Data, subtitle: "The class you choose and the approval you chase", live: true}
   - number: 3
     title: Interventions by Modality
     blurb: Established skills delivered through game examples, each labeled by evidence level.

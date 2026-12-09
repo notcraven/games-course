@@ -1,0 +1,243 @@
+number: 6
+part: 2
+title: Playstyle as Clinical Data
+subtitle: The class you choose and the approval you chase
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Explain how mood management and ideal-self research help account for players' choices in games.
+  - Ask about a client's game choices in ways that treat playstyle as a hypothesis, with room for ordinary explanations.
+  - Explore what a client's class choice might do for them, including whether it matches or changes their state.
+  - Describe the anxiety and avoidance dimensions of adult attachment, and use approval systems to open a conversation about disapproval.
+  - Check in-game patterns against the client's offline life, account for context, and document without type labels.
+  - Design a simple in-game behavioral experiment and connect it to small real-world steps.
+
+opening: |
+  Priya is thirty-one, an ER nurse who says yes to every extra shift. Early in the session, she mentions, almost as a joke, that she reloaded her Dragon Age save four times last night. "Cassandra disapproved. I couldn't stand it."
+
+  Her therapist, Owen, has been trying for weeks to get Priya to talk about what happens when she says no to people. She usually changes the subject.
+
+  This time, she brought it up herself, through a game.
+
+lessons:
+  - slug: lesson-1
+    title: Choices as clinical data
+    summary: What mood management and ideal-self research suggest about game choices, and how to hold those choices loosely.
+    check:
+      prompt: What did Bessière, Seay, and Kiesler (2007) find about World of Warcraft characters?
+      options:
+        - text: Players rated their characters more favorably than themselves, especially players with lower well-being
+          feedback: Characters can show something about who the player wants to be.
+          correct: true
+        - text: Players built characters identical to themselves
+          feedback: Characters tended to be rated more favorably than the players rated themselves.
+        - text: Character choices predicted attachment style
+          feedback: The study looked at ideal self and well-being. No game choice has been validated as an attachment measure.
+  - slug: lesson-2
+    title: The class you choose
+    summary: Listening for what a class does for a client, and whether it matches or changes how they feel.
+    check:
+      prompt: A client says they always play Barbarian after a bad day. What's the best first question?
+      options:
+        - text: “What's your body like when you reach for it, and what does it do for you?”
+          feedback: You ask about state and function before assuming what it means.
+          correct: true
+        - text: “Do you have trouble with anger?”
+          feedback: That jumps to a conclusion the client hasn't offered.
+        - text: “You should try a calmer class.”
+          feedback: You don't know yet what the Barbarian is doing for them.
+  - slug: lesson-3
+    title: The approval you chase
+    summary: Approval systems, the anxiety and avoidance dimensions of adult attachment, and five ways players handle approval.
+    check:
+      prompt: What are the two broad dimensions of adult attachment described by Brennan et al. (1998)?
+      options:
+        - text: Anxiety and avoidance
+          feedback: These two dimensions organize most adult attachment self-report measures.
+          correct: true
+        - text: Approval and disapproval
+          feedback: Those are game mechanics.
+        - text: Trust and loyalty
+          feedback: Related ideas. The research identifies anxiety and avoidance.
+  - slug: lesson-4
+    title: Reading choices without diagnosing
+    summary: Checking in-game patterns against offline life, accounting for context, and documenting carefully.
+    check:
+      prompt: A client reloads whenever a companion disapproves. What should you do before building on that?
+      options:
+        - text: Ask about it and check whether the pattern shows up in their offline life
+          feedback: The same behavior can have very different meanings.
+          correct: true
+        - text: Document anxious attachment
+          feedback: A game choice isn't an attachment assessment.
+        - text: Ignore it, since it's just a game
+          feedback: It may be worth exploring. Ask first.
+  - slug: lesson-5
+    title: From noticing to practicing
+    summary: In-game behavioral experiments, carrying learning into real life, and protecting what the client cares about.
+    check:
+      prompt: What makes a behavioral experiment useful whatever the outcome?
+      options:
+        - text: The client learns something either way, whether the prediction holds or not
+          feedback: Design experiments so any outcome teaches something.
+          correct: true
+        - text: The client always succeeds
+          feedback: Success isn't guaranteed, and that's fine.
+        - text: The therapist decides what the result means
+          feedback: The client and therapist look at the result together.
+
+practice:
+  intro: Each scenario shows a moment where a client's playstyle comes up, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: Four reloads
+      setup: Priya says she reloaded her Dragon Age save four times last night because Cassandra disapproved. “I couldn't stand it.”
+      options:
+        - text: “That sounds like people-pleasing.”
+          feedback: You label it before Priya has explored it, and she may close the topic.
+        - text: “What was it like when she disapproved? What did you feel before you hit reload?”
+          feedback: You follow her into the moment and let her find the connection herself.
+          best: true
+        - text: “Ha, I've done that too. Anyway, back to work stress.”
+          feedback: You miss the opening she just gave you.
+    - title: The default class
+      setup: A client always plays Rogue. You start to wonder about hypervigilance.
+      options:
+        - text: “I wonder if Rogue reflects hypervigilance for you.”
+          feedback: You hand the client your hypothesis before you know how they chose.
+        - text: “What made you pick Rogue?”
+          feedback: You leave room for an ordinary answer, and for a meaningful one.
+          best: true
+        - text: Write “hypervigilant” in your notes
+          feedback: A class choice isn't evidence of a clinical feature.
+    - title: The completionist
+      setup: A client tries to max every companion's approval, even when companions want opposite things. “I always end up exhausted and nobody's happy.”
+      options:
+        - text: “That sounds a lot like your family. Does it happen anywhere else?”
+          feedback: You might be right, and you've jumped ahead of the client.
+        - text: “Just pick a favorite.”
+          feedback: That skips what the pattern is doing for them.
+        - text: “Exhausted and nobody's happy. Does that feeling show up anywhere outside the game?”
+          feedback: You use the client's own words and invite them to make the link.
+          best: true
+    - title: The experiment
+      setup: Priya wants to try letting a companion's disapproval stand, but she's worried about losing a romance she's invested in.
+      options:
+        - text: “That's the point. You need to face it.”
+          feedback: You push past a real concern about something she cares about.
+        - text: “Let's pick a smaller moment to practice with, or you could practice on a separate save.”
+          feedback: You protect what matters to her and keep the experiment doable.
+          best: true
+        - text: “Then let's skip it.”
+          feedback: You drop a useful experiment instead of adjusting it.
+    - title: The note
+      setup: You're documenting a session where Priya talked about her reloading.
+      options:
+        - text: “Client displays anxious attachment in gaming.”
+          feedback: That records a label you haven't assessed.
+        - text: “Client described reloading saves to avoid companion disapproval and linked it to saying yes to extra shifts. Agreed to an in-game experiment letting one disapproval stand.”
+          feedback: You record what she said and did, her interpretation, and the plan.
+          best: true
+        - text: “Discussed video games.”
+          feedback: Too vague to show any clinical purpose.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What does mood management theory propose?
+      options:
+        - {text: "People arrange their media environment to ease bad moods and prolong good ones", correct: true}
+        - {text: Media always worsens mood}
+        - {text: People choose media randomly}
+        - {text: Mood has no effect on media choice}
+      explanation: Zillmann (1988) proposed this, and noted it can happen without conscious intent.
+    - prompt: In Bessière et al. (2007), which players showed the biggest gap between themselves and their characters?
+      options:
+        - {text: Players with lower psychological well-being, correct: true}
+        - {text: The most experienced players}
+        - {text: Players who played the most hours}
+        - {text: Players in guilds}
+      explanation: Characters may reflect who players wish they could be.
+    - prompt: How should you treat a client's playstyle?
+      options:
+        - {text: As a hypothesis to explore with the client, correct: true}
+        - {text: As a validated assessment}
+        - {text: As irrelevant to treatment}
+        - {text: As a diagnosis}
+      explanation: The client interprets their own choices.
+    - prompt: Which of these is an ordinary explanation for a class choice?
+      options:
+        - {text: The client's friends all play it, correct: true}
+        - {text: Hypervigilance}
+        - {text: Attachment avoidance}
+        - {text: Unresolved trauma}
+      explanation: Always ask how the choice was made before reading meaning into it.
+    - prompt: A client who feels keyed up picks a slow, controlled class. What might that suggest?
+      options:
+        - {text: They may be using the class to change their state, correct: true}
+        - {text: They're avoiding their feelings}
+        - {text: They're bored with the game}
+        - {text: Nothing at all}
+      explanation: Some clients match their state, and others push against it. Ask which.
+    - prompt: In Dragon Age Inquisition, what can happen when a companion's approval drops far enough?
+      options:
+        - {text: The companion can leave, correct: true}
+        - {text: The game ends}
+        - {text: Nothing happens}
+        - {text: The player loses all items}
+      explanation: Real in-game consequences matter when you plan experiments.
+    - prompt: How do people high in attachment anxiety tend to respond to distress?
+      options:
+        - {text: By seeking intense reassurance, correct: true}
+        - {text: By relying only on themselves}
+        - {text: By not noticing their distress}
+        - {text: By avoiding all closeness}
+      explanation: Relying on oneself and suppressing distress are more typical of avoidance (Simpson & Rholes, 2017).
+    - prompt: Can attachment working models change?
+      options:
+        - {text: "Yes, when new experiences strongly contradict them", correct: true}
+        - {text: "No, they're fixed in childhood"}
+        - {text: Only with medication}
+        - {text: Only through gaming}
+      explanation: That's part of why practicing a new response can matter.
+    - prompt: What belongs in a note about playstyle?
+      options:
+        - {text: "What the client described, their interpretation, and the link to goals", correct: true}
+        - {text: An attachment style label}
+        - {text: The client's in-game achievements}
+        - {text: The game's review score}
+      explanation: Leave out type labels unless you've assessed them with an appropriate method.
+    - prompt: What is a behavioral experiment?
+      options:
+        - {text: A planned experiential activity that tests a belief, correct: true}
+        - {text: A randomized controlled trial}
+        - {text: A personality test}
+        - {text: Homework with a right answer}
+      explanation: Bennett-Levy et al. (2004) describe them as testing existing beliefs and building new ones through experience.
+
+case_return:
+  intro: Priya reloaded her Dragon Age save four times because Cassandra disapproved. Return to that session.
+  questions:
+    - What would you ask Priya about the reloading, and how would you leave room for an ordinary explanation?
+    - Using Lesson 6.4, how would you check whether the pattern shows up in her life outside the game?
+    - Design a small in-game experiment for Priya using the five steps in Lesson 6.5. What real-world step might follow it?
+
+takeaways:
+  - People choose media to manage mood, and characters can reflect an ideal self.
+  - Treat playstyle as a hypothesis. Ask how the client made the choice.
+  - Ask what a class does for the client, and whether it matches or changes their state.
+  - Approval systems make reactions to disapproval visible. Attachment research describes anxiety and avoidance as dimensions that can change.
+  - Check in-game patterns against offline life, account for context, and keep type labels out of notes.
+  - In-game behavioral experiments can rehearse a new response. The real-world step is the point.
+
+closing: |
+  A client's choices in a game can say a lot about what they need and how they cope, as long as you ask before you interpret. That finishes Part 2. Part 3 starts with Module 7, CBT Through Play, where respawning becomes a way to think about feedback.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - What do you tend to choose in games, or in other media, when you're having a hard day? What does that choice do for you?
+    - How might your own playstyle shape what you notice in a client's?
+    - Think of a client who games. What question could you ask about their choices next session?
+    - Which context factors from Lesson 6.4 are you most likely to overlook?
+    - What would make an in-game experiment feel safe enough for a client to try?

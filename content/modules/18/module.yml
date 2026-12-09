@@ -1,0 +1,243 @@
+number: 18
+part: 4
+title: Trauma-Informed Game Choices
+subtitle: You can't save everyone
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Apply SAMHSA's trauma-informed principles to choosing and using games in therapy.
+  - Use content information to support informed choice, knowing what warnings can and can't do.
+  - Use games with hidden information to make hindsight bias in trauma-related guilt visible.
+  - Describe the Tetris research on intrusive memories accurately, and respond when a game acts as a trauma reminder.
+  - Screen before recommending intense games, and let clients set the conditions of play.
+  - Document trauma-informed game choices.
+
+opening: |
+  Elise is twenty-nine. Eight months ago, she was driving when another car ran a red light. Her best friend, in the passenger seat, was badly hurt and is still recovering. Elise keeps saying, "I should have seen it coming."
+
+  She mentions she's been playing Until Dawn with her roommate. Last night a character died because of a choice she made. "I was so mad at myself. I should have known."
+
+  Her therapist, Kofi, notices the same words in both stories.
+
+lessons:
+  - slug: lesson-1
+    title: Trauma-informed game choices
+    summary: SAMHSA's four Rs and six principles, applied to games.
+    check:
+      prompt: Which is one of SAMHSA's six principles of a trauma-informed approach?
+      options:
+        - text: "Empowerment, voice, and choice"
+          feedback: Let the client choose the game, pace, and when to stop.
+          correct: true
+        - text: Exposure at all costs
+          feedback: That's not one of the principles.
+        - text: Therapist control
+          feedback: Collaboration and choice are principles.
+  - slug: lesson-2
+    title: Content warnings and informed choice
+    summary: What the research says about warnings, and how to describe content well.
+    check:
+      prompt: What did Bridgland et al. (2024) find about content warnings?
+      options:
+        - text: They didn't reduce distress and did increase anxiety beforehand
+          feedback: Information supports choice. Skills support coping.
+          correct: true
+        - text: They prevented distress
+          feedback: They didn't change emotional reactions to the material.
+        - text: They had no effects at all
+          feedback: They reliably raised anticipatory anxiety.
+  - slug: lesson-3
+    title: You can't save everyone
+    summary: Until Dawn, hindsight bias, and trauma-related guilt.
+    check:
+      prompt: What is hindsight bias in trauma-related guilt?
+      options:
+        - text: Judging past choices using information learned only afterward
+          feedback: Ask what the client knew at the time.
+          correct: true
+        - text: Forgetting the trauma
+          feedback: It's about how past choices are judged.
+        - text: Seeing the future clearly
+          feedback: It's judging the past with later knowledge.
+  - slug: lesson-4
+    title: When play meets trauma memory
+    summary: The Tetris trial, and games as trauma reminders.
+    check:
+      prompt: What did Iyadurai et al. (2018) find about Tetris after a car accident?
+      options:
+        - text: Fewer intrusive memories in the first week, with no clear benefit at one month
+          feedback: It was a proof-of-concept trial.
+          correct: true
+        - text: It cured PTSD
+          feedback: The study didn't show that.
+        - text: It made intrusive memories worse
+          feedback: Intrusive memories decreased in the first week.
+  - slug: lesson-5
+    title: Cautions and documentation
+    summary: Screening, conditions of play, quitting, and documentation.
+    check:
+      prompt: A client with a narrow window of tolerance wants to try a horror game. What's best?
+      options:
+        - text: Choose something less intense
+          feedback: Shorter sessions of an intense game are still intense.
+          correct: true
+        - text: Play it in short bursts
+          feedback: Intensity stays high even in short sessions.
+        - text: Push through for exposure
+          feedback: This isn't structured exposure therapy.
+
+practice:
+  intro: Each scenario shows trauma and games coming up in session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: I should have known
+      setup: Elise says, “A character died because of my choice. I should have known.”
+      options:
+        - text: “It's only a game.”
+          feedback: You miss the pattern she's showing you.
+        - text: “When you made that choice, what did you actually know?”
+          feedback: You gently separate what she knew then from what she knows now.
+          best: true
+        - text: “Just like the accident, right?”
+          feedback: You jump to the trauma before she's ready.
+    - title: Should I warn you?
+      setup: You're about to suggest a game with a scene of entrapment to a client with a history of captivity.
+      options:
+        - text: Say nothing and see how it goes.
+          feedback: You skip informed choice.
+        - text: “There's a scene where a character is trapped for a few minutes. Want to talk about whether this is a good fit, or pick something else?”
+          feedback: You describe content plainly and leave the choice with the client.
+          best: true
+        - text: “Trigger warning! This might really hurt you.”
+          feedback: You build dread without supporting choice.
+    - title: The basement
+      setup: During play in session, a client freezes and goes pale in a basement level.
+      options:
+        - text: “Keep going, you're almost through.”
+          feedback: You override a possible trauma response.
+        - text: “Let's pause. Feet on the floor. What do you notice around you?”
+          feedback: You stop and ground first.
+          best: true
+        - text: “What happened in a basement?”
+          feedback: You probe before the client is regulated.
+    - title: Tetris cure
+      setup: A colleague says, “I read Tetris cures trauma. I'm going to have all my clients play it.”
+      options:
+        - text: “Great idea.”
+          feedback: That overstates a proof-of-concept study.
+        - text: “The study tested a specific procedure right after an accident. It reduced intrusive memories for a week, not a month. It's early research.”
+          feedback: You describe the evidence accurately.
+          best: true
+        - text: “Games never help trauma.”
+          feedback: That dismisses promising research.
+    - title: I quit
+      setup: A client says they quit a horror game halfway. “I'm such a coward.”
+      options:
+        - text: “You should finish it.”
+          feedback: You make quitting a failure.
+        - text: “What told you it was time to stop? That sounds like you listening to yourself.”
+          feedback: You treat quitting as useful information.
+          best: true
+        - text: “Horror isn't for everyone.”
+          feedback: You skip the self-criticism.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What are SAMHSA's four Rs?
+      options:
+        - {text: "Realize, recognize, respond, resist retraumatization", correct: true}
+        - {text: "Rest, relax, review, repeat"}
+        - {text: "Rules, roles, rewards, results"}
+        - {text: "Respect, repair, reflect, return"}
+      explanation: They describe a trauma-informed approach.
+    - prompt: Which principle supports letting the client choose the game?
+      options:
+        - {text: "Empowerment, voice, and choice", correct: true}
+        - {text: Peer support}
+        - {text: Therapist authority}
+        - {text: Exposure}
+      explanation: Make quitting an acceptable choice too.
+    - prompt: How many studies did Bridgland et al. (2024) pool?
+      options:
+        - {text: "12", correct: true}
+        - {text: "2"}
+        - {text: "120"}
+        - {text: "1,200"}
+      explanation: Warnings raised anticipatory anxiety without reducing distress.
+    - prompt: Why still describe a game's content?
+      options:
+        - {text: It supports informed choice, correct: true}
+        - {text: It prevents all distress}
+        - {text: It's required by law}
+        - {text: It builds dread}
+      explanation: Pair information with regulation skills.
+    - prompt: What can happen to any of the eight characters in Until Dawn?
+      options:
+        - {text: They can live or die based on the player's choices, correct: true}
+        - {text: They always survive}
+        - {text: They always die}
+        - {text: Nothing}
+      explanation: Information is often hidden and consequences delayed.
+    - prompt: Who described hindsight bias in trauma-related guilt?
+      options:
+        - {text: Kubany and Manke, correct: true}
+        - {text: Stroebe and Schut}
+        - {text: White and Epston}
+        - {text: Linehan}
+      explanation: It's one of the most common guilt distortions.
+    - prompt: What happened at one month in the Tetris trial?
+      options:
+        - {text: Effects were small to negligible, correct: true}
+        - {text: Intrusive memories were gone}
+        - {text: PTSD was cured}
+        - {text: Symptoms got worse}
+      explanation: The authors called for a larger trial.
+    - prompt: What should you do first if a client freezes during play?
+      options:
+        - {text: Pause and ground, correct: true}
+        - {text: Keep playing}
+        - {text: Ask about the trauma}
+        - {text: End therapy}
+      explanation: Regulate before exploring.
+    - prompt: Which should you screen for before recommending a horror game?
+      options:
+        - {text: "Trauma history, panic, heart conditions, and sleep problems", correct: true}
+        - {text: Favorite color}
+        - {text: Gaming skill}
+        - {text: Console type}
+      explanation: Check the window of tolerance too.
+    - prompt: How is the game delivery labeled in this module?
+      options:
+        - {text: Practice-based, correct: true}
+        - {text: Established}
+        - {text: Emerging}
+        - {text: Proven}
+      explanation: Trauma-focused treatment itself is Established.
+
+case_return:
+  intro: Elise says "I should have known" about the accident and about a character's death in Until Dawn. Return to her sessions.
+  questions:
+    - How would you use the game to help Elise notice hindsight bias?
+    - When might it be time to bring the same questions to the accident, and how would you check?
+    - What would you screen for and agree on before Elise plays more Until Dawn?
+
+takeaways:
+  - A trauma-informed approach puts safety, transparency, collaboration, and choice at the center of game choices.
+  - Content warnings don't prevent distress. Describe content plainly and pair it with regulation skills.
+  - Games with hidden information can make hindsight bias in trauma-related guilt visible.
+  - The Tetris research is promising and early. Describe it accurately.
+  - Games can act as trauma reminders. Stop, ground, and leave the choice with the client.
+  - Screen before intense games, let clients set conditions, and treat quitting as information.
+
+closing: |
+  In Until Dawn, you can't save everyone, and you rarely have all the information you need. Many trauma survivors judge themselves as if they did. Module 19 turns to writing your own companion guide.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - How do you decide whether a game is a good fit for a client with trauma?
+    - How do you describe hard content without building dread?
+    - When have you judged a past choice of your own with hindsight?
+    - How do you respond when a client reacts strongly to something in session?
+    - What training in trauma-focused treatment would help you?

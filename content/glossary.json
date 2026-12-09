@@ -86,6 +86,11 @@
    "context": "Most of the games your clients play are COTS games. Module 1 covers the small research base on using them in interventions."
   },
   {
+   "term": "Companion guide",
+   "definition": "A structured clinical guide to one game: content and safety notes, mechanics mapped to established skills with evidence labels, session ideas, cautions, and documentation language.",
+   "context": "Use the Companion Guide Template. See Module 19."
+  },
+  {
    "term": "Content descriptors",
    "definition": "ESRB labels indicating content that may have triggered a game's rating or may be of interest or concern, such as violence, blood, or strong language.",
    "context": "See Module 3."
@@ -99,6 +104,11 @@
    "term": "Continuing bonds",
    "definition": "An ongoing connection with a person who has died, which can be part of healthy grieving (Klass et al., 1996).",
    "context": "Games can hold these bonds: a shared game, a save file, a tribute. Ask how the client feels afterward. See Module 14."
+  },
+  {
+   "term": "Core loop",
+   "definition": "What a player does over and over in a game, minute to minute.",
+   "context": "Start a companion guide by describing it. See Module 19."
   },
   {
    "term": "DEAR MAN",

@@ -1,0 +1,243 @@
+number: 19
+part: 5
+title: Writing Your Own Companion Guide
+subtitle: A template for any game
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Describe what a companion guide covers, using the Companion Guide Template.
+  - Play a game with a guide in mind, check facts against dated sources, and record content, online, and spending features.
+  - Map mechanics to metaphors and established skills, labeling the skill's evidence and the game delivery separately.
+  - Write opening, mechanic, and bridge questions, structured session ideas, and specific cautions.
+  - Review a guide for accuracy, honest labels, safety, and client privacy before using or sharing it.
+  - Include documentation language in every guide.
+
+opening: |
+  Hollis is a therapist in a group practice. This month, three of his adult clients have mentioned Stardew Valley. One plays to calm down after work, one plays with her sister across the country, and one stays up until 2 a.m. "finishing one more day."
+
+  Hollis has never played it. He wonders whether he should learn it, and how to turn what he learns into something he and his colleagues can use.
+
+  This module walks through building a companion guide, with Stardew Valley as the example.
+
+lessons:
+  - slug: lesson-1
+    title: What a companion guide does
+    summary: The nine sections of a companion guide, and the running example.
+    check:
+      prompt: What label should a companion guide give the game delivery?
+      options:
+        - text: Practice-based
+          feedback: The skill may be Established. The game delivery is Practice-based.
+          correct: true
+        - text: Established
+          feedback: Game delivery hasn't been tested.
+        - text: No label needed
+          feedback: Honest labels are part of every guide.
+  - slug: lesson-2
+    title: Play it and check it
+    summary: Playing with a guide in mind, checking dated sources, and noting content and features.
+    check:
+      prompt: Why should you date the sources in a guide?
+      options:
+        - text: Games change through updates after release
+          feedback: A guide written before an update can be out of date.
+          correct: true
+        - text: It's required by the rating board
+          feedback: It's about keeping the guide accurate.
+        - text: It isn't necessary
+          feedback: Games change, so dates matter.
+  - slug: lesson-3
+    title: Mapping mechanics to skills
+    summary: The MDA framework, honest mapping, and an example table.
+    check:
+      prompt: What did Six et al. (2021) find about gamified depression apps?
+      options:
+        - text: Adding game elements didn't make them more effective
+          feedback: The skill does the work.
+          correct: true
+        - text: Game elements doubled their effect
+          feedback: Gamification didn't improve effectiveness.
+        - text: Apps don't help depression
+          feedback: The question was about the game elements.
+  - slug: lesson-4
+    title: Questions, sessions, and cautions
+    summary: Three kinds of questions, a session structure, and specific cautions.
+    check:
+      prompt: Which is a bridge question?
+      options:
+        - text: “Where does your energy go on a real Tuesday?”
+          feedback: It moves from the game to the client's life.
+          correct: true
+        - text: “What do you like doing on your farm?”
+          feedback: That's an opening question.
+        - text: “What do you do when your energy bar gets low?”
+          feedback: That's a mechanic question.
+  - slug: lesson-5
+    title: Checking and sharing your guide
+    summary: A review checklist, client privacy, and documentation language.
+    check:
+      prompt: What should never appear in a shared companion guide?
+      options:
+        - text: Details that could identify a client
+          feedback: Keep client stories out without consent and supervision guidance.
+          correct: true
+        - text: References
+          feedback: References belong in every guide.
+        - text: Cautions
+          feedback: Cautions are essential.
+
+practice:
+  intro: Each scenario shows a decision you might face while writing or using a companion guide. Choose one to see what it communicates.
+  scenarios:
+    - title: Never played it
+      setup: Hollis has never played Stardew Valley and wants to write a guide this week.
+      options:
+        - text: Write it from online summaries.
+          feedback: You'll miss how the game feels and where the hard content is.
+        - text: Play the first few hours, note the core loop and content, and check facts against dated sources.
+          feedback: You learn the game and keep the guide accurate.
+          best: true
+        - text: Ask his clients to explain it and write that down.
+          feedback: Clients aren't your research team, and that risks privacy.
+    - title: The big claim
+      setup: A colleague's draft guide says, “Stardew Valley treats depression.”
+      options:
+        - text: Leave it. The game is relaxing.
+          feedback: That overstates the evidence.
+        - text: Suggest rewording it to name the skill, like activity scheduling, with the skill's evidence and a Practice-based label for the game.
+          feedback: You keep the guide honest.
+          best: true
+        - text: Delete the guide.
+          feedback: The guide can be fixed.
+    - title: One more day
+      setup: A client stays up until 2 a.m. playing, and you're writing the cautions section.
+      options:
+        - text: Skip cautions. Everyone likes this game.
+          feedback: A guide without cautions is incomplete.
+        - text: Note that the day-by-day structure can make late nights easy, and point to screening for sleep and avoidance.
+          feedback: Your caution is specific and useful.
+          best: true
+        - text: Say the game is dangerous.
+          feedback: That overstates the risk.
+    - title: A great story
+      setup: You want to include a client's moving story about their farm in a guide you'll share online.
+      options:
+        - text: Include it with the name changed.
+          feedback: Disguised details can still identify a client.
+        - text: Leave client stories out, and describe the idea in general terms.
+          feedback: You protect client privacy.
+          best: true
+        - text: Include it. It's inspiring.
+          feedback: Privacy comes first.
+    - title: Patch day
+      setup: A major update changes how a mechanic in your guide works.
+      options:
+        - text: Update the guide and the date you checked.
+          feedback: You keep the guide accurate.
+          best: true
+        - text: Ignore it. The old version was fine.
+          feedback: Your guide is now wrong.
+        - text: Delete the section.
+          feedback: Updating is usually better.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Which is one of the nine sections of a companion guide?
+      options:
+        - {text: Content and safety notes, correct: true}
+        - {text: Client testimonials}
+        - {text: Purchase links}
+        - {text: High scores}
+      explanation: Every guide includes content, online, and spending features.
+    - prompt: What should you do before writing a guide?
+      options:
+        - {text: Play enough to know the core loop and content, correct: true}
+        - {text: Finish the whole game}
+        - {text: Read only reviews}
+        - {text: Nothing}
+      explanation: You don't need to finish a 60-hour game.
+    - prompt: What does the ESRB provide?
+      options:
+        - {text: An age rating with content descriptors and interactive elements, correct: true}
+        - {text: A clinical rating}
+        - {text: A difficulty score}
+        - {text: A price guide}
+      explanation: Add what you saw yourself.
+    - prompt: In the MDA framework, what are mechanics?
+      options:
+        - {text: The rules and systems of the game, correct: true}
+        - {text: How the game feels}
+        - {text: The graphics}
+        - {text: The story}
+      explanation: Start a guide with mechanics because they're concrete.
+    - prompt: What should each row of a mechanics-to-skills table include?
+      options:
+        - {text: "The mechanic, metaphor, skill, skill's evidence, and game delivery label", correct: true}
+        - {text: Just the mechanic}
+        - {text: The game's price}
+        - {text: A client's name}
+      explanation: Label the skill and the game delivery separately.
+    - prompt: In Stardew Valley, what can the energy bar support talking about?
+      options:
+        - {text: Pacing and activity scheduling, correct: true}
+        - {text: Exposure therapy}
+        - {text: Diagnosis}
+        - {text: Medication}
+      explanation: Modules 5 and 9 cover these skills.
+    - prompt: What are the parts of a session idea in the template?
+      options:
+        - {text: "Objective, setup, in-game task, reflection questions, real-world step", correct: true}
+        - {text: Title and score}
+        - {text: Hours and price}
+        - {text: Diagnosis and code}
+      explanation: Each idea ends with a real-world step.
+    - prompt: What makes a caution useful?
+      options:
+        - {text: "It's specific about who, when, and what to do", correct: true}
+        - {text: It's vague}
+        - {text: It says games are dangerous}
+        - {text: It's optional}
+      explanation: Include screening, signs to slow down, and avoidance.
+    - prompt: How should client stories be handled in a shared guide?
+      options:
+        - {text: Left out without consent and supervision guidance, correct: true}
+        - {text: Included with names changed}
+        - {text: Included with permission from a colleague}
+        - {text: Included if inspiring}
+      explanation: Disguised details can still identify a client.
+    - prompt: What should a guide's sample note name?
+      options:
+        - {text: "The skill, the game delivery, and the client's response", correct: true}
+        - {text: The client's score}
+        - {text: The game's price}
+        - {text: Nothing}
+      explanation: Module 20 goes deeper on documentation.
+
+case_return:
+  intro: Three of Hollis's clients play Stardew Valley for different reasons, and he's never played it. Return to his guide.
+  questions:
+    - What would Hollis need to do before writing the content and safety section?
+    - Which Stardew Valley mechanics might he map to established skills, and how would he label them?
+    - What caution would he write with the client who stays up until 2 a.m. in mind, without including that client's details?
+
+takeaways:
+  - A companion guide gathers what you know about a game into nine sections, from basics to references.
+  - Play first, check facts against dated sources, and record content, online, and spending features.
+  - Map mechanics to established skills, and label the skill and the game delivery separately.
+  - Write opening, mechanic, and bridge questions, structured session ideas, and specific cautions.
+  - Keep client details out, get a peer review, and update the guide as games change.
+  - Include documentation language in every guide.
+
+closing: |
+  A companion guide turns what you learn from one client's favorite game into something you and your colleagues can use with care. Module 20 turns to documenting game-informed interventions.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - Which game comes up most often with your clients? What do you know about it?
+    - What would you need to learn to write a guide for it?
+    - Which mechanics in that game connect to skills you already use?
+    - What cautions would you include?
+    - Who could review your guide?

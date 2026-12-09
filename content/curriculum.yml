@@ -45,5 +45,5 @@ parts:
     blurb: Building your own companion guides, documenting the work, and knowing when gaming is the concern.
     modules:
       - {number: 19, title: Writing Your Own Companion Guide, subtitle: "A template for any game", live: true}
-      - {number: 20, title: Documenting Game-Informed Interventions, subtitle: "Clinical language for game-based work"}
+      - {number: 20, title: Documenting Game-Informed Interventions, subtitle: "Clinical language for game-based work", live: true}
       - {number: 21, title: When Gaming Is the Clinical Concern, subtitle: "From comfort to avoidance"}

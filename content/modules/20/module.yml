@@ -1,0 +1,243 @@
+number: 20
+part: 5
+title: Documenting Game-Informed Interventions
+subtitle: Clinical language for game-based work
+time: About 45 to 60 minutes (15 to 20 reading, 30 to 40 practice and reflection)
+
+objectives:
+  - Explain why game-informed notes need to make sense to readers who haven't played the game.
+  - Write progress notes that name the skill first, the game delivery second, and the client's response.
+  - Translate common game terms into clinical language.
+  - Distinguish progress notes from psychotherapy notes, and write notes with the client as a likely reader.
+  - Document informed consent, treatment plan objectives, and medical necessity for game-informed work.
+  - Document risk that comes up through games, and leave out what doesn't belong in the record.
+
+opening: |
+  Bashir is 40 and in treatment for depression. Most mornings he checks on his island in Animal Crossing: New Horizons before work, and his therapist, Colette, has been using that routine to help him schedule small activities in the rest of his day. It's working. He's back to walking in the evenings.
+
+  Then Bashir reads his notes in the patient portal. "You made it sound like we just chat about my island," he tells Colette. "That's not what we've been doing."
+
+  He's right. Colette's notes say things like "discussed client's game." This module is about writing notes that show the work.
+
+lessons:
+  - slug: lesson-1
+    title: Why game-informed notes need care
+    summary: Who reads your notes, and the habit from Module 2.
+    check:
+      prompt: What should a reader who has never played the game be able to tell from your note?
+      options:
+        - text: What clinical work happened and how the client responded
+          feedback: The skill and the response carry the note.
+          correct: true
+        - text: How the game works
+          feedback: The reader doesn't need game detail.
+        - text: Which level the client reached
+          feedback: That's game detail with no clinical meaning on its own.
+  - slug: lesson-2
+    title: Note formats and clinical language
+    summary: SOAP and DAP notes, translating game terms, and quoting the client.
+    check:
+      prompt: How would you document a client's "rage quit"?
+      options:
+        - text: Stopped the activity abruptly when frustrated
+          feedback: Clinical language first keeps the note readable.
+          correct: true
+        - text: “Rage quit” with no explanation
+          feedback: Many readers won't know the term.
+        - text: Leave it out
+          feedback: It may be clinically useful. Translate it.
+  - slug: lesson-3
+    title: Progress notes and psychotherapy notes
+    summary: What HIPAA separates, clients reading their notes, and what builds trust.
+    check:
+      prompt: Where does the skill, the game delivery, and the client's response belong?
+      options:
+        - text: In the progress note
+          feedback: Psychotherapy notes can't hold treatment or progress summaries.
+          correct: true
+        - text: In psychotherapy notes
+          feedback: The definition excludes treatment plans, symptoms, and progress.
+        - text: Nowhere
+          feedback: The record needs to reflect the services provided.
+  - slug: lesson-4
+    title: Consent, plans, and medical necessity
+    summary: Documenting consent, writing goals, and tying sessions to the plan.
+    check:
+      prompt: Where does the game belong in a treatment plan?
+      options:
+        - text: In the interventions
+          feedback: The goal and objective describe change in the client's life.
+          correct: true
+        - text: As the goal
+          feedback: The goal should be about symptoms and functioning.
+        - text: It shouldn't appear at all
+          feedback: Naming it as part of the intervention is accurate.
+  - slug: lesson-5
+    title: Risk, privacy, and a final check
+    summary: Documenting risk from games, what to leave out, and five questions.
+    check:
+      prompt: How should you refer to another player in a note?
+      options:
+        - text: As “another player,” without a username
+          feedback: Other players didn't consent to being in the record.
+          correct: true
+        - text: By their username
+          feedback: That puts someone else's identifying information in the chart.
+        - text: By attaching a screenshot
+          feedback: Describe what you saw in words.
+
+practice:
+  intro: Each scenario shows a documentation decision. Choose one to see what it communicates.
+  scenarios:
+    - title: The short note
+      setup: You used a client's Elden Ring boss fight to practice a thought record. Your draft note says, “Talked about Elden Ring.”
+      options:
+        - text: Keep it. You'll remember what it means.
+          feedback: Other readers won't, and the record doesn't show the service.
+        - text: Name the skill, describe the game example briefly, and record the client's response.
+          feedback: Your note now shows the clinical work.
+          best: true
+        - text: Write a full summary of the boss fight.
+          feedback: The reader needs only the clinical point.
+    - title: The private notes
+      setup: A colleague keeps all game-related details, including the treatment plan, in separate psychotherapy notes so clients can't see them.
+      options:
+        - text: Do the same.
+          feedback: Psychotherapy notes can't hold the treatment plan, symptoms, or progress.
+        - text: Explain that the clinical work belongs in the progress note, and suggest checking policy.
+          feedback: You're accurate and collegial.
+          best: true
+        - text: Ignore it.
+          feedback: The record may not reflect the services provided.
+    - title: The hours
+      setup: A client plays about five hours a night. You're writing the assessment.
+      options:
+        - text: “Client is addicted to video games.”
+          feedback: That's a judgment, and it may not be accurate.
+        - text: Describe the hours and their impact on sleep, work, and relationships.
+          feedback: You're factual and clinically useful.
+          best: true
+        - text: Leave gaming out.
+          feedback: It may matter clinically.
+    - title: The username
+      setup: A client shows you threats from another player, with the username visible.
+      options:
+        - text: Record the username in case it's needed.
+          feedback: That puts someone else's identifying details in the chart.
+        - text: Document the threats, your assessment, and the plan, referring to “another player.”
+          feedback: You document the risk and protect others' privacy.
+          best: true
+        - text: Save the screenshot to the record.
+          feedback: Describe it in words.
+    - title: The portal
+      setup: A client reads a note that says they “spent the session talking about games” and feels dismissed.
+      options:
+        - text: Explain that notes are just paperwork.
+          feedback: That dismisses the client again.
+        - text: Acknowledge it, talk about what the sessions involved, and write future notes that reflect the work.
+          feedback: You repair the rupture and improve your notes.
+          best: true
+        - text: Stop writing about games.
+          feedback: The record should reflect the services provided.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What does the ACA Code ask of documentation?
+      options:
+        - {text: That it's sufficient and timely and accurately reflects progress and services, correct: true}
+        - {text: That it's as brief as possible}
+        - {text: That it uses the client's exact words}
+        - {text: That it's kept only on paper}
+      explanation: See A.1.b.
+    - prompt: In what order should a game-informed note describe the work?
+      options:
+        - {text: "Skill, delivery, what you said, what happened", correct: true}
+        - {text: "Game, level, score, mood"}
+        - {text: "Delivery, then skill"}
+        - {text: Only the client's response}
+      explanation: The habit from Module 2.
+    - prompt: Where does the game belong in a SOAP note?
+      options:
+        - {text: "Where it does clinical work, as the client's example or the delivery", correct: true}
+        - {text: Only in the Subjective section}
+        - {text: As a separate section}
+        - {text: Nowhere}
+      explanation: Keep game detail to what serves the clinical point.
+    - prompt: What should you do with a game term a reader won't know?
+      options:
+        - {text: "Lead with clinical language, and add the game term once if it helps", correct: true}
+        - {text: Use the game term alone}
+        - {text: Always leave it out}
+        - {text: Link to a game wiki}
+      explanation: A quoted client phrase can stay in quotation marks.
+    - prompt: What can HIPAA psychotherapy notes not include?
+      options:
+        - {text: "The treatment plan, symptoms, and progress", correct: true}
+        - {text: The clinician's private impressions}
+        - {text: Analysis of session content}
+        - {text: Anything written by hand}
+      explanation: Those belong in the progress note.
+    - prompt: What did Denneson et al. (2018) find most often upset clients reading their notes?
+      options:
+        - {text: The notes made their problems seem smaller than they were, correct: true}
+        - {text: The notes were too long}
+        - {text: The notes used their names}
+        - {text: The notes mentioned games}
+      explanation: Make sure the note reflects how hard things are.
+    - prompt: Which builds trust when clients read their notes?
+      options:
+        - {text: "Accuracy, showing you listened, and recognizing strengths", correct: true}
+        - {text: Copied-and-pasted text}
+        - {text: Diagnoses the client hasn't heard}
+        - {text: A neutral template for every client}
+      explanation: Cromer et al. (2017) found errors and generic notes eroded trust.
+    - prompt: How should a treatment plan objective be written?
+      options:
+        - {text: In terms of change in the client's life, correct: true}
+        - {text: In terms of progress in the game}
+        - {text: As a list of games}
+        - {text: Without measurement}
+      explanation: The game belongs in the interventions.
+    - prompt: How is a risk disclosed through a game documented?
+      options:
+        - {text: "Like any other disclosure: what was said, your assessment, and what you did", correct: true}
+        - {text: As game content only}
+        - {text: With a screenshot attached}
+        - {text: It isn't documented}
+      explanation: A risk is a risk, whatever screen it appeared on.
+    - prompt: How should concerns about the amount of gaming be documented?
+      options:
+        - {text: "In terms of impact on sleep, work, relationships, and other activities", correct: true}
+        - {text: By hours alone}
+        - {text: As addiction}
+        - {text: They shouldn't be}
+      explanation: Module 21 covers assessment when gaming is the concern.
+
+case_return:
+  intro: Return to Bashir and Colette after Bashir read his notes in the portal.
+  questions:
+    - How might Colette rewrite “discussed client's game” to show the behavioral activation work?
+    - How could she respond to Bashir's feedback in session?
+    - What would a treatment plan objective for Bashir look like, and where would Animal Crossing appear?
+
+takeaways:
+  - Write game-informed notes so a reader who has never played the game can see the clinical work.
+  - Name the skill first, the delivery second, then what you told the client and what happened.
+  - Lead with clinical language and add game terms once, if they help.
+  - Put the clinical work in the progress note, and write it as if the client will read it.
+  - Document consent, keep the game in the interventions, and tie each session to the plan.
+  - Document risk from games like any other risk, and leave other players' details out.
+
+closing: |
+  Good documentation makes game-informed work visible to everyone who reads the record, including the client. Module 21 turns to the times gaming itself is the clinical concern.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - Look at a recent note about a client's gaming. Would someone who's never played the game know what you did?
+    - Which game terms do you use in notes that a reader might not know?
+    - How would you feel if your client read your last note about them?
+    - How does your setting handle psychotherapy notes and client portal access?
+    - What would you change in your notes after this module?

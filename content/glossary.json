@@ -21,6 +21,11 @@
    "context": "A core BA technique. Module 9 uses quest structure."
   },
   {
+   "term": "Alliance rupture",
+   "definition": "Tension or breakdown in the collaborative relationship between client and therapist (Safran et al., 2011).",
+   "context": "Repairing ruptures is linked to better outcomes. Validate and explore in the moment. See Module 13."
+  },
+  {
    "term": "Approval system",
    "definition": "A game mechanic that tracks how companion characters feel about the player's choices, often opening or closing relationships.",
    "context": "Can make a client's reactions to disapproval visible. See Module 6."
@@ -39,6 +44,11 @@
    "term": "Behavioral experiment",
    "definition": "A planned experiential activity, based on experimentation or observation, that tests a client's existing beliefs and helps build and test new ones.",
    "context": "From cognitive therapy (Bennett-Levy et al., 2004). Module 6 describes in-game versions."
+  },
+  {
+   "term": "Bid for connection",
+   "definition": "A small attempt to connect with someone, like a question, a joke, or a touch. Responses can turn toward, away, or against the bid (Gottman & DeClaire, 2001).",
+   "context": "GTA VI's relationship meter makes bids and neglect visible. See Module 13."
   },
   {
    "term": "Bull's-Eye Values Survey",
@@ -234,6 +244,11 @@
    "term": "Respawn",
    "definition": "In games, returning to play after a character dies, usually near where they were.",
    "context": "Used in Module 7 as a frame for treating mistakes as information for the next attempt."
+  },
+  {
+   "term": "Rupture repair",
+   "definition": "Working through a strain in a relationship so the connection is restored, in therapy or elsewhere.",
+   "context": "A repaired rupture in therapy can be a new relational experience. See Module 13."
   },
   {
    "term": "Self-client attitude asymmetry",

@@ -11,6 +11,11 @@
    "context": "Most of the games your clients play are COTS games. Module 1 covers the small research base on using them in interventions."
   },
   {
+   "term": "Content descriptors",
+   "definition": "ESRB labels indicating content that may have triggered a game's rating or may be of interest or concern, such as violence, blood, or strong language.",
+   "context": "See Module 3."
+  },
+  {
    "term": "Digital therapeutic",
    "definition": "Software, including a game, designed and tested to treat a medical or psychological condition, sometimes authorized by a regulator such as the FDA.",
    "context": "EndeavorRx was the first game-based therapeutic the FDA authorized. See Module 2."
@@ -24,6 +29,11 @@
    "term": "Emerging (evidence label)",
    "definition": "This course's label for an intervention where controlled research has tested games for that specific purpose, usually with small samples, short follow-up, or a different population.",
    "context": "See Module 2."
+  },
+  {
+   "term": "ESRB rating",
+   "definition": "The Entertainment Software Rating Board's age category for a game, with content descriptors and interactive elements, used in the U.S. and Canada.",
+   "context": "Helps you anticipate content a client may describe. See Module 3."
   },
   {
    "term": "Established (evidence label)",
@@ -54,6 +64,11 @@
    "term": "Gaming life fit",
    "definition": "A player's own assessment of how well gaming fits into the rest of their life.",
    "context": "In a large play-log study, gaming life fit predicted well-being and hours played didn't. See Module 1."
+  },
+  {
+   "term": "Personal virtual relationship",
+   "definition": "In the ACA Code's glossary, a virtual relationship that uses personal accounts as the connection point. The Code prohibits these with current clients.",
+   "context": "Friending a client on a gaming platform or joining their server counts. See Module 3."
   },
   {
    "term": "Practice-based (evidence label)",

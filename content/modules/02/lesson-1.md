@@ -33,3 +33,6 @@ If you're a counselor, the ACA Code of Ethics (2014) sets three standards under 
 Standard A.2.b adds that counselors explain the nature of all services, including techniques, limitations, risks, and benefits.
 
 **Most game-informed work sits between C.7.a and C.7.b: grounded in theory and established skills, delivered in a newer way.** That's a workable place to be. It means you owe the client a clear explanation of what's well supported and what's newer. Lesson 2.5 covers how to say it.
+
+!!! note "A note on the ACA Code"
+    The ACA is finalizing a revised Code of Ethics. Until it's adopted, the 2014 Code is the one in force, and that's the version this course cites. Standard numbers may change in the new version, so check the current Code when you apply these standards.

@@ -12,7 +12,7 @@ parts:
     modules:
       - {number: 1, title: Why Games Belong in the Therapy Room, subtitle: "Your clients already have a save file. This module teaches you how to open it.", live: true}
       - {number: 2, title: "What the Evidence Does and Doesn't Support", subtitle: "Established, emerging, and practice-based", live: true}
-      - {number: 3, title: "Ethics, Competence, and Boundaries", subtitle: "Screenshots, clips, and the question of playing in session"}
+      - {number: 3, title: "Ethics, Competence, and Boundaries", subtitle: "Screenshots, clips, and the question of playing in session", live: true}
       - {number: 4, title: The Gaming History Interview, subtitle: "What the save file knows"}
   - number: 2
     title: Reading the Game

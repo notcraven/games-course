@@ -1,0 +1,243 @@
+number: 3
+part: 1
+title: "Ethics, Competence, and Boundaries"
+subtitle: Screenshots, clips, and the question of playing in session
+time: About 50 to 75 minutes (15 to 25 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Describe what competence in game-informed work requires, using ACA standards C.2.a, C.2.b, and C.2.f.
+  - Apply ACA standards A.5.e, H.6.a, and H.6.c to gaming platforms, gamertags, and streams.
+  - Review client screenshots and clips in ways that protect the client's and other people's privacy.
+  - Decide whether playing a game in session fits a clinical purpose, and plan for time, content, accounts, and consent.
+  - Use game ratings and content descriptors to anticipate content without judging a client's choices.
+  - Assess and respond to harassment a client experiences in online games.
+
+opening: |
+  Jess is thirty-one and in therapy for social anxiety. Most of her friendships live inside Final Fantasy XIV, where she leads a small group through raids every weekend. In person, she says, she "goes blank." Online, she runs the whole show.
+
+  Her therapist, Rae, plays the same game. In session four, Jess lights up. "You should come raid with us Saturday. Then you'd actually see what I'm like when I'm not like this." She's already pulling up the server name.
+
+  Rae can feel the pull. It would be a real window into Jess's competence, and it would be fun. It would also put Rae's personal account, Rae's friend list, and Rae's Saturday into the therapy.
+
+lessons:
+  - slug: lesson-1
+    title: Competence without being a gamer
+    summary: What competence means for game-informed work, how to build it, and how to tell when you're leaning on the game too much.
+    check:
+      prompt: Under ACA standard C.2.b, what do counselors do when entering a new specialty area?
+      options:
+        - text: Get appropriate education, training, and supervised experience, and protect clients while building skills
+          feedback: Consultation and supervision matter most early on.
+          correct: true
+        - text: Wait until they've personally played the games involved
+          feedback: Personal play isn't the standard. Training, supervised experience, and care while learning are.
+        - text: Avoid the area until formal certification exists
+          feedback: The Code allows new areas of practice with appropriate preparation and safeguards.
+  - slug: lesson-2
+    title: Gaming platforms and online boundaries
+    summary: Friend requests, Discord servers, gamertags, and streams, through the ACA standards on virtual relationships and presence.
+    check:
+      prompt: A current client sends you a friend request on Steam. What does the ACA Code say?
+      options:
+        - text: Personal virtual relationships with current clients are prohibited
+          feedback: Decline, and use it as a chance to explain your policy warmly.
+          correct: true
+        - text: It's fine if you only play single-player games
+          feedback: The connection itself, through your personal account, is the virtual relationship.
+        - text: It's fine if the client initiated it
+          feedback: Who initiated it doesn't change the standard.
+  - slug: lesson-3
+    title: Screenshots, clips, and records
+    summary: Reviewing client media together, what goes in the note, and protecting other people who appear in clips.
+    check:
+      prompt: A client shows you a clip that includes other players' usernames and voices. What's the best practice?
+      options:
+        - text: Focus on your client's experience and keep other people's identifying details out of your notes
+          feedback: Those players didn't consent to being part of therapy.
+          correct: true
+        - text: Ask the client to send you the clip for the record
+          feedback: The note can describe your clinical observation. It doesn't need the media.
+        - text: Refuse to look at clips that include other people
+          feedback: You can review it carefully. The care goes into how you document it.
+  - slug: lesson-4
+    title: Playing in session
+    summary: When playing together fits a clinical purpose, what to plan for, and the other ways to bring games into the work.
+    check:
+      prompt: What's the first question to ask before playing a game in session?
+      options:
+        - text: What skill you're targeting, and whether playing together is the best way to practice it
+          feedback: Start from the skill. Then plan for time, content, accounts, and consent.
+          correct: true
+        - text: Whether the client would enjoy it
+          feedback: Enjoyment helps, and it isn't the clinical reason.
+        - text: Whether you're good at the game
+          feedback: Your skill at the game matters far less than the clinical purpose.
+  - slug: lesson-5
+    title: Content, harassment, and your reactions
+    summary: Using ratings to anticipate content, asking about harassment in online games, and handling your own reactions.
+    check:
+      prompt: In ADL's 2023 survey, about what share of adult online multiplayer gamers reported harassment?
+      options:
+        - text: About three-quarters (76%)
+          feedback: That was down from 86% the year before, and identity-based harassment remained common.
+          correct: true
+        - text: About one in ten
+          feedback: Harassment was far more common than that.
+        - text: Nearly all (99%)
+          feedback: It was high, and lower than that.
+
+practice:
+  intro: Each scenario shows a moment from practice and three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: The raid invitation
+      setup: Jess invites you to join her Final Fantasy XIV group on Saturday so you can see what she's like online.
+      options:
+        - text: “Sure, I'll make a character and join you.”
+          feedback: That's a personal virtual relationship through your account, which the ACA Code prohibits with current clients. It also moves the therapy into her friendships.
+        - text: “I'm really glad you want me to see that side of you. I don't join clients in games or online spaces, so let's find another way. Could you show me a clip from a raid next week?”
+          feedback: You honor what she's offering, hold the boundary without making it personal, and bring her competence into the room another way.
+          best: true
+        - text: “That wouldn't be appropriate.”
+          feedback: Accurate and cold. Jess may hear that sharing her gaming life was a mistake.
+    - title: The friend request
+      setup: You open Steam and find a friend request from a current client, with the message, “lol found you.”
+      options:
+        - text: Accept it, since you rarely play anyway
+          feedback: Accepting creates a personal virtual relationship, however inactive the account.
+        - text: Ignore it and say nothing
+          feedback: Ignoring it avoids the relationship. It also leaves the client guessing and misses a chance to talk about it.
+        - text: Decline it, and bring it up in your next session to explain your policy and ask how it felt
+          feedback: You hold the boundary and turn it into a conversation. It's also a sign to check how findable your account is.
+          best: true
+    - title: The public stream
+      setup: A client mentions her Twitch channel in passing. That evening, you're tempted to look it up, since it's public.
+      options:
+        - text: Watch a few minutes to understand her better
+          feedback: Public doesn't mean consented. The ACA Code asks you to respect clients' online presence unless they consent.
+        - text: Don't look it up. If it seems clinically useful, ask her next session whether she'd like to show you something, and talk about why
+          feedback: You respect her privacy and keep any viewing in the frame of consent and purpose.
+          best: true
+        - text: Follow her channel so she knows you're supportive
+          feedback: Following from your account creates a personal virtual connection.
+    - title: The horror game idea
+      setup: A colleague suggests using a horror game you've never played to help a client with PTSD practice staying grounded during fear.
+      options:
+        - text: Try it next session and see what happens
+          feedback: You'd be using an untested approach with trauma content you don't know, without preparation. That's outside your competence for now.
+        - text: Slow down. Learn about the game's content, consult on the plan, and make sure your grounding work is solid without the game first
+          feedback: You treat it as a new area of practice. Competence in the skill comes first, then the delivery.
+          best: true
+        - text: Rule out games for trauma work entirely
+          feedback: Ruling it out isn't required. Careful preparation is.
+    - title: The telehealth co-op request
+      setup: A client asks to play a co-op game together during your telehealth session “to make it less awkward.”
+      options:
+        - text: Say yes, and log in with your personal account
+          feedback: Playing on your personal account creates a virtual relationship, and you haven't set a purpose or a plan.
+        - text: Ask what “less awkward” means for them, and explore what would help, including whether a short, planned activity with a clear purpose fits
+          feedback: You treat the request as clinical information first. If play fits a skill, you can plan it on purpose without personal accounts.
+          best: true
+        - text: “We don't play games in therapy.”
+          feedback: A boundary is fine. Closing the topic misses what the client is telling you about the awkwardness.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: According to ACA standard C.2.a, counselors practice within the limits of their competence based on what?
+      options:
+        - {text: "Education, training, supervised experience, credentials, and professional experience", correct: true}
+        - {text: Personal interests}
+        - {text: Client requests}
+        - {text: What colleagues in their area do}
+      explanation: Competence comes from preparation and supervised experience.
+    - prompt: What are the two parts of competence for game-informed work, as this module describes them?
+      options:
+        - {text: "The clinical skill, and enough knowledge of the game to follow the client", correct: true}
+        - {text: Gaming skill and clinical skill in equal measure}
+        - {text: A gaming certification and a license}
+        - {text: Owning the game and having finished it}
+      explanation: The skill does the therapeutic work. The game knowledge lets you follow your client.
+    - prompt: What does ACA standard A.5.e prohibit?
+      options:
+        - {text: Personal virtual relationships with current clients, correct: true}
+        - {text: Any discussion of social media in session}
+        - {text: Using telehealth}
+        - {text: Clinicians playing video games}
+      explanation: Friending, joining servers, or playing together on personal accounts all count.
+    - prompt: How does the ACA Code's glossary describe a personal virtual relationship?
+      options:
+        - {text: One that uses personal accounts as the connection point, correct: true}
+        - {text: Any relationship that started online}
+        - {text: A relationship with a client's family member}
+        - {text: Any use of video in sessions}
+      explanation: Professional virtual relationships use business accounts that can't be linked back to personal ones.
+    - prompt: Under ACA standard H.6.c, what should a counselor do before viewing a client's public stream?
+      options:
+        - {text: Get the client's consent, correct: true}
+        - {text: "Nothing, since it's public"}
+        - {text: Ask a supervisor only}
+        - {text: Watch anonymously}
+      explanation: Public isn't the same as consented.
+    - prompt: When a client shares a screenshot that matters clinically, what goes in the record?
+      options:
+        - {text: A description of your clinical observation, correct: true}
+        - {text: The image itself}
+        - {text: The other players' usernames}
+        - {text: "Nothing, since games aren't clinical"}
+      explanation: Describe what you observed and what it meant. Keep the media with the client.
+    - prompt: Which of these should you never use when playing a game in session?
+      options:
+        - {text: Your personal gaming account, correct: true}
+        - {text: A planned time limit}
+        - {text: A clear clinical purpose}
+        - {text: The game's content descriptors}
+      explanation: A personal account creates a personal virtual relationship.
+    - prompt: What can a Mature 17+ ESRB rating indicate?
+      options:
+        - {text: "Intense violence, blood and gore, sexual content, or strong language", correct: true}
+        - {text: That the game is unsuitable for therapy}
+        - {text: Real-money gambling is required}
+        - {text: The game was designed for clinical use}
+      explanation: Ratings help you anticipate content. They don't decide what adults play.
+    - prompt: In ADL's 2023 survey, what share of women gamers reported harassment because of their gender?
+      options:
+        - {text: 48%, correct: true}
+        - {text: 5%}
+        - {text: 20%}
+        - {text: 90%}
+      explanation: Identity-based harassment was common, and half of Black adult gamers reported harassment because of their race.
+    - prompt: A client describes being harassed in voice chat. What's the best first response?
+      options:
+        - {text: "Respond to their experience, then assess impact and explore options together", correct: true}
+        - {text: Suggest they quit online games}
+        - {text: Tell them it's normal in gaming}
+        - {text: Ask to hear the recording}
+      explanation: Treat it like harassment anywhere else. Their gaming community may also be a source of connection.
+
+case_return:
+  intro: Jess invited Rae to join her raid on Saturday. Return to that session.
+  questions:
+    - How could Rae decline the invitation in a way that honors what Jess was trying to share?
+    - What other ways could Rae bring Jess's competence as a raid leader into the work on her social anxiety?
+    - What should Rae check about her own gaming accounts after this session?
+
+takeaways:
+  - Competence means knowing the skill well and enough about the game to follow your client.
+  - Personal virtual relationships with current clients are prohibited, and gaming platforms count.
+  - Keep personal gaming accounts separate from your professional presence.
+  - Don't view a client's stream or profile without consent, even when it's public.
+  - Review clips on the client's device, describe them in notes, and protect other people who appear in them.
+  - Decide about playing in session on purpose, starting from the skill, and ask about harassment in online play.
+
+closing: |
+  Games open doors that most hobbies don't: into clients' friendships, communities, and public selves. That makes the ordinary ethics of practice more concrete. Know your limits, keep your accounts separate, ask before you look, and choose how games enter the room on purpose. The next module turns to assessment, with a structured way to ask about a client's gaming history.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - What would a client find if they searched your name and your usual gamertag?
+    - How would you explain your gaming and social media boundaries to a client in one or two sentences?
+    - Which game content would be hardest for you to hear about without judging? What would help?
+    - When, if ever, would playing a game in session be the best way to practice a skill with one of your clients?
+    - What do you currently ask clients about harassment or hostility in their online spaces?

@@ -11,7 +11,7 @@ That's a useful frame for clients who feel stuck, especially in trauma work, whe
 
 **Other mechanics fit too:**
 
-- **Fog gates.** Players can step up to a boss's fog gate, sometimes peek through, and back away. That's like approaching hard material in small doses, with permission to step back.
+- **Fog gates.** Players can step up to a boss's fog gate, sometimes peek through, and back away. That's like approaching hard material in small doses, with permission to step back. Some trauma therapies call this titration: keeping arousal low enough to stay in the window while approaching difficult material (Brom et al., 2017). Early research on one such approach is promising, though study quality is mixed (Kuhfuß et al., 2021).
 - **Loadouts.** Different builds beat the same boss. No single coping skill works for everyone, so help clients find the ones that fit their own patterns.
 - **Problem solving.** Linehan (2015) warns that crisis survival skills need to be balanced with problem solving. Leveling up and coming back is problem solving. Leaving forever isn't.
 

@@ -28,7 +28,11 @@ The game builds a cycle around it:
 4. **Resource:** rest, adjust, and maybe level up.
 5. **Re-engage** with new information.
 
-**That cycle has two failure modes, and clients often recognize both.** One is never going back: the boss becomes something to avoid. The other is charging back again and again without adjusting, which tends to end the same way each time. Questions that help:
+**That cycle has two failure modes, and clients often recognize both.** One is never going back: the boss becomes something to avoid. The other is charging back again and again without adjusting, which tends to end the same way each time.
+
+Some trauma theorists describe a pull to re-create situations that resemble earlier painful experiences, often without the person seeing the connection (van der Kolk, 1989). If a client keeps charging back into the same fight, that pattern may be worth exploring gently.
+
+Questions that help:
 
 - "What are your Sites of Grace? Where do you go to recover?"
 - "When you go back to something hard, what do you change first?"

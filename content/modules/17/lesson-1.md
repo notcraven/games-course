@@ -17,6 +17,6 @@ Lolansen et al. (2025) reviewed 14 studies from the past decade. Across them, av
     - Affirming care is its own body of practice.
     - The game delivery is Practice-based.
 
-This module covers how games show up in gender work. It isn't a full course in affirming care. Guidelines from the American Psychological Association (2015) describe trans-affirmative practice, and Beyond Acceptance, a companion course for therapists, covers affirming care for transgender and nonbinary clients in depth.
+This module covers how games show up in gender work. It isn't a full course in affirming care. Guidelines from the American Psychological Association (2015) describe trans-affirmative practice, and [Beyond Acceptance](https://learn.creativemodecounseling.com/), a free companion course for therapists, covers affirming care for transgender and nonbinary clients in depth.
 
 **The research here is mostly descriptive.** It shows how trans and gender diverse players use avatars. It doesn't test game-based therapy. *Label: Practice-based.*

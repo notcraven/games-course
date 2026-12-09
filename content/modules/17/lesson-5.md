@@ -10,7 +10,7 @@ A few cautions:
 - **No assumptions.** Don't read identity from an avatar. Ask.
 - **No pressure.** Exploration can stay open as long as the client needs.
 - **Respect the client's names.** Use the name and pronouns the client uses in session, even if they haven't used them anywhere else.
-- **Know your limits.** Affirming care calls for training. See the American Psychological Association (2015) guidelines and Beyond Acceptance.
+- **Know your limits.** Affirming care calls for training. See the American Psychological Association (2015) guidelines and [Beyond Acceptance](https://learn.creativemodecounseling.com/).
 - **Watch for distress.** If a creator's limits or online harassment hit hard, slow down and attend to it.
 
 ### Documentation

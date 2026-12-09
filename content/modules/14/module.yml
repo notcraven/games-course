@@ -1,0 +1,243 @@
+number: 14
+part: 3
+title: Grief and Loss
+subtitle: The person who made us possible
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Tell typical grief from prolonged grief disorder, and summarize the evidence for grief interventions.
+  - Use the dual process model to understand where gaming fits in a client's grieving.
+  - Recognize when a loss also takes away the person who held other relationships together.
+  - Support healthy continuing bonds, including bonds that live in games.
+  - Screen for prolonged grief, depression, and suicide risk, and offer choice around games about death.
+  - Document grief work delivered through games.
+
+opening: |
+  Denise is sixty-one. Her husband died eight months ago. She's managing, mostly. What she didn't expect is how hard it's become to talk to her daughter, Tessa, who's thirty. "He was always the one in the middle. He'd tell me what she meant. Now we just miss each other."
+
+  Tessa recently told her, "It's like Kratos and Atreus in God of War." Denise looked it up and has been watching her daughter play it.
+
+  Her therapist, Grace, thinks the game may have given them both a way to describe what they lost.
+
+lessons:
+  - slug: lesson-1
+    title: Grief is usually not a disorder
+    summary: Common grief paths, prolonged grief disorder, and the evidence for grief interventions.
+    check:
+      prompt: For adults in the DSM-5-TR, how long ago must the death have occurred for prolonged grief disorder?
+      options:
+        - text: At least 12 months
+          feedback: For children and adolescents, it's at least 6 months.
+          correct: true
+        - text: At least 2 weeks
+          feedback: That's far too early to diagnose a grief disorder.
+        - text: At least 5 years
+          feedback: The threshold is 12 months for adults.
+  - slug: lesson-2
+    title: Moving between loss and life
+    summary: The dual process model, and where gaming fits.
+    check:
+      prompt: What does the dual process model say about taking breaks from grief?
+      options:
+        - text: Moving between facing the loss and stepping away is part of healthy coping
+          feedback: That's oscillation.
+          correct: true
+        - text: Breaks mean the person isn't grieving properly
+          feedback: Stepping away is part of the model.
+        - text: Grief should be faced constantly
+          feedback: The model describes moving back and forth.
+  - slug: lesson-3
+    title: Losing the bridge
+    summary: God of War, relational grief, and building a direct connection.
+    check:
+      prompt: What does "losing the bridge" describe?
+      options:
+        - text: Losing the person who held other relationships together
+          feedback: The family has to build direct connections.
+          correct: true
+        - text: A diagnosis of complicated grief
+          feedback: It's a clinical lens, not a diagnosis.
+        - text: Forgetting the person who died
+          feedback: It's about the connections that ran through them.
+  - slug: lesson-4
+    title: Continuing bonds
+    summary: Keeping a connection with the person who died, including through games.
+    check:
+      prompt: What did Klass, Silverman, and Nickman (1996) describe?
+      options:
+        - text: Continuing bonds with the person who died can be part of healthy grieving
+          feedback: That challenged the older idea that grief means letting go.
+          correct: true
+        - text: Grief always requires cutting bonds
+          feedback: That was the view they challenged.
+        - text: Bonds with the dead are always a sign of pathology
+          feedback: Many bonds are healthy.
+  - slug: lesson-5
+    title: Cautions and documentation
+    summary: Screening, choice around games about death, and documentation.
+    check:
+      prompt: What should you screen for with a grieving client?
+      options:
+        - text: "Prolonged grief, depression, and suicide risk"
+          feedback: Ask directly about suicidal thoughts.
+          correct: true
+        - text: Only gaming habits
+          feedback: Screen as you would with any bereaved client.
+        - text: Nothing in the first year
+          feedback: Screening matters at any point.
+
+practice:
+  intro: Each scenario shows grief coming up in session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: The one in the middle
+      setup: Denise says, “He was always the one in the middle. Now my daughter and I just miss each other.”
+      options:
+        - text: “You'll figure it out.”
+          feedback: You skip a real loss she's naming.
+        - text: “It sounds like you lost him and the way he connected you two. What's it like to reach her directly now?”
+          feedback: You name the relational loss and open the new connection.
+          best: true
+        - text: “Have you tried family therapy?”
+          feedback: A referral might help later, and first she needs to be heard.
+    - title: Guilty for playing
+      setup: A client says, “I played for three hours last night and didn't think about him once. I feel terrible.”
+      options:
+        - text: “You should be grieving.”
+          feedback: You reinforce the guilt.
+        - text: “Taking breaks from grief is part of how people cope. How did you feel afterward?”
+          feedback: You normalize restoration and stay curious.
+          best: true
+        - text: “Play more, then.”
+          feedback: You skip checking whether play is crowding out everything else.
+    - title: Her save file
+      setup: A client says she logs into her late sister's game account every night and just stands in her sister's in-game house.
+      options:
+        - text: “You need to stop doing that.”
+          feedback: You judge a bond before understanding it.
+        - text: “What's it like to be there? How do you feel when you log off?”
+          feedback: You explore what the bond does for her.
+          best: true
+        - text: “That's a healthy continuing bond.”
+          feedback: You decide before asking how it affects her.
+    - title: Can't stop thinking
+      setup: Fourteen months after his wife died, a client says he thinks about her constantly, feels like part of him died, and can't see the point of anything.
+      options:
+        - text: “Grief takes time.”
+          feedback: You may miss prolonged grief and risk.
+        - text: “That sounds incredibly heavy. Have you had thoughts of ending your life?”
+          feedback: You validate and screen for safety directly.
+          best: true
+        - text: “Let's play something to cheer you up.”
+          feedback: You skip assessment.
+    - title: Not that game
+      setup: You suggest a game about loss. The client tenses and says, “Maybe not that one.”
+      options:
+        - text: “It might help to push through.”
+          feedback: You override the client's choice.
+        - text: “Okay. What would feel okay to play or talk about right now?”
+          feedback: You respect the client's pace.
+          best: true
+        - text: “Then let's skip games.”
+          feedback: You drop a tool the client may still want.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What is integrated grief?
+      options:
+        - {text: The loss stays in the background and the person can re-engage with life, correct: true}
+        - {text: Grief that has fully disappeared}
+        - {text: A diagnosis}
+        - {text: Grief in the first week}
+      explanation: Most bereaved people move toward it.
+    - prompt: Roughly what share of bereaved people develop a prolonged grief condition?
+      options:
+        - {text: About 10%, correct: true}
+        - {text: About 50%}
+        - {text: Nearly everyone}
+        - {text: Under 1%}
+      explanation: Most grief doesn't need treatment, and some does.
+    - prompt: What are the core symptoms of prolonged grief disorder?
+      options:
+        - {text: Persistent yearning for or preoccupation with the person, correct: true}
+        - {text: Hallucinations}
+        - {text: Excessive happiness}
+        - {text: Fear of games}
+      explanation: Other symptoms include identity disruption and numbness.
+    - prompt: What did Johannsen et al. (2019) find?
+      options:
+        - {text: "Grief interventions helped, especially for people with elevated grief", correct: true}
+        - {text: Grief interventions never help}
+        - {text: Effects were largest in the first week}
+        - {text: Only medication helped}
+      explanation: Effects were larger at least six months after the loss.
+    - prompt: In the dual process model, what is oscillation?
+      options:
+        - {text: Moving between facing the loss and rebuilding life, correct: true}
+        - {text: Mood swings}
+        - {text: Stages of grief}
+        - {text: Avoiding grief entirely}
+      explanation: Both sides are part of healthy coping.
+    - prompt: Which is a restoration-oriented activity?
+      options:
+        - {text: Playing a familiar game as a break, correct: true}
+        - {text: Looking through the person's belongings}
+        - {text: Crying over a photo}
+        - {text: Visiting the grave}
+      explanation: Restoration includes breaks and new roles.
+    - prompt: What happens at the start of the 2018 God of War?
+      options:
+        - {text: Kratos and Atreus set out to scatter Faye's ashes, correct: true}
+        - {text: Kratos loses a battle}
+        - {text: Atreus leaves home}
+        - {text: Faye goes missing}
+      explanation: Father and son have to learn to reach each other directly.
+    - prompt: How can care be shown besides words?
+      options:
+        - {text: "Through actions like cooking, fixing things, and showing up", correct: true}
+        - {text: It can't}
+        - {text: Only through gifts}
+        - {text: Only through apologies}
+      explanation: Recognizing it can soften a new, direct relationship.
+    - prompt: How can you tell whether a continuing bond through a game is helping?
+      options:
+        - {text: Ask how the client feels afterward, correct: true}
+        - {text: All bonds help}
+        - {text: All bonds are avoidance}
+        - {text: Count the hours played}
+      explanation: Closer or emptier is a useful question.
+    - prompt: How is the game delivery of grief work labeled in this course?
+      options:
+        - {text: Practice-based, correct: true}
+        - {text: Established}
+        - {text: Emerging}
+        - {text: Proven}
+      explanation: Grief-targeted treatment itself is Established.
+
+case_return:
+  intro: Denise's husband was "the one in the middle" between her and her daughter Tessa, who compared them to Kratos and Atreus. Return to her sessions.
+  questions:
+    - How might you use God of War to help Denise describe what she lost beyond her husband himself?
+    - What small, direct connection could Denise try with Tessa?
+    - What would you screen for, given that her husband died eight months ago?
+
+takeaways:
+  - Most grief moves toward integration. About 1 in 10 bereaved people develop prolonged grief, which needs targeted treatment.
+  - Moving between facing the loss and stepping away is part of healthy coping.
+  - Some losses take away the person who held other relationships together.
+  - Continuing bonds, including bonds that live in games, can be healthy. Ask how the client feels afterward.
+  - Screen for prolonged grief, depression, and suicide risk, and let clients choose what to play.
+  - Grief-targeted treatment is Established. The game delivery is Practice-based.
+
+closing: |
+  When the person who connected a family is gone, the others have to learn to reach each other directly. A game about a father and son climbing a mountain with a box of ashes can give them words for it. Module 15 turns to parts and inner child work.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - Who has been a bridge in your own life? What would change without them?
+    - How do you tell typical grief from prolonged grief in your practice?
+    - When have you seen a client feel guilty for taking a break from grief?
+    - What continuing bonds have you seen clients keep? Which seemed to help?
+    - How comfortable are you asking grieving clients about suicidal thoughts? What would help?

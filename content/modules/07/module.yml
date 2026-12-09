@@ -1,0 +1,243 @@
+number: 7
+part: 3
+title: CBT Through Play
+subtitle: Respawning as feedback
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Explain the cognitive model and summarize the evidence base for CBT.
+  - Explain why game failures make useful material for teaching the cognitive model.
+  - Elicit automatic thoughts from a game failure, identify thinking errors, and complete a thought record with a game moment.
+  - Use the respawn frame to help clients treat mistakes as information.
+  - Describe clinical perfectionism and recognize how it shows up in play.
+  - Use a five-step structure to move from a game moment to the real situation, with appropriate cautions and documentation.
+
+opening: |
+  Marcus is twenty-nine, a software tester who rewrote a job application six times and then didn't send it. He mentions, embarrassed, that he threw his controller last night. He'd been climbing for forty minutes in Baby Steps when his character fell and slid most of the way back down.
+
+  "That's me," he says. "One mistake and everything's gone."
+
+  His therapist, Elena, notices that he just described the job application, too.
+
+lessons:
+  - slug: lesson-1
+    title: The cognitive model meets the death screen
+    summary: The cognitive model, the evidence for CBT, and why game failure is useful material.
+    check:
+      prompt: Why is a game failure a useful first example for teaching the cognitive model?
+      options:
+        - text: It's frequent, specific, and low-cost, and clients remember the thoughts that came with it
+          feedback: It's easier to look at than a real-life failure, and the thoughts are often the same.
+          correct: true
+        - text: Game failures are more important than real ones
+          feedback: The real situations matter more. The game is a way in.
+        - text: Games have been proven to teach CBT to adults
+          feedback: Game delivery of CBT is Practice-based for adults. CBT itself is Established.
+  - slug: lesson-2
+    title: Catching automatic thoughts in play
+    summary: Eliciting thoughts after a game failure, spotting thinking errors, and a game thought record.
+    check:
+      prompt: A client says, “If I didn't play perfectly, the whole run was a waste.” Which thinking error is this?
+      options:
+        - text: All-or-nothing thinking
+          feedback: The run is either perfect or worthless, with nothing in between.
+          correct: true
+        - text: Catastrophizing
+          feedback: Catastrophizing predicts the worst outcome. This is about seeing only two categories.
+        - text: Labeling
+          feedback: Labeling attaches a global label to the self, like “I'm an idiot.”
+  - slug: lesson-3
+    title: Respawning as feedback
+    summary: Treating each attempt as information, and what games built around falling can teach.
+    check:
+      prompt: What question captures the respawn frame?
+      options:
+        - text: “What did that attempt teach you?”
+          feedback: It treats the outcome as information for the next try.
+          correct: true
+        - text: “Why do you keep failing?”
+          feedback: That treats the outcome as a verdict.
+        - text: “Have you tried a different game?”
+          feedback: That avoids the moment instead of learning from it.
+  - slug: lesson-4
+    title: Perfectionism and the scout
+    summary: Clinical perfectionism, how it shows up in play, and game-based experiments with relaxing standards.
+    check:
+      prompt: According to Shafran, Cooper, and Fairburn (2002), what do people with clinical perfectionism tend to do after meeting a standard?
+      options:
+        - text: Decide the standard wasn't demanding enough
+          feedback: That's part of what keeps perfectionism going.
+          correct: true
+        - text: Feel lasting satisfaction
+          feedback: Success tends to be discounted.
+        - text: Lower their standards
+          feedback: The standard tends to rise.
+  - slug: lesson-5
+    title: Bringing CBT into the session
+    summary: A five-step session structure, cautions, and documentation.
+    check:
+      prompt: In the five-step structure, where does most of the clinical value come from?
+      options:
+        - text: Transferring the thought to the real situation where it also shows up
+          feedback: The game moment is the way in. The real situation is the work.
+          correct: true
+        - text: Getting the thought record exactly right
+          feedback: The thought record helps, and it's a tool for the transfer.
+        - text: Helping the client get better at the game
+          feedback: The goal is the client's life.
+
+practice:
+  intro: Each scenario shows a game moment coming up in a CBT-informed session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: The thrown controller
+      setup: Marcus says, “That's me. One mistake and everything's gone.”
+      options:
+        - text: “It's just a game. Don't be so hard on yourself.”
+          feedback: You dismiss the moment and the thought he just named.
+        - text: “That sounds like the job application. Can we slow down the moment you fell and look at what went through your mind?”
+          feedback: You connect the two and invite him to map the thought carefully.
+          best: true
+        - text: “You should take a break from that game.”
+          feedback: You skip the clinical material he brought.
+    - title: Eight deaths
+      setup: A client says they died to the same boss eight times and thought, “I'm terrible at everything.”
+      options:
+        - text: “What would you tell a friend who died to that boss eight times?”
+          feedback: The friend question often brings out a kinder, more accurate view.
+          best: true
+        - text: “You're not terrible at everything.”
+          feedback: Reassurance rarely sticks. Helping them test the thought works better.
+        - text: “Maybe that game is too hard for you.”
+          feedback: That may confirm the thought.
+    - title: The scout
+      setup: A client says they were so anxious about the scout in College Football 26 that they couldn't enjoy the game.
+      options:
+        - text: “Where else does it feel like someone's watching, waiting for one mistake?”
+          feedback: You use the fictional stakes to find the real ones.
+          best: true
+        - text: “It's fictional. The scout doesn't matter.”
+          feedback: The fact that it feels like it matters is the useful part.
+        - text: “Try turning off the scouting feature.”
+          feedback: That avoids the pattern instead of exploring it.
+    - title: Never on easy
+      setup: A client won't lower the difficulty even though they say the game isn't fun anymore. “Easy mode is for people who can't play.”
+      options:
+        - text: “Easy mode is fine. Just switch.”
+          feedback: You skip the belief behind the refusal.
+        - text: “What do you predict would happen if you played one session on easy? Want to test it?”
+          feedback: You set up a small experiment with the standard.
+          best: true
+        - text: “Then keep playing on hard.”
+          feedback: You leave the perfectionism unexamined.
+    - title: Too much shame
+      setup: A client becomes very distressed describing a game loss, saying they wanted to break things.
+      options:
+        - text: Push through and complete the thought record
+          feedback: High distress may make the work less useful and less safe.
+        - text: Slow down, help them settle, and come back to a lower-intensity moment later
+          feedback: You protect the client and the work.
+          best: true
+        - text: Drop the topic of games permanently
+          feedback: You may lose useful material. Adjust the intensity instead.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: In the cognitive model, what shapes how a person feels and acts in a situation?
+      options:
+        - {text: How they interpret the situation, correct: true}
+        - {text: The situation alone}
+        - {text: Their personality type}
+        - {text: Random chance}
+      explanation: Much of CBT is noticing and responding to automatic thoughts (Beck, 2021).
+    - prompt: How did Hofmann et al. (2012) describe the overall evidence base for CBT?
+      options:
+        - {text: Very strong, correct: true}
+        - {text: Weak}
+        - {text: Nonexistent}
+        - {text: Limited to children}
+      explanation: They also noted gaps, including limited research on some groups.
+    - prompt: According to Juul (2013), why does failing in a game feel personal?
+      options:
+        - {text: It feels like the player's own inadequacy, correct: true}
+        - {text: Games are designed to insult players}
+        - {text: Players always lose money}
+        - {text: Characters can't fail}
+      explanation: That's why a game failure can bring up the same thoughts as a real one.
+    - prompt: “One interception and the scout will pull the offer” is an example of which thinking error?
+      options:
+        - {text: Catastrophizing, correct: true}
+        - {text: Labeling}
+        - {text: Mind reading}
+        - {text: Emotional reasoning}
+      explanation: It predicts the worst outcome from a single event.
+    - prompt: What is the friend question?
+      options:
+        - {text: Asking what the client would tell a friend in the same situation, correct: true}
+        - {text: Asking whether the client plays with friends}
+        - {text: Asking a friend to join the session}
+        - {text: Asking whether friends have seen the client fail}
+      explanation: Clients are often kinder and more accurate about a friend.
+    - prompt: What does the respawn frame help clients do?
+      options:
+        - {text: Treat a mistake as information for the next attempt, correct: true}
+        - {text: Ignore the consequences of mistakes}
+        - {text: Avoid situations where they might fail}
+        - {text: Restart until things are perfect}
+      explanation: It matches the CBT habit of treating outcomes as data.
+    - prompt: What is the defining feature of clinical perfectionism according to Shafran et al. (2002)?
+      options:
+        - {text: Self-evaluation that depends too much on meeting demanding standards, correct: true}
+        - {text: Having high standards}
+        - {text: Liking things neat}
+        - {text: Working long hours}
+      explanation: The key feature is how much self-worth depends on meeting the standards.
+    - prompt: Which in-game behavior might reflect perfectionism?
+      options:
+        - {text: Restarting a whole run after one mistake, correct: true}
+        - {text: Playing with friends}
+        - {text: Using a guide for a puzzle}
+        - {text: Taking a break}
+      explanation: Ask about it before assuming. It may also be how they enjoy the game.
+    - prompt: Which step in the five-step structure moves from the game to real life?
+      options:
+        - {text: Transfer, correct: true}
+        - {text: Map}
+        - {text: Bring the moment}
+        - {text: Test the thought}
+      explanation: “Where else does that thought show up?”
+    - prompt: How should you document a game-based CBT intervention?
+      options:
+        - {text: "Name the CBT skill first, then the game delivery and the client's response", correct: true}
+        - {text: List the games the client played}
+        - {text: Record only the client's score}
+        - {text: "Write “played games in session”"}
+      explanation: Note that CBT is Established and the game delivery is Practice-based.
+
+case_return:
+  intro: Marcus threw his controller after losing forty minutes of climbing in Baby Steps. “That's me. One mistake and everything's gone.” Return to that session.
+  questions:
+    - Map Marcus's moment onto the cognitive model. What's the situation, the automatic thought, the emotion, and the behavior?
+    - Which thinking errors do you hear in “One mistake and everything's gone”?
+    - How would you move from the fall in Baby Steps to the job application he didn't send?
+
+takeaways:
+  - In the cognitive model, interpretation shapes feelings and actions. CBT's evidence base is very strong.
+  - Game failures are frequent, specific, and low-cost, which makes them good material for learning the model.
+  - Ask what went through the client's mind after a failure, and look for thinking errors.
+  - The respawn frame treats each attempt as information for the next.
+  - Perfectionism shows up in play as restarting, refusing easier settings, moving goalposts, and avoidance.
+  - Bring the moment, map it, test it, transfer it, and plan the next step. The transfer is the point.
+
+closing: |
+  A death screen brings up real thoughts in a setting where it's safe to look at them. Use the game moment to teach the model, then follow the thought to where it matters. Module 8 turns to distress tolerance and resourcing: flasks, summons, and getting unstuck.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - What goes through your own mind when you fail at something in a game, or at anything low-stakes?
+    - Think of a client with perfectionism. How might it show up in the way they play?
+    - Where do your clients treat mistakes as verdicts? How could the respawn frame help?
+    - How confident are you in the CBT skills themselves? What training would strengthen them?
+    - How would you know if a game moment was too intense to work with in session?

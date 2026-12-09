@@ -198,6 +198,7 @@ SITEMAP = []   # pages search engines should index, collected as they render
 PAGE_DESCRIPTIONS = {
     "index.html": "A free, self-paced course for therapists on delivering evidence-based skills through the video games clients already play.",
     "accessibility.html": "How Game World Therapy is built and tested for accessibility, its known limitations, and how to report a barrier.",
+    "gaming-history-interview.html": "A printable gaming history interview guide for therapists: intake openers, six areas to explore, signs that call for a closer look, and a note template.",
     "glossary.html": "Key terms for game-informed therapy, with definitions, clinical context, and links to the modules that cover each one.",
     "progress.html": "Your progress through Game World Therapy, saved in this browser, with options to save it to a file or move it to another device.",
     "search.html": "Search every lesson and the glossary of Game World Therapy.",
@@ -303,6 +304,9 @@ def build():
     if opt("pages/accessibility.md"):
         render("page.html", "accessibility.html", title="Accessibility Statement", kicker="About this site",
                body=md((CONTENT / "pages/accessibility.md").read_text(encoding="utf-8"), root=""), page_id="accessibility")
+    if opt("pages/gaming-history-interview.md"):
+        render("page.html", "gaming-history-interview.html", title="Gaming History Interview Guide", kicker="Practice tool",
+               body=md(opt("pages/gaming-history-interview.md").read_text(encoding="utf-8"), root=""), page_id="tool-interview")
     for part in cur["parts"]:
         p = CONTENT / f"pages/part-{part['number']}.md"
         part["has_intro"] = p.exists()

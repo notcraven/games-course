@@ -1,4 +1,4 @@
-/* Game World Therapy: progress, checks, practice, quiz, notes, glossary search.
+/* Co-op Mode: progress, checks, practice, quiz, notes, glossary search.
    Everything is stored in this browser only. */
 {
   const STEPS = window.BA_STEPS || {};
@@ -311,7 +311,7 @@
     const asText = () => {
       const title = $("h1").textContent.trim();
       const mod = $(".mod-nav-t") ? $(".mod-nav-t").textContent.trim() : "";
-      return `Game World Therapy · ${mod}\nReflection notes\n\n` + areas.map((t, i) =>
+      return `Co-op Mode · ${mod}\nReflection notes\n\n` + areas.map((t, i) =>
         `${i + 1}. ${t.dataset.q}\n\n${t.value.trim() || "(no notes)"}\n`).join("\n");
     };
     $("[data-notes-copy]", sec).addEventListener("click", async () => {
@@ -323,7 +323,7 @@
         const blob = new Blob([asText()], { type: "text/plain" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
-        a.download = `game-world-therapy-module-${sec.dataset.reflect}-notes.txt`;
+        a.download = `co-op-mode-module-${sec.dataset.reflect}-notes.txt`;
         document.body.append(a); a.click(); a.remove();
         setTimeout(() => URL.revokeObjectURL(a.href), 1000);
         status.textContent = "Download started.";
@@ -523,7 +523,7 @@
       try {
         navigator.mediaSession.metadata = new MediaMetadata({
           title: sh ? sh.textContent.trim() : (h1 ? h1.textContent.trim() : document.title),
-          artist: "Game World Therapy", album: h1 ? h1.textContent.trim() : "" });
+          artist: "Co-op Mode", album: h1 ? h1.textContent.trim() : "" });
       } catch (e) { /* ignore */ }
     }
     let state = "idle", queue = [], qi = 0, current = null, gen = 0, alive = null, watchdog = null;
@@ -794,7 +794,7 @@
   /* ---------- My progress: save, restore, clear ---------- */
   const ppPage = $("[data-progress-page]");
   if (ppPage) {
-    const APP = "game-world-therapy";
+    const APP = "game-world-therapy";   // internal ID in progress files; kept from the course's first name so older files still restore
     // progress files and transfer codes made before December 2026 use the old "ba-" key prefix
     const fromOld = (k) => (typeof k === "string" && k.startsWith("ba-") ? "gwt-" + k.slice(3) : k);
     const ours = () => {
@@ -846,7 +846,7 @@
         const blob = new Blob([JSON.stringify(file, null, 1)], { type: "application/json" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
-        a.download = `game-world-therapy-progress-${today()}.json`;
+        a.download = `co-op-mode-progress-${today()}.json`;
         document.body.append(a); a.click(); a.remove();
         setTimeout(() => URL.revokeObjectURL(a.href), 2000);
         saveStatus.textContent = `Saved: ${summarize(data)}.`;
@@ -873,9 +873,9 @@
       const reader = new FileReader();
       reader.onload = () => {
         let parsed;
-        try { parsed = JSON.parse(reader.result); } catch (e) { return fail("That file isn't a Game World Therapy progress file."); }
+        try { parsed = JSON.parse(reader.result); } catch (e) { return fail("That file isn't a Co-op Mode progress file."); }
         if (!parsed || parsed.app !== APP || typeof parsed.data !== "object" || parsed.data === null)
-          return fail("That file isn't a Game World Therapy progress file.");
+          return fail("That file isn't a Co-op Mode progress file.");
         const data = {};
         for (const [k0, v] of Object.entries(parsed.data)) {
           const k = fromOld(k0);

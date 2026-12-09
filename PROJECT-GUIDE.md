@@ -1,4 +1,4 @@
-# Game World Therapy: project guide
+# Co-op Mode: project guide
 
 Last updated: December 9, 2026.
 
@@ -51,6 +51,7 @@ Every intervention gets one label, assigned by separating the skill from the del
 ## Decisions
 
 - Separate subdomain and repo from Beyond Acceptance (December 9, 2026).
+- Course name: Co-op Mode (December 9, 2026; working title was Game World Therapy, which stays the blog's name). Progress files keep the internal ID `game-world-therapy` so older files restore.
 - Writing rules: lean, concrete, conversational, contractions; no em dashes; no "not X but Y".
 - Home hero: four generic game-object comic panels in `hero_svg()` (controller, pixel hearts and HP bar, save icon, LEVEL UP!). No game IP.
 - Browser storage keys start with `gwt-` (December 9, 2026; previously `ba-`). An inline script in `templates/base.html` moves any old `ba-` keys to `gwt-` on first visit, and progress files and transfer codes with `ba-` keys still restore.
@@ -59,5 +60,4 @@ Every intervention gets one label, assigned by separating the skill from the del
 
 ## Open items
 
-- Course name: "Game World Therapy" is a placeholder.
 - Module 1's site-only additions (opening case, fifth scenario, takeaways, closing, case_return) need adding to its Google Doc.

@@ -296,6 +296,11 @@
    "context": "Adapt the session itself and ask clients what language they use. See Module 16."
   },
   {
+   "term": "Open notes",
+   "definition": "Clients' online access to their clinicians' notes, often through a patient portal.",
+   "context": "Write every progress note as if the client will read it. See Module 20."
+  },
+  {
    "term": "Personal virtual relationship",
    "definition": "In the ACA Code's glossary, a virtual relationship that uses personal accounts as the connection point. The Code prohibits these with current clients.",
    "context": "Friending a client on a gaming platform or joining their server counts. See Module 3."
@@ -306,6 +311,11 @@
    "context": "Use clinical judgment and tell clients what kind of approach it is. See Module 2."
   },
   {
+   "term": "Progress note",
+   "definition": "The part of the clinical record documenting each session: services provided, the client's response, and progress toward the treatment plan.",
+   "context": "Put the skill, the game delivery, and the client's response here. See Module 20."
+  },
+  {
    "term": "Prolonged grief disorder",
    "definition": "A diagnosis in DSM-5-TR and ICD-11 for grief marked by persistent yearning for or preoccupation with the person who died, lasting well beyond cultural norms. In the DSM-5-TR, the death must be at least 12 months past for adults.",
    "context": "About 1 in 10 bereaved people develop a prolonged grief condition. It calls for grief-targeted treatment. See Module 14."
@@ -314,6 +324,11 @@
    "term": "Protective part",
    "definition": "A part that developed to keep a person from pain, such as an inner critic or a numbing part.",
    "context": "Approach with curiosity and appreciation before inviting change. See Module 15."
+  },
+  {
+   "term": "Psychotherapy notes",
+   "definition": "Under HIPAA, a mental health professional's notes on session conversation, kept separate from the record. They can't include diagnosis, treatment plan, symptoms, or progress.",
+   "context": "Most game-informed documentation belongs in the progress note instead. See Module 20."
   },
   {
    "term": "Re-authoring",
@@ -359,6 +374,11 @@
    "term": "Serious games",
    "definition": "Games designed for a purpose beyond entertainment, such as education or treatment.",
    "context": "This course focuses on commercial games clients already play, with serious games as a point of comparison."
+  },
+  {
+   "term": "SOAP note",
+   "definition": "A progress note format with four parts: Subjective, Objective, Assessment, and Plan.",
+   "context": "Place the game where it does clinical work, often in the Plan. See Module 20."
   },
   {
    "term": "Spoon theory",

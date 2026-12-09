@@ -38,7 +38,7 @@ parts:
     blurb: Adapting game-informed work for neurodivergent clients, identity work, and trauma.
     modules:
       - {number: 16, title: Neurodivergent Clients, subtitle: "Why games speak their language", live: true}
-      - {number: 17, title: Gender and Identity, subtitle: "Becoming real"}
+      - {number: 17, title: Gender and Identity, subtitle: "Becoming real", live: true}
       - {number: 18, title: Trauma-Informed Game Choices, subtitle: "You can't save everyone"}
   - number: 5
     title: The Clinician's Toolkit

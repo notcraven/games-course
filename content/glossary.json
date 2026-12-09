@@ -61,6 +61,16 @@
    "context": "Prevalence estimates depend heavily on the screening tool. Module 1 covers the numbers."
   },
   {
+   "term": "Gaming Disorder Test (GDT)",
+   "definition": "A four-item screening measure developed to assess gaming disorder according to the WHO's ICD-11 framework.",
+   "context": "A screen structures the conversation and doesn't diagnose on its own. See Module 4."
+  },
+  {
+   "term": "Gaming history",
+   "definition": "A structured conversation about what a client plays, how and why, what it gives and costs, who they play with, and what stands out to them.",
+   "context": "See Module 4 and the Gaming History Interview Guide."
+  },
+  {
    "term": "Gaming life fit",
    "definition": "A player's own assessment of how well gaming fits into the rest of their life.",
    "context": "In a large play-log study, gaming life fit predicted well-being and hours played didn't. See Module 1."
@@ -79,6 +89,11 @@
    "term": "Self-client attitude asymmetry",
    "definition": "The tendency for clinicians to view their own gaming positively and their clients' gaming as a problem.",
    "context": "Described in a 2026 study of mental health professionals. See Module 1."
+  },
+  {
+   "term": "Self-determination theory",
+   "definition": "A theory of motivation describing three basic psychological needs: autonomy, competence, and relatedness.",
+   "context": "Games that satisfy these needs tend to be more enjoyable and more likely to be played again. See Module 4."
   },
   {
    "term": "Serious games",

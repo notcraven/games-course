@@ -1,0 +1,243 @@
+number: 4
+part: 1
+title: The Gaming History Interview
+subtitle: What the save file knows
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Ask every adult client about gaming at intake in a way that feels routine and nonjudgmental.
+  - Describe the three basic needs from self-determination theory and how games can meet them.
+  - Use achievement, social, and immersion motivations as lenses for listening.
+  - Conduct a gaming history across six areas, leading with function over amount.
+  - Translate a gaming history into formulation language covering strengths, unmet needs, coping, identity, and risk.
+  - Recognize when a closer look at problematic gaming is warranted, and document a gaming history in clinical language.
+
+opening: |
+  Maya is twenty-seven and came in for anxiety and trouble sleeping. On her intake form, under hobbies, she wrote "video games I guess" and then crossed out "I guess."
+
+  Her therapist, Dev, has ten minutes left in the intake. He has a full list of questions about sleep hygiene ready to go. He also has that crossed-out "I guess" in front of him.
+
+  If he skips it, Maya learns that games aren't therapy material. If he asks the wrong way, "How many hours a night?", she'll probably hear the same thing. There's a better question, and it might turn out to be the most useful one in the intake.
+
+lessons:
+  - slug: lesson-1
+    title: Why ask every client
+    summary: Making gaming a routine intake question, what to listen for, and three openers that work.
+    check:
+      prompt: Why ask every adult client about gaming at intake?
+      options:
+        - text: Asking routinely makes gaming feel like an ordinary part of their life to discuss
+          feedback: A routine question doesn't signal that you think gaming is a problem.
+          correct: true
+        - text: To identify gaming disorder early
+          feedback: Most clients' gaming isn't a disorder. The routine question is about understanding their life.
+        - text: Because insurance requires it
+          feedback: It's a clinical choice, and it's about the client.
+  - slug: lesson-2
+    title: Three needs games can meet
+    summary: Autonomy, competence, and relatedness, plus achievement, social, and immersion motivations, as lenses for listening.
+    check:
+      prompt: In Ryan, Rigby, and Przybylski's studies, what predicted enjoyment and future play?
+      options:
+        - text: Experiences of autonomy, competence, and relatedness during play
+          feedback: Each independently predicted enjoyment and future play.
+          correct: true
+        - text: Graphics quality and game price
+          feedback: The studies focused on psychological need satisfaction.
+        - text: Total hours played
+          feedback: Need satisfaction, more than time, explained the pull of games.
+  - slug: lesson-3
+    title: Six areas to explore
+    summary: What, how, why, gives and costs, who, and what stands out, with sample questions and the printable interview guide.
+    check:
+      prompt: Which question best follows the “function before amount” principle?
+      options:
+        - text: “What does gaming give you that's hard to get elsewhere?”
+          feedback: Start with what it does. Amount comes later, in context.
+          correct: true
+        - text: “How many hours did you play this week?”
+          feedback: Useful later. Leading with it can sound like an accusation.
+        - text: “Do you think you play too much?”
+          feedback: That invites defensiveness before you understand anything.
+  - slug: lesson-4
+    title: From history to formulation
+    summary: Turning a gaming history into formulation language, and telling rest from avoidance.
+    check:
+      prompt: What's the most useful way to tell whether gaming is rest or avoidance for a client?
+      options:
+        - text: Ask what happens before, during, and after play
+          feedback: Rest usually leaves a client more able to face what's next. Avoidance usually leaves it bigger.
+          correct: true
+        - text: Check which genre they play
+          feedback: The same game can serve either function.
+        - text: Count their weekly hours
+          feedback: Hours alone don't tell you the function.
+  - slug: lesson-5
+    title: When to look closer
+    summary: ICD-11 features that call for a closer look, a brief screening option, and a clinical note template.
+    check:
+      prompt: A client says, “I keep saying one more match and then it's 4 a.m.” What does that suggest you explore?
+      options:
+        - text: Impaired control over gaming, one of the ICD-11 features
+          feedback: Explore it further, along with priority, consequences, and impairment, before drawing conclusions.
+          correct: true
+        - text: That they have gaming disorder
+          feedback: One statement isn't a diagnosis. It's a reason to look closer.
+        - text: Nothing, since everyone loses track of time sometimes
+          feedback: It may be ordinary, and it's worth a follow-up question.
+
+practice:
+  intro: Each scenario shows a moment from an assessment and three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: The crossed-out “I guess”
+      setup: With ten minutes left in the intake, Dev notices Maya wrote “video games” under hobbies and crossed out “I guess.”
+      options:
+        - text: Skip it and finish the sleep questions
+          feedback: The sleep questions matter, and skipping the games teaches Maya they aren't therapy material.
+        - text: “I noticed you wrote video games here, and crossed out ‘I guess.’ What do you play? What does it do for you?”
+          feedback: You name what she wrote, invite her to own it, and ask about function. It also connects naturally to sleep.
+          best: true
+        - text: “How many hours a night do you play?”
+          feedback: Leading with amount can sound like you've already decided it's a problem.
+    - title: “It's just a phone game”
+      setup: A client says, “I don't really game. I just play a match-three game on my phone. It doesn't count.”
+      options:
+        - text: “Okay, then we'll skip that.”
+          feedback: You accept the dismissal. Casual games can matter just as much clinically.
+        - text: “It counts here. When do you usually play it, and what does it do for you?”
+          feedback: You make it clear that all play is welcome material, then ask about function and timing.
+          best: true
+        - text: “Phone games are designed to be addictive. How much do you play?”
+          feedback: That frames the game as a threat before you know anything about it.
+    - title: The raid leader
+      setup: A client with social anxiety lights up describing how he organizes a weekly raid group of 25 people online.
+      options:
+        - text: “That's a big time commitment. Does it get in the way of anything?”
+          feedback: Costs matter, and jumping there first skips the strength he just showed you.
+        - text: “You organize 25 people every week. Walk me through how you do that.”
+          feedback: You treat it as evidence of competence and leadership, which belongs in his formulation as a strength.
+          best: true
+        - text: “That must be easier than real life.”
+          feedback: That minimizes what he does. His online leadership is real.
+    - title: Rest or avoidance?
+      setup: A client says she plays every evening “to escape.”
+      options:
+        - text: “Escape usually means avoidance. Let's work on cutting back.”
+          feedback: Escape can be rest. You're deciding before you know the function.
+        - text: “Tell me about a typical evening. What's happening before you play, and how do you feel when you stop?”
+          feedback: You ask about the sequence, which is how you tell rest from avoidance.
+          best: true
+        - text: “Escaping is healthy. Keep doing what works.”
+          feedback: It may be healthy, and you haven't checked yet.
+    - title: The note
+      setup: You're documenting a client's gaming history for the record.
+      options:
+        - text: “Client is a gamer.”
+          feedback: That tells a reviewer almost nothing about function, strengths, or risk.
+        - text: “Plays an online shooter 4 to 5 nights a week with friends from high school. Describes it as his main social connection and a way to decompress after work. No reported loss of control or other negative consequences.”
+          feedback: Clear, functional, and readable by someone who's never played the game.
+          best: true
+        - text: “Client plays Call of Duty, a violent game.”
+          feedback: That records a judgment about content without the function.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What should a gaming history spend most of its time on?
+      options:
+        - {text: What play is for and how it fits the client's life, correct: true}
+        - {text: How many hours the client plays}
+        - {text: Which genres the client prefers}
+        - {text: Which platform the client uses}
+      explanation: Large studies found motivation and gaming life fit mattered more than hours.
+    - prompt: What are the three basic needs in self-determination theory?
+      options:
+        - {text: "Autonomy, competence, and relatedness", correct: true}
+        - {text: "Safety, belonging, and esteem"}
+        - {text: "Achievement, social, and immersion"}
+        - {text: "Mastery, purpose, and flow"}
+      explanation: Achievement, social, and immersion are Yee's motivation components, a different model.
+    - prompt: Which three broad components did Yee find in online game motivations?
+      options:
+        - {text: "Achievement, social, and immersion", correct: true}
+        - {text: "Autonomy, competence, and relatedness"}
+        - {text: "Fun, challenge, and escape"}
+        - {text: "Story, graphics, and gameplay"}
+      explanation: Ten motivations grouped into these three components.
+    - prompt: In Yee's model, where does escapism fall?
+      options:
+        - {text: Under immersion, correct: true}
+        - {text: Under achievement}
+        - {text: Under social}
+        - {text: It's its own separate component}
+      explanation: Escape can be rest or avoidance, which is why function matters.
+    - prompt: A client who feels powerless at work spends evenings running an empire in a strategy game. Which need might the game be meeting?
+      options:
+        - {text: Autonomy, correct: true}
+        - {text: Relatedness}
+        - {text: Immersion}
+        - {text: Advancement}
+      explanation: The game may be providing a sense of choice and control missing elsewhere.
+    - prompt: Which of these is one of the six areas of a full gaming history?
+      options:
+        - {text: What it gives and what it costs, correct: true}
+        - {text: The client's gaming skill level}
+        - {text: The cost of the client's games}
+        - {text: The game's review scores}
+      explanation: The six areas are what, how, why, gives and costs, who, and what stands out.
+    - prompt: What's the key difference between rest and avoidance?
+      options:
+        - {text: "Rest usually leaves the client more able to face what's next, and avoidance usually leaves it bigger", correct: true}
+        - {text: Rest involves single-player games and avoidance involves online games}
+        - {text: Rest is under two hours and avoidance is more}
+        - {text: There's no meaningful difference}
+      explanation: The same game can serve either function. Ask about the sequence.
+    - prompt: Which is one of the ICD-11 features of gaming disorder?
+      options:
+        - {text: Increasing priority given to gaming over other interests and daily activities, correct: true}
+        - {text: Playing more than 20 hours a week}
+        - {text: Preferring online games}
+        - {text: Playing violent games}
+      explanation: The features are impaired control, rising priority, and continued play despite negative consequences, with significant impairment.
+    - prompt: What is the Gaming Disorder Test?
+      options:
+        - {text: A four-item measure developed to assess gaming disorder according to the WHO framework, correct: true}
+        - {text: A diagnostic interview required before treatment}
+        - {text: A test of gaming skill}
+        - {text: An FDA-authorized digital therapeutic}
+      explanation: A screen structures the conversation. It doesn't diagnose on its own.
+    - prompt: What makes a good gaming history note?
+      options:
+        - {text: "Clinical language describing function, strengths, and any risks, readable by someone who's never played the game", correct: true}
+        - {text: A list of every game the client plays}
+        - {text: The game's ESRB rating}
+        - {text: The client's in-game achievements}
+      explanation: Document it the way you would any other area of functioning.
+
+case_return:
+  intro: Maya wrote “video games I guess” on her intake form and crossed out “I guess.” Return to that intake.
+  questions:
+    - What would you ask Maya first about her gaming, and why?
+    - Using the formulation in Lesson 4.4, which of Maya's strengths and unmet needs would you want to explore in the next few sessions?
+    - How could sleep work with Maya respect what her nightly game gives her?
+
+takeaways:
+  - Ask every adult client about gaming at intake, the same way you'd ask about sleep or work.
+  - Games can meet needs for autonomy, competence, and relatedness. Ask which needs life isn't meeting.
+  - Achievement, social, and immersion are lenses for listening. Most players mix all three.
+  - A full history covers what, how, why, gives and costs, who, and what stands out.
+  - Ask about the sequence around play to tell rest from avoidance.
+  - Look closer when you hear impaired control, rising priority, or continued play despite harm, and document in clinical language.
+
+closing: |
+  A gaming history often turns up strengths a client didn't know they could name, needs they've been meeting in the only place that felt possible, and coping patterns worth understanding before you try to change them. Use the interview guide as a starting point, and let the client be the expert on their own games. Part 2 starts next, with game mechanics as a shared language for clinical work.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - How do you currently ask about hobbies at intake? How would you add gaming in a way that sounds natural for you?
+    - Think of a client who games. Which of the three needs, autonomy, competence, or relatedness, might their games be meeting?
+    - What would you need to hear to decide a client's gaming is rest? What would make you think it's avoidance?
+    - Which of the six areas would you find hardest to ask about? Why?
+    - How would you document a gaming history so it reads clearly to a reviewer who doesn't play games?

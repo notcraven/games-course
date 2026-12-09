@@ -14,6 +14,8 @@ for grp in re.findall(r'\(([^()]*(?:\d{4}|n\.d\.)[^()]*)\)',text):
         mm=re.search(r'([A-Z][\w’\'\- ]+?|[a-z]+)(?: et al\.| & [\w’\- ]+| and [\w’\- ]+)?, (\d{4}[a-z]?|n\.d\.)',c)
         if mm: cites.add((mm.group(1).strip().split(' [')[0],mm.group(2)))
 for mm in re.finditer(r'([A-Z][\w’\'\-]+)(?: et al\.| and [A-Z][\w’\-]+| & [A-Z][\w’\-]+)? \((\d{4})',text): cites.add((mm.group(1),mm.group(2)))
+for mm in re.finditer(r'([A-Z][\w’\'\-]+), [A-Z][\w’\-]+,? and ([A-Z][\w’\-]+) \((\d{4})',text):
+    cites.discard((mm.group(2),mm.group(3))); cites.add((mm.group(1),mm.group(3)))
 rk=[rkey(e) for e in refs]
 def match(c): return any((c[0] in f or f.split()[-1]==c[0].split()[-1]) and c[1]==y for f,y in rk)
 print('CITED, NO ENTRY:',sorted(c for c in cites if not match(c)))

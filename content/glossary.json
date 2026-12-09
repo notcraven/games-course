@@ -26,6 +26,16 @@
    "context": "From cognitive therapy (Bennett-Levy et al., 2004). Module 6 describes in-game versions."
   },
   {
+   "term": "Clinical perfectionism",
+   "definition": "Self-evaluation that depends too much on pursuing and meeting demanding, self-imposed standards, despite adverse consequences.",
+   "context": "Defined by Shafran, Cooper, and Fairburn (2002). See Module 7 for how it shows up in play."
+  },
+  {
+   "term": "Cognitive model",
+   "definition": "The CBT idea that how a person interprets a situation, often through quick automatic thoughts, shapes what they feel and do.",
+   "context": "Module 7 uses game failures as material for teaching it."
+  },
+  {
    "term": "Commercial off-the-shelf (COTS) games",
    "definition": "Games made for entertainment and sold to the public, as opposed to games designed for treatment.",
    "context": "Most of the games your clients play are COTS games. Module 1 covers the small research base on using them in interventions."
@@ -121,6 +131,11 @@
    "context": "Use clinical judgment and tell clients what kind of approach it is. See Module 2."
   },
   {
+   "term": "Respawn",
+   "definition": "In games, returning to play after a character dies, usually near where they were.",
+   "context": "Used in Module 7 as a frame for treating mistakes as information for the next attempt."
+  },
+  {
    "term": "Self-client attitude asymmetry",
    "definition": "The tendency for clinicians to view their own gaming positively and their clients' gaming as a problem.",
    "context": "Described in a 2026 study of mental health professionals. See Module 1."
@@ -139,6 +154,11 @@
    "term": "Spoon theory",
    "definition": "A metaphor for limited daily energy from Christine Miserandino's 2003 essay about living with lupus: each task costs spoons, and borrowing from tomorrow leaves tomorrow short.",
    "context": "Widely used among people with chronic illness and disability. Follow the client's language. See Module 5."
+  },
+  {
+   "term": "Thinking errors",
+   "definition": "Common patterns, like all-or-nothing thinking and catastrophizing, that make automatic thoughts feel more true than they are. Also called cognitive distortions.",
+   "context": "Game failures bring them out clearly. See Module 7."
   },
   {
    "term": "Transfer",

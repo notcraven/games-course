@@ -3,7 +3,7 @@ import sys, re, yaml, markdown
 from pathlib import Path
 d = Path(sys.argv[1]); out = sys.argv[2]
 m = yaml.safe_load((d / "module.yml").read_text())
-md = lambda t: markdown.markdown(t, extensions=["admonition", "sane_lists"])
+md = lambda t: markdown.markdown(t, extensions=["admonition", "sane_lists", "tables"])
 def adm(html):
     # admonitions -> plain bold label + content
     html = re.sub(r'<div class="admonition [^"]*">\s*<p class="admonition-title">(.*?)</p>', r'<p><b>\1</b></p>', html)

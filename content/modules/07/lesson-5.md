@@ -15,6 +15,8 @@ Here's a simple structure for using a game moment in a CBT session:
 
 **Step 4 is where most of the clinical value is.** The game moment is easier to look at. The real situation is what the client came in for. Moving from one to the other is the point.
 
+Research on exposure therapy gives another reason for this step. In the inhibitory learning model, new learning doesn't erase an old fear. It builds a competing association, so the old fear can come back with time, in a different setting, or after stress. One recommended strategy is practicing in multiple contexts (Craske et al., 2014). What a client learns about the scout in the game needs practice in the meeting, too.
+
 ### Cautions and Documentation
 
 !!! keypoints "Key points"

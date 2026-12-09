@@ -26,6 +26,8 @@ In College Football 26's high school career mode, the player tries to earn schol
 
 **When a client's reaction to fictional stakes is bigger than the stakes, that gap is the work.** The panic about the scout often shows the same thought the client has about a manager, a parent, or a partner watching: "One mistake and it's over."
 
+The body often reacts to threat before we've had time to think it through. Some research suggests the brain can register threat very quickly (Méndez-Bértolo et al., 2016), though how this works in humans is still debated (Pessoa & Adolphs, 2010). Either way, the practical point holds: a client may feel the panic about the scout before they can examine the thought behind it.
+
 Perfectionism interventions in CBT often involve testing what actually happens when standards are relaxed. A game is a reasonable place to start:
 
 - Play one session on a lower difficulty and notice what the inner critic says.

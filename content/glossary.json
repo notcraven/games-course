@@ -11,6 +11,16 @@
    "context": "The save point metaphor offers clients another way to see a lapse. See Module 5."
   },
   {
+   "term": "Activity monitoring",
+   "definition": "Tracking what a person does and how each activity affects their mood or energy.",
+   "context": "A core BA technique. Module 9 describes a game-style buff log."
+  },
+  {
+   "term": "Activity scheduling",
+   "definition": "Planning specific activities for specific times, especially ones linked to improved mood or to what the person cares about.",
+   "context": "A core BA technique. Module 9 uses quest structure."
+  },
+  {
    "term": "Approval system",
    "definition": "A game mechanic that tracks how companion characters feel about the player's choices, often opening or closing relationships.",
    "context": "Can make a client's reactions to disapproval visible. See Module 6."
@@ -19,6 +29,11 @@
    "term": "Attachment anxiety and avoidance",
    "definition": "The two broad dimensions of adult attachment. Anxiety involves worry about being underappreciated or abandoned; avoidance involves discomfort with closeness and reliance on oneself.",
    "context": "They can change over time, and a game choice can't assess them. See Module 6."
+  },
+  {
+   "term": "Behavioral activation (BA)",
+   "definition": "A treatment for depression that helps clients monitor what they do and how it affects their mood, spot avoidance, and schedule activities that move them toward what matters.",
+   "context": "Grew out of Lewinsohn's behavioral model. See Module 9."
   },
   {
    "term": "Behavioral experiment",
@@ -99,6 +114,11 @@
    "term": "Game-informed therapy",
    "definition": "Using a client's games as assessment material, shared language, and a setting for practicing skills that transfer to daily life.",
    "context": "It doesn't require playing games in session. Module 1 introduces the approach."
+  },
+  {
+   "term": "Gamification",
+   "definition": "Adding game elements, like points, badges, or streaks, to activities that aren't games.",
+   "context": "Hasn't been shown to make mental health apps more effective (Six et al., 2021). See Module 9."
   },
   {
    "term": "Gaming disorder",

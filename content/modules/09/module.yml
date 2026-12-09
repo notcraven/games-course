@@ -1,0 +1,243 @@
+number: 9
+part: 3
+title: Behavioral Activation
+subtitle: Side quests for real life
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Explain the behavioral model of depression and the core moves of behavioral activation.
+  - Summarize the evidence for BA, including the COBRA trial.
+  - Use game feedback, a character sheet, and a buff log to support activity monitoring.
+  - Use quest structure for activity scheduling, and map the trigger, response, and avoidance pattern.
+  - Describe what the research says about gamification, and offer BA in a way that supports client choice.
+  - Work with gaming as avoidance by scheduling it, and screen game content and features before building work around them.
+
+opening: |
+  Luis is thirty-six, three months out from a layoff. He sleeps until noon, hasn't showered in two days, and says he can't make himself do anything.
+
+  Except he can. He plays GTA VI most of the afternoon, and he's careful about it. His character showers, sleeps at home, hits the gym, and never skips a meal. "If you don't, your stats drop," he explains.
+
+  His therapist, Hannah, notices he just described behavioral activation, for someone else.
+
+lessons:
+  - slug: lesson-1
+    title: What behavioral activation is
+    summary: The behavioral model of depression, the core moves of BA, and the evidence.
+    check:
+      prompt: In the COBRA trial, how did BA from junior mental health workers compare with CBT?
+      options:
+        - text: It was no less effective and cost less
+          feedback: That's one reason BA is among the best-supported skills in this course.
+          correct: true
+        - text: It was much less effective
+          feedback: BA was no less effective than CBT.
+        - text: It hasn't been compared with CBT
+          feedback: COBRA compared them directly with 440 adults.
+  - slug: lesson-2
+    title: Making the payoff visible
+    summary: How games make the payoff of small actions visible, plus the character sheet and the buff log.
+    check:
+      prompt: What makes a buff log useful as BA?
+      options:
+        - text: It tracks what the client did and how it affected their mood
+          feedback: That's activity monitoring. The ratings show what actually helps.
+          correct: true
+        - text: It uses game language
+          feedback: The language can help engagement. The monitoring does the work.
+        - text: It replaces therapy sessions
+          feedback: It's a tool within BA.
+  - slug: lesson-3
+    title: Side quests for real life
+    summary: Activity scheduling with quest structure, and replacing avoidance with an alternative.
+    check:
+      prompt: Which is the best-written quest step?
+      options:
+        - text: “Walk to the corner and back on Tuesday at 10”
+          feedback: Small, specific, and scheduled.
+          correct: true
+        - text: “Exercise more”
+          feedback: Too vague to start.
+        - text: “Get my life back on track”
+          feedback: That's a main quest. Break it into steps.
+  - slug: lesson-4
+    title: What gamification can and can't do
+    summary: What the research says about points and badges, and offering BA in a way that supports choice.
+    check:
+      prompt: What did Six et al. (2021) find about gamification in depression apps?
+      options:
+        - text: It didn't make apps more effective or improve adherence
+          feedback: The BA skill does the work. Game language is a way in.
+          correct: true
+        - text: It doubled effectiveness
+          feedback: Gamification wasn't a significant moderator.
+        - text: It made apps harmful
+          feedback: Apps overall still reduced symptoms.
+  - slug: lesson-5
+    title: When gaming is the avoidance
+    summary: Working with gaming as avoidance, content cautions, and documentation.
+    check:
+      prompt: A depressed client games all day. What's usually the best first step in BA?
+      options:
+        - text: Ask what gaming replaces, and schedule it alongside other activities
+          feedback: Add other rewarding activities before trying to reduce play.
+          correct: true
+        - text: Ban gaming until mood improves
+          feedback: Removing the only reliable reward can make depression worse.
+        - text: Ignore it
+          feedback: Its function matters. Ask about it.
+
+practice:
+  intro: Each scenario shows behavioral activation coming up in session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: Stats drop if you don't
+      setup: Luis explains that his character showers, sleeps, trains, and eats every day, “or your stats drop.” He hasn't showered in two days.
+      options:
+        - text: “You take really good care of him. What would your own character sheet look like?”
+          feedback: You name the strength and invite him to apply it to himself.
+          best: true
+        - text: “You should spend less time gaming.”
+          feedback: You skip the skill he just described.
+        - text: “It's easier in a game.”
+          feedback: True, and it closes the door instead of opening it.
+    - title: The buff log
+      setup: A client agreed to log activities for a week but only logged two days.
+      options:
+        - text: “You didn't do the homework.”
+          feedback: That frames it as failure and may make the client avoid the next one.
+        - text: “What did you notice on the two days you logged?”
+          feedback: You treat the partial log as data and stay curious.
+          best: true
+        - text: “Let's drop the log.”
+          feedback: You may be giving up on a useful tool too early.
+    - title: The main quest
+      setup: A client says, “I need to sort out my whole life, and I can't even start.”
+      options:
+        - text: “Let's make a plan for your whole life.”
+          feedback: That keeps the goal too big to start.
+        - text: “Just start anywhere.”
+          feedback: Without a specific step, starting stays hard.
+        - text: “If this were a main quest, what's the very first step in the log?”
+          feedback: You use quest structure to find a small, specific starting point.
+          best: true
+    - title: Too childish
+      setup: A client rolls their eyes at the word “quest.” “I'm not twelve.”
+      options:
+        - text: “Fair. Let's just call it a plan for the week.”
+          feedback: You drop the game language and keep the BA skill.
+          best: true
+        - text: “Quests make it more fun.”
+          feedback: You're pushing language the client finds off-putting.
+        - text: “Then let's skip activity scheduling.”
+          feedback: The skill matters more than the label.
+    - title: All day
+      setup: A client games from noon to 3 a.m. every day since their breakup.
+      options:
+        - text: “You need to stop gaming.”
+          feedback: Removing the main source of reward can make depression worse.
+        - text: “What would you be doing if you weren't playing? Let's put gaming on the plan along with a couple of other things.”
+          feedback: You explore the function and schedule play alongside other activities.
+          best: true
+        - text: “As long as it helps.”
+          feedback: It may be maintaining the depression through avoidance.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: In Lewinsohn's behavioral model, what can account for depression?
+      options:
+        - {text: A drop in response-contingent positive reinforcement, correct: true}
+        - {text: Too much positive reinforcement}
+        - {text: Distorted thinking alone}
+        - {text: Low intelligence}
+      explanation: Fewer actions lead to something rewarding, so people do less.
+    - prompt: What did contemporary BA add to the behavioral model?
+      options:
+        - {text: "A focus on avoidance, including rumination", correct: true}
+        - {text: A focus on dreams}
+        - {text: Medication}
+        - {text: Hypnosis}
+      explanation: Martell, Addis, and Jacobson (2001) emphasized escape and avoidance.
+    - prompt: How many adults were randomized in the COBRA trial?
+      options:
+        - {text: "440", correct: true}
+        - {text: "44"}
+        - {text: "4,400"}
+        - {text: "26"}
+      explanation: BA from junior workers was no less effective than CBT, and cost less.
+    - prompt: What is the core of what BA tries to do?
+      options:
+        - {text: Make the link between action and mood easier to see, correct: true}
+        - {text: Eliminate negative thoughts}
+        - {text: Explore childhood memories}
+        - {text: Maximize rest}
+      explanation: Games often show the payoff right away. Depression hides it.
+    - prompt: What is a character sheet in this module?
+      options:
+        - {text: A list of what restores the client's energy and mood, correct: true}
+        - {text: A personality test}
+        - {text: A list of the client's games}
+        - {text: A diagnosis}
+      explanation: It's a personalized list of potentially rewarding activities.
+    - prompt: Which BA technique does a buff log represent?
+      options:
+        - {text: Activity monitoring, correct: true}
+        - {text: Exposure}
+        - {text: Cognitive restructuring}
+        - {text: Relaxation training}
+      explanation: The ratings show what actually helps.
+    - prompt: What is the trigger, response, avoidance pattern?
+      options:
+        - {text: "A trigger leads to a response, then avoidance that brings short-term relief and long-term cost", correct: true}
+        - {text: A diagnostic category}
+        - {text: A game difficulty setting}
+        - {text: A relaxation exercise}
+      explanation: BA helps replace it with an alternative way of coping.
+    - prompt: What did Cheng et al. (2019) find about gamified mental health apps?
+      options:
+        - {text: Gamification often wasn't based on any theory of behavior change, correct: true}
+        - {text: Gamification always improved outcomes}
+        - {text: Gamification was banned}
+        - {text: Gamification was only used for anxiety}
+      explanation: The BA skill does the work. Game language is a way in.
+    - prompt: How should you offer BA to a client who pushes back on being told what to do?
+      options:
+        - {text: "Describe the effect, offer it as optional, and follow up without judgment", correct: true}
+        - {text: Insist firmly}
+        - {text: Skip BA entirely}
+        - {text: Only use game language}
+      explanation: Clients are more likely to keep doing something they chose.
+    - prompt: Why not ban gaming for a depressed client who plays all day?
+      options:
+        - {text: Removing the only reliable source of reward can make depression worse, correct: true}
+        - {text: Gaming always helps depression}
+        - {text: Bans are unethical}
+        - {text: It's not your business}
+      explanation: Add other rewarding activities first, and schedule play.
+
+case_return:
+  intro: Luis keeps his GTA VI character showered, rested, trained, and fed, while he hasn't showered in two days. Return to his sessions.
+  questions:
+    - How would you use what Luis does for his character to build a character sheet for himself?
+    - What might a first week of quest steps look like for Luis, small, specific, and scheduled?
+    - How would you keep GTA VI in Luis's plan without letting it replace everything else?
+
+takeaways:
+  - BA sees depression as kept going by lost rewards and by avoidance. It's one of the best-supported skills in this course.
+  - Games make the payoff of small actions visible. Depression hides it.
+  - Character sheets and buff logs are activity monitoring in game language.
+  - Quest structure helps with activity scheduling. Make each step small, specific, and scheduled.
+  - Gamification alone hasn't been shown to improve outcomes. The BA skill does the work.
+  - When gaming is the avoidance, schedule it and add other rewards before trying to reduce it.
+
+closing: |
+  A client who keeps their character showered and fed already knows how behavioral activation works. The work is helping them do it for themselves. Module 10 turns to mindfulness and interoception, with small jobs and other senses.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - What small actions reliably help your own mood? How do you know?
+    - Think of a client who games. What do they do for their character that they don't do for themselves?
+    - When might game language help a client engage with BA? When might it get in the way?
+    - How would you respond to a client who games all day, without taking away their main source of reward?
+    - How confident are you in delivering BA? What training would help?

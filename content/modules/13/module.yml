@@ -1,0 +1,243 @@
+number: 13
+part: 3
+title: Attachment and Relational Patterns
+subtitle: What the approval meter mirrors
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Summarize how adult attachment relates to psychotherapy outcome.
+  - Use a game's relationship system to explore bids for connection and turning toward, away, or against.
+  - Get curious about patterns in how clients tend game relationships, without diagnosing.
+  - Tell care from control, and screen for safety when a client describes being punished for not responding.
+  - Describe rupture and repair, and repair ruptures in session, including ruptures about games.
+  - Set up small relational experiments and document attachment-focused work delivered through games.
+
+opening: |
+  Malik is thirty-five. When his partner goes out with friends, he checks his phone constantly and sends follow-up texts if she doesn't answer. She's told him it feels like a lot. "I know," he says. "I just get this panic."
+
+  He's been playing GTA VI, and he's proud of one thing: Jason and Lucia's relationship has never dropped. "I answer every text the second it comes in. I can't stand seeing it go down."
+
+  His therapist, Ruth, notices he's describing the same panic in two places.
+
+lessons:
+  - slug: lesson-1
+    title: What the approval meter mirrors
+    summary: Attachment dimensions, how attachment relates to therapy outcome, and why relationships belong in the room.
+    check:
+      prompt: What did Levy et al. (2018) find about attachment and psychotherapy outcome?
+      options:
+        - text: Clients with more secure attachment at the start tended to have better outcomes
+          feedback: And improvements in security may go along with better outcomes.
+          correct: true
+        - text: Attachment had no relation to outcome
+          feedback: The meta-analysis found a relation across 36 studies.
+        - text: Insecure attachment predicted better outcomes
+          feedback: Secure attachment did.
+  - slug: lesson-2
+    title: Small bids, every day
+    summary: GTA VI's relationship meter, bids for connection, and turning toward.
+    check:
+      prompt: What lowers Jason and Lucia's relationship most in GTA VI?
+      options:
+        - text: Ongoing neglect
+          feedback: The drain comes mostly from neglect over time.
+          correct: true
+        - text: A single missed text
+          feedback: One miss matters less than a pattern.
+        - text: Going on dates
+          feedback: Dates raise the meter.
+  - slug: lesson-3
+    title: Patterns in play
+    summary: How players tend game relationships, and telling care from control.
+    check:
+      prompt: A client says their partner gets angry when they don't text back right away. What's an important next step?
+      options:
+        - text: Ask about safety and whether they feel free to spend time apart
+          feedback: Anger at a slow reply can be a warning sign of control.
+          correct: true
+        - text: Suggest they text back faster
+          feedback: That skips a possible safety concern.
+        - text: Compare it to the game meter
+          feedback: The game rule isn't a model for real relationships.
+  - slug: lesson-4
+    title: Rupture and repair
+    summary: Alliance ruptures, the evidence for repair, and repairing ruptures in session.
+    check:
+      prompt: What did Eubanks, Muran, and Safran (2018) find?
+      options:
+        - text: A moderate link between repairing ruptures and better outcomes
+          feedback: Across 11 studies and 1,314 patients.
+          correct: true
+        - text: Ruptures always end therapy
+          feedback: Ruptures can be repaired.
+        - text: Rupture training has a large proven effect
+          feedback: Training hasn't yet shown a clear effect.
+  - slug: lesson-5
+    title: New experiences, new patterns
+    summary: Small relational experiments, cautions, and documentation.
+    check:
+      prompt: Which is a good experiment for a client high in attachment avoidance?
+      options:
+        - text: Make one small bid a day and notice the response
+          feedback: A small step toward closeness, treated as an experiment.
+          correct: true
+        - text: Check their partner's phone
+          feedback: That's not a bid, and it raises control concerns.
+        - text: Avoid all relationships for a while
+          feedback: That reinforces avoidance.
+
+practice:
+  intro: Each scenario shows relational patterns coming up in session, with three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: Never dropped
+      setup: Malik says, “I answer every text the second it comes in. I can't stand seeing the meter go down.”
+      options:
+        - text: “That's a great way to play.”
+          feedback: You miss the panic he's describing.
+        - text: “What happens inside when you see it start to dip?”
+          feedback: You invite him to notice the feeling driving the pattern.
+          best: true
+        - text: “You have anxious attachment.”
+          feedback: You diagnose from a game.
+    - title: It feels like a lot
+      setup: Malik says his partner told him his follow-up texts “feel like a lot.”
+      options:
+        - text: “She should be more understanding.”
+          feedback: You take sides without exploring.
+        - text: “What do you think she meant? And what are the follow-up texts trying to protect you from?”
+          feedback: You open both perspectives and the function of the behavior.
+          best: true
+        - text: “Just stop texting her.”
+          feedback: You skip the feeling behind the behavior.
+    - title: Mission tool
+      setup: A client says, “I ignore Lucia's texts. She's just there for the heists.”
+      options:
+        - text: “That's cold.”
+          feedback: You judge before understanding.
+        - text: “What's it like when someone reaches out to you while you're focused?”
+          feedback: You stay curious about a possible pattern, without assuming.
+          best: true
+        - text: “You must be avoidant.”
+          feedback: A game choice can't diagnose attachment.
+    - title: You don't get it
+      setup: You joked about a client's favorite game. They went quiet and said, “It's fine.”
+      options:
+        - text: Move on to the next topic.
+          feedback: You leave a rupture unaddressed.
+        - text: “I think my joke landed badly. Can we go back to it?”
+          feedback: You name the rupture and invite repair.
+          best: true
+        - text: “You're being sensitive.”
+          feedback: You turn against the client.
+    - title: Where are you?
+      setup: A client says their partner checks their location and gets angry if they don't answer within minutes.
+      options:
+        - text: “Some people need reassurance.”
+          feedback: You may miss signs of control.
+        - text: “That sounds hard. Do you feel free to spend time apart? Has it ever felt unsafe?”
+          feedback: You validate and screen for safety.
+          best: true
+        - text: “Let's work on texting back faster.”
+          feedback: You accommodate a possibly controlling pattern.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What are the two broad dimensions of adult attachment introduced in Module 6?
+      options:
+        - {text: Anxiety and avoidance, correct: true}
+        - {text: Introversion and extraversion}
+        - {text: Thinking and feeling}
+        - {text: Fight and flight}
+      explanation: They shape how people handle closeness and disapproval.
+    - prompt: According to Levy et al. (2018), who may do better in therapies that focus on relationships?
+      options:
+        - {text: Clients with less secure attachment, correct: true}
+        - {text: Only securely attached clients}
+        - {text: Nobody}
+        - {text: Only clients who game}
+      explanation: The finding was preliminary.
+    - prompt: What do Gottman and DeClaire (2001) call small attempts to connect?
+      options:
+        - {text: Bids, correct: true}
+        - {text: Quests}
+        - {text: Signals}
+        - {text: Tests}
+      explanation: Responses can turn toward, away, or against.
+    - prompt: What did Driver and Gottman (2004) find?
+      options:
+        - {text: Everyday playfulness and enthusiasm were linked to more humor and affection during conflict, correct: true}
+        - {text: Conflict never matters}
+        - {text: Dinner conversations predicted divorce perfectly}
+        - {text: Couples never make bids}
+      explanation: The study was observational.
+    - prompt: What raises Jason and Lucia's relationship in GTA VI?
+      options:
+        - {text: "Answering texts, dates, and small gestures", correct: true}
+        - {text: Leaving the other behind}
+        - {text: Ignoring calls}
+        - {text: Long stretches apart}
+      explanation: Small, repeated acts add up.
+    - prompt: Why shouldn't you diagnose attachment from how a client tends a game relationship?
+      options:
+        - {text: The same behavior can have many reasons, correct: true}
+        - {text: Games don't involve relationships}
+        - {text: Attachment doesn't exist}
+        - {text: Clients always lie about games}
+      explanation: Use patterns as prompts for curiosity.
+    - prompt: How do Safran et al. (2011) define an alliance rupture?
+      options:
+        - {text: Tension or breakdown in the collaborative relationship, correct: true}
+        - {text: The end of therapy}
+        - {text: A missed session}
+        - {text: A diagnosis}
+      explanation: Ruptures are common and can be repaired.
+    - prompt: What did expert therapists agree on for handling a rupture in session?
+      options:
+        - {text: Validating the client and exploring the rupture, correct: true}
+        - {text: Ignoring it}
+        - {text: Ending the session}
+        - {text: Immediately changing the topic}
+      explanation: Change-focused work can come in later sessions.
+    - prompt: When can working models of attachment change?
+      options:
+        - {text: When new experiences strongly contradict them, correct: true}
+        - {text: Never}
+        - {text: Only in childhood}
+        - {text: Only with medication}
+      explanation: Small relational experiments can provide those experiences.
+    - prompt: How is the game delivery of attachment work labeled in this course?
+      options:
+        - {text: Practice-based, correct: true}
+        - {text: Established}
+        - {text: Emerging}
+        - {text: Proven}
+      explanation: Attachment research itself is well established.
+
+case_return:
+  intro: Malik answers every in-game text instantly and panics when his partner doesn't reply. Return to his sessions.
+  questions:
+    - How would you use GTA VI's relationship meter to help Malik describe what happens when he waits for a reply?
+    - What small experiment might help Malik test his prediction about waiting?
+    - How would you check whether Malik's follow-up texts feel controlling to his partner, without shaming him?
+
+takeaways:
+  - Clients with more secure attachment tend to do better in therapy, and attachment can change.
+  - Game relationship systems make small bids and neglect visible.
+  - Patterns in play are prompts for curiosity. A game can't diagnose attachment.
+  - A meter that punishes missed texts is a game rule. Anger at a slow reply in real life can signal control.
+  - Repairing ruptures is linked to better outcomes. Validate and explore in the moment.
+  - Small experiments can give clients new relational experiences.
+
+closing: |
+  A relationship meter shows in one glance what clients often can't see in their own lives: small bids, slow neglect, and the chance to turn back toward someone. Module 14 turns to grief and loss.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - How do you respond to small bids from people close to you?
+    - Think of a rupture with a client. How was it repaired, or not?
+    - What patterns do you notice in how you handle disapproval?
+    - How do you screen for control in clients' relationships?
+    - How confident are you in working with attachment patterns? What training would help?

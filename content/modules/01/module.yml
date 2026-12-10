@@ -63,15 +63,15 @@ lessons:
     title: The lens you bring
     summary: How clinicians' attitudes toward gaming vary, the self-client asymmetry, and two paths from gaming to problems.
     check:
-      prompt: What did the 2026 Finnish study find about how mental health professionals described gaming?
+      prompt: "A client mentions she's been playing a lot more since she moved, mostly online with friends from her old city. You play games yourself. Based on this lesson, what's the most useful next step?"
       options:
-        - text: They described their own play as recreation and linked their clients' play with problems
-          feedback: In this sample, playing games didn't prevent a more negative view of clients' gaming. Everyone brings a lens, gamers included.
+        - text: Ask what playing does for her now, and whether that has changed since the move
+          feedback: The two pathways in the Finnish study describe a change in what play does for someone, like connection turning into loneliness. Asking about function tells you which way it's going.
           correct: true
-        - text: They view all gaming more positively than non-gamers do
-          feedback: Their positive view applied to their own play more than to clients'.
-        - text: They avoid discussing gaming with clients
-          feedback: The study described how they framed clients' gaming, often as a problem.
+        - text: Ask how many hours she plays each week, to judge whether it's a problem
+          feedback: Hours alone won't show whether her play still connects her to people or has started standing in for them.
+        - text: Reassure her that gaming is a healthy hobby, since it's been one for you
+          feedback: Your own play is a lens. Ask what the gaming means for her before deciding.
   - slug: lesson-5
     title: What game-informed therapy includes, and where it stops
     summary: Assessment, shared language, and transfer; why you don't need to play in session; and how to tell when gaming has become a problem.

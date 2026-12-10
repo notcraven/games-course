@@ -885,6 +885,7 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .theme-btn[data-to="dark"] .ico-moon{display:block}
 .theme-btn[data-to="dark"] .ico-sun{display:none}
 .topbar nav li.nav-theme{display:flex;align-items:center}
+@media (max-width:1200px) and (min-width:761px){.topbar nav a{padding:0 6px;letter-spacing:0}.topbar ul{gap:2px}.topbar-in{gap:4px 12px}}
 
 /* ---------- pre-course quiz ---------- */
 .pre-top{margin:8px 0 16px}

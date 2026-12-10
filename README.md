@@ -1,6 +1,6 @@
 # Co-op Mode
 
-A free, self-paced course for therapists on delivering evidence-based interventions and skills through the video games clients already play. Created by Cort Craven, part of Creative Mode Counseling.
+A self-paced course for therapists on delivering evidence-based interventions and skills through the video games clients already play. Created by Cort Craven, part of Creative Mode Counseling.
 
 Live site: https://games.creativemodecounseling.com/
 

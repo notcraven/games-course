@@ -196,7 +196,7 @@ SITE_URL = "https://games.creativemodecounseling.com/"
 SITEMAP = []   # pages search engines should index, collected as they render
 
 PAGE_DESCRIPTIONS = {
-    "index.html": "A free, self-paced course for therapists on delivering evidence-based skills through the video games clients already play.",
+    "index.html": "A self-paced course for therapists on delivering evidence-based skills through the video games clients already play.",
     "accessibility.html": "How Co-op Mode is built and tested for accessibility, its known limitations, and how to report a barrier.",
     "gaming-history-interview.html": "A printable gaming history interview guide for therapists: intake openers, six areas to explore, signs that call for a closer look, and a note template.",
     "companion-guide-template.html": "A companion guide template for therapists: game basics, content and safety notes, mechanics mapped to skills with evidence labels, session ideas, cautions, and documentation language.",

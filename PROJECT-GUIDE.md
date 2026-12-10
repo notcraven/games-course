@@ -4,7 +4,7 @@ Last updated: December 9, 2026.
 
 ## What this is
 
-A free, self-paced web course for therapists on delivering evidence-based interventions through video games, building on Cort Craven's Game World Therapy blog. It runs on the same site engine as Beyond Acceptance (`notcraven/beyond-acceptance`), adapted for this course. Audience: therapists. Client examples: adults only.
+A self-paced web course for therapists on delivering evidence-based interventions through video games, building on Cort Craven's Game World Therapy blog. It runs on the same site engine as Beyond Acceptance (`notcraven/beyond-acceptance`), adapted for this course. Audience: therapists. Client examples: adults only.
 
 ## Where everything lives
 

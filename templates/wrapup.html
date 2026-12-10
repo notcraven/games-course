@@ -1,9 +1,13 @@
 {% extends "module_base.html" %}
 {% block main %}
-<header class="page-head">
+<header class="page-head" data-listen-read>
   <p class="kicker">Module {{ m.number }} · Wrap up</p>
   <h1>Reflect and wrap up</h1>
 </header>
+<div class="listen-row">
+{% include "_listen.html" %}
+</div>
+<div data-listen-read>
 
 <section class="card takeaways" aria-labelledby="tk-h">
   <h2 id="tk-h">Key takeaways</h2>
@@ -60,4 +64,5 @@
   <summary>References for this module</summary>
   <div class="prose refs-list">{{ refs_html | safe }}</div>
 </details>
+</div>
 {% endblock %}

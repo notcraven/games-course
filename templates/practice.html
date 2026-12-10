@@ -1,10 +1,14 @@
 {% extends "module_base.html" %}
 {% block main %}
-<header class="page-head">
+<header class="page-head" data-listen-read>
   <p class="kicker">Module {{ m.number }} · Practice</p>
   <h1>Practice scenarios</h1>
   <p class="lede">{{ data.practice.intro }}</p>
 </header>
+<div class="listen-row">
+{% include "_listen.html" %}
+</div>
+<div data-listen-read>
 
 {% for sc in data.practice.scenarios %}
 {% set si = loop.index %}
@@ -36,5 +40,6 @@
 <div class="complete-row">
   <button class="btn btn-primary" type="button" data-complete="{{ mkey }}/practice">Mark practice complete</button>
   <p class="complete-msg" aria-live="polite"></p>
+</div>
 </div>
 {% endblock %}

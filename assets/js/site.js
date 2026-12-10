@@ -541,6 +541,10 @@
     function build() {
       queue = [];
       regions().forEach((reg) => $$("[data-tts]", reg).forEach((el) => {
+        // skip what isn't on screen: unanswered feedback, closed "reread" and reference sections
+        if (el.closest("[hidden]")) return;
+        const shut = el.closest("details:not([open])");
+        if (shut && !el.closest("summary")) return;
         if (AUD.has(el.dataset.tts)) queue.push({ el, id: el.dataset.tts, kind: "audio" });
         else if (hasSynth) queue.push(...deviceItems(el));
       }));

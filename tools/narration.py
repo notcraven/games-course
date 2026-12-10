@@ -1,6 +1,6 @@
 """Narration: tag every readable block on listenable pages, and name its audio file.
 
-build.py calls annotate() on lesson pages and module overviews. Each readable block
+build.py calls annotate() on lesson pages, module overviews, practice, check, and wrap-up pages, and text pages. Each readable block
 (heading, paragraph, list item, table cell, callout title, lesson card text) gets
 data-tts="<id>", where <id> is a hash of the voice and the exact text to speak.
 The audio for that block lives at assets/audio/<id>.mp3. Editing a paragraph changes
@@ -15,9 +15,9 @@ from bs4 import BeautifulSoup
 
 VOICE = "af_heart"          # Kokoro v1.0 voice Cort chose, December 3, 2026
 SPEED = 1.0
-BLOCKS = ["h1", "h2", "h3", "h4", "p", "li", "th", "td"]
+BLOCKS = ["h1", "h2", "h3", "h4", "p", "li", "th", "td", "legend", "label", "summary"]
 BLOCK_CLASSES = {"admonition-title", "lc-t", "lc-s"}
-SKIP_CLASSES = {"lesson-end", "meta", "lc-min", "lc-n"}
+SKIP_CLASSES = {"lesson-end", "meta", "lc-min", "lc-n", "refs"}
 
 # How certain strings should sound. Changing this list regenerates the affected audio.
 SAY = [
@@ -126,6 +126,9 @@ def _is_block(el):
 
 def _skipped(el):
     for a in [el, *el.parents]:
+        # answer feedback starts hidden and is shown after the learner answers; the player skips it while hidden
+        if a.has_attr("hidden") and "fb" in (a.get("class") or []):
+            continue
         if a.name in ("nav", "script", "style") or a.has_attr("hidden"):
             return True
         if SKIP_CLASSES & set(a.get("class") or []):

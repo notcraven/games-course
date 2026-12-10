@@ -767,6 +767,13 @@
       try { history.replaceState(null, "", "#s" + cur); } catch (e) { location.hash = "s" + cur; }
       render(focus);
     }
+    // one-section lessons keep Listen; the section switch and meter only matter with two or more
+    if (total <= 1) {
+      bar.hidden = false;
+      const vs = $(".view-switch", bar), meter = $("[data-step-meter]", bar);
+      if (vs) vs.hidden = true;
+      if (meter) meter.hidden = true;
+    }
     if (total > 1) {
       bar.hidden = false;
       cur = fromHash() || store.get(posKey, 1);

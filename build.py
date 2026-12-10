@@ -189,7 +189,8 @@ def write(rel, html):
 
 
 NARRATION = {}                     # audio id -> text to speak (see tools/narration.py)
-LISTEN_REGIONS = {"lesson.html": "[data-screen]", "module_index.html": "[data-listen-read]", "page.html": "[data-listen-read]"}
+LISTEN_REGIONS = {"lesson.html": "[data-screen]", "module_index.html": "[data-listen-read]", "page.html": "[data-listen-read]",
+                  "practice.html": "[data-listen-read]", "check.html": "[data-listen-read]", "wrapup.html": "[data-listen-read]"}
 
 
 SITE_URL = "https://games.creativemodecounseling.com/"

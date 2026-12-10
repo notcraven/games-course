@@ -541,6 +541,10 @@
     function build() {
       queue = [];
       regions().forEach((reg) => $$("[data-tts]", reg).forEach((el) => {
+        // skip what isn't on screen: unanswered feedback, closed "reread" and reference sections
+        if (el.closest("[hidden]")) return;
+        const shut = el.closest("details:not([open])");
+        if (shut && !el.closest("summary")) return;
         if (AUD.has(el.dataset.tts)) queue.push({ el, id: el.dataset.tts, kind: "audio" });
         else if (hasSynth) queue.push(...deviceItems(el));
       }));
@@ -762,6 +766,13 @@
       cur = Math.min(Math.max(n, 1), total);
       try { history.replaceState(null, "", "#s" + cur); } catch (e) { location.hash = "s" + cur; }
       render(focus);
+    }
+    // one-section lessons keep Listen; the section switch and meter only matter with two or more
+    if (total <= 1) {
+      bar.hidden = false;
+      const vs = $(".view-switch", bar), meter = $("[data-step-meter]", bar);
+      if (vs) vs.hidden = true;
+      if (meter) meter.hidden = true;
     }
     if (total > 1) {
       bar.hidden = false;

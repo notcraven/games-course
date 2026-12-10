@@ -1,10 +1,14 @@
 {% extends "module_base.html" %}
 {% block main %}
-<header class="page-head">
+<header class="page-head" data-listen-read>
   <p class="kicker">Module {{ m.number }} · Knowledge check</p>
   <h1>Knowledge check</h1>
   <p class="lede">{{ data.quiz.intro }}</p>
 </header>
+<div class="listen-row">
+{% include "_listen.html" %}
+</div>
+<div data-listen-read>
 
 <form class="quiz" data-quiz data-pass="{{ data.quiz.pass }}" data-key="{{ mkey }}/check">
   {% for q in data.quiz.questions %}
@@ -26,4 +30,5 @@
   </div>
   <div class="quiz-result" aria-live="polite" tabindex="-1"></div>
 </form>
+</div>
 {% endblock %}

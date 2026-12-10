@@ -42,6 +42,7 @@
     <a class="brand" href="{{ root }}index.html"><img class="brand-logo" src="{{ root }}assets/img/logo-48.png" srcset="{{ root }}assets/img/logo-96.png 2x, {{ root }}assets/img/logo-144.png 3x" width="44" height="44" alt=""><span class="brand-text"><span class="brand-name">{{ site.title }}</span><span class="brand-sub">a course from Creative Mode Counseling</span></span></a>
     <nav aria-label="Site">
       <ul>
+        <li><a href="{{ root }}start-here.html" {% if page_id == 'start' %}aria-current="page"{% endif %}>Start here</a></li>
         <li><a href="{{ root }}index.html#curriculum" {% if page_id == 'modules' %}aria-current="page"{% endif %}>Modules</a></li>
         <li><a href="{{ root }}glossary.html" {% if page_id == 'glossary' %}aria-current="page"{% endif %}>Glossary</a></li>
         <li><a href="{{ root }}search.html" {% if page_id == 'search' %}aria-current="page"{% endif %}>Search</a></li>

@@ -196,6 +196,7 @@ SITE_URL = "https://games.creativemodecounseling.com/"
 SITEMAP = []   # pages search engines should index, collected as they render
 
 PAGE_DESCRIPTIONS = {
+    "start-here.html": "What Co-op Mode covers, who it's for, how it handles evidence, and how to use the modules, reading settings, and saved progress.",
     "index.html": "A self-paced course for therapists on delivering evidence-based skills through the video games clients already play.",
     "accessibility.html": "How Co-op Mode is built and tested for accessibility, its known limitations, and how to report a barrier.",
     "gaming-history-interview.html": "A printable gaming history interview guide for therapists: intake openers, six areas to explore, signs that call for a closer look, and a note template.",
@@ -300,9 +301,10 @@ def build():
     def opt(name):
         f = CONTENT / name
         return f if f.exists() else None
-    if opt("pages/before-you-begin.md"):
-        render("page.html", "before-you-begin.html", title="Before We Begin", kicker="From Cort Craven",
-               body=md(opt("pages/before-you-begin.md").read_text(encoding="utf-8"), root=""), page_id="about")
+    if opt("pages/start-here.md"):
+        render("page.html", "start-here.html", title="Start Here", kicker="From Cort Craven",
+               body=md(opt("pages/start-here.md").read_text(encoding="utf-8"), root=""), page_id="start",
+               next_link={"href": "modules/01/index.html", "label": "Module 1: Why Games Belong in the Therapy Room"})
     if opt("pages/accessibility.md"):
         render("page.html", "accessibility.html", title="Accessibility Statement", kicker="About this site",
                body=md((CONTENT / "pages/accessibility.md").read_text(encoding="utf-8"), root=""), page_id="accessibility")

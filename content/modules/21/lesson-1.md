@@ -9,7 +9,7 @@ This course has treated gaming as a strength and a way into clinical work. Somet
 
 Module 4 introduced the ICD-11 features of gaming disorder: impaired control over gaming, increasing priority given to gaming over other interests and daily activities, and continuing or escalating gaming despite negative consequences, with significant impairment usually evident for at least 12 months (World Health Organization, 2020). The DSM-5-TR takes a different approach. It lists internet gaming disorder in Section III, as a condition for further study, so it isn't an official DSM diagnosis (American Psychiatric Association, 2022).
 
-**Gaming disorder is real, and it's also uncommon.** Module 1 covered a meta-analysis that estimated global prevalence at about 3%, and about 2% in higher-quality studies (Stevens et al., 2021).
+**Gaming disorder is a recognized diagnosis, and it affects a small share of people.** Module 1 covered a meta-analysis that estimated global prevalence at about 3%, and about 2% in higher-quality studies (Stevens et al., 2021).
 
 ### Not Every Heavy Gamer
 

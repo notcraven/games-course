@@ -27,7 +27,7 @@ lessons:
       prompt: A client has never mentioned gaming in six sessions. What's the most likely explanation?
       options:
         - text: You don't know yet, because you haven't asked
-          feedback: Most adults play something, and many expect a therapist to disapprove. Silence tells you very little until you ask directly.
+          feedback: Many adults play something, and many expect a therapist to disapprove. Silence tells you very little until you ask directly.
           correct: true
         - text: They don't play games
           feedback: Maybe, but about two-thirds of Americans play weekly. You can't tell without asking.
@@ -223,7 +223,7 @@ case_return:
     - What would Theo learn if Lena agreed that the late night was “part of the problem” and moved on?
 
 takeaways:
-  - Most adults play video games, and many leave it out of therapy unless you ask.
+  - Many adults play video games, and many leave it out of therapy unless you ask.
   - Clients often show skills in games, like persistence and pacing, that they believe they lack.
   - Hours played don't predict well-being. How play fits a client's life does.
   - A few targeted uses of games have controlled evidence; most of this course pairs established skills with game examples.

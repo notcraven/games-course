@@ -63,10 +63,10 @@ lessons:
     title: The lens you bring
     summary: How clinicians' attitudes toward gaming vary, the self-client asymmetry, and two paths from gaming to problems.
     check:
-      prompt: What did the 2026 Finnish study find about therapists who play games themselves?
+      prompt: What did the 2026 Finnish study find about how mental health professionals described gaming?
       options:
-        - text: They tend to view their own play as recreation and their clients' play as a problem
-          feedback: Personal experience with games didn't prevent a more negative view of clients' gaming. Everyone brings a lens, gamers included.
+        - text: They described their own play as recreation and linked their clients' play with problems
+          feedback: In this sample, playing games didn't prevent a more negative view of clients' gaming. Everyone brings a lens, gamers included.
           correct: true
         - text: They view all gaming more positively than non-gamers do
           feedback: Their positive view applied to their own play more than to clients'.
@@ -188,11 +188,11 @@ quiz:
       explanation: Participants reported fewer intrusive memories over the following week. Effects didn't extend to other symptom clusters or to one month.
     - prompt: What's the self-client attitude asymmetry?
       options:
-        - {text: Therapists see their own gaming as recreation and their clients' gaming as a problem, correct: true}
+        - {text: Professionals in one study described their own gaming as recreation and linked clients' gaming with problems, correct: true}
         - {text: Clients rate their gaming more negatively than therapists do}
         - {text: Clients overestimate their play time}
         - {text: Therapists who game refuse to discuss it}
-      explanation: Therapists described their own play positively and linked clients' play with problems.
+      explanation: Participants described their own play positively and linked clients' play with problems.
     - prompt: Which two pathways from gaming to problems did the 2026 Finnish study describe?
       options:
         - {text: "Connection to loneliness, and comfort to avoidance", correct: true}

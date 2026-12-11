@@ -207,7 +207,7 @@ PAGE_DESCRIPTIONS = {
     "gaming-history-interview.html": "A printable gaming history interview guide for therapists: intake openers, six areas to explore, signs that call for a closer look, and a note template.",
     "ethics-crosswalk.html": "An ethics codes crosswalk for therapists: each ACA Code standard cited in Co-op Mode lined up with the closest NASW Code of Ethics and APA Ethics Code standards.",
     "companion-guide-template.html": "A companion guide template for therapists: game basics, content and safety notes, mechanics mapped to skills with evidence labels, session ideas, cautions, and documentation language.",
-    "games.html": "A searchable database of 181 video games and tabletop games for therapists: the skills each one can exercise, what it asks of players, the strengths it can point to, and content notes.",
+    "games.html": "A searchable database of 178 video games for therapists: the skills each one can exercise, what it asks of players, the strengths it can point to, and content notes.",
     "glossary.html": "Key terms for game-informed therapy, with definitions, clinical context, and links to the modules that cover each one.",
     "progress.html": "Your progress through Co-op Mode, saved in this browser, with options to save it to a file or move it to another device.",
     "search.html": "Search every lesson and the glossary of Co-op Mode.",

@@ -382,6 +382,54 @@
   }
 
 
+  /* ---------- games database filters ---------- */
+  const gmTools = $("[data-gm-tools]");
+  if (gmTools) {
+    gmTools.hidden = false;
+    const gq = $("#gm-q"), gcat = $("#gm-cat"), gskill = $("#gm-skill");
+    const cards = $$("[data-gm]");
+    const ggroups = $$(".gm-group");
+    const gcount = $("[data-gm-count]");
+    const gnone = $(".gm-none");
+    const greset = $("[data-gm-reset]");
+    cards.forEach((c) => (c.dataset.text = c.textContent.toLowerCase()));
+    const grun = () => {
+      const term = gq.value.trim().toLowerCase();
+      const cat = gcat.value, skill = gskill.value;
+      let n = 0;
+      ggroups.forEach((g) => {
+        const catOk = !cat || g.dataset.gmCat === cat;
+        let shown = 0;
+        $$("[data-gm]", g).forEach((c) => {
+          const hit = catOk && (!term || c.dataset.text.includes(term)) &&
+            (!skill || c.dataset.themes.split(" ").includes(skill));
+          c.hidden = !hit;
+          if (hit) shown++;
+        });
+        g.hidden = shown === 0;
+        n += shown;
+      });
+      gcount.textContent = n;
+      gnone.hidden = n > 0;
+      greset.hidden = !(term || cat || skill);
+    };
+    gq.addEventListener("input", grun);
+    gcat.addEventListener("change", grun);
+    gskill.addEventListener("change", grun);
+    greset.addEventListener("click", () => {
+      gq.value = ""; gcat.value = ""; gskill.value = "";
+      grun();
+      gq.focus();
+    });
+    // Links from site search land on one game; re-scroll once the layout has settled.
+    const gtarget = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (gtarget && gtarget.matches("[data-gm]")) {
+      const goThere = () => gtarget.scrollIntoView();
+      requestAnimationFrame(goThere);
+      window.addEventListener("load", goThere, { once: true });
+    }
+  }
+
   /* ---------- reading settings ---------- */
   const RS_KEY = "gwt-reading";
   const rsDefaults = { theme: "dark", size: "md", spacing: "md", width: "md", focus: "off" };

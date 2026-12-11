@@ -913,3 +913,28 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .pre-end h2:focus{outline:none}
 .pre-end h2:focus-visible{outline:3px solid var(--purple);outline-offset:4px}
 .pre-cta{margin:1rem 0 2rem}
+
+/* Games database */
+.gm-about{margin:0 0 8px}
+.gm-tools{padding:14px 0 12px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:10px 16px;align-items:end;border-bottom:1px solid var(--line)}
+.gm-tools[hidden]{display:none}
+.gm-field{display:grid;gap:6px}
+.gm-field label{font-weight:700}
+.gm-tools input,.gm-tools select{font:calc(16px * var(--ts)) var(--sans);color:var(--ink);background:var(--bg);border:2px solid var(--edge);border-radius:var(--r);padding:10px 14px;min-height:46px;width:100%}
+.gm-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+.gm-count{margin:0;color:var(--muted)}
+.gm-cat{font-size:calc(30px * var(--ts));color:var(--yellow);margin:34px 0 14px;padding-bottom:6px;border-bottom:3px solid var(--edge)}
+html[data-rs-theme=light] .gm-cat{color:var(--purple)}
+.gm-cat-n{font-family:var(--sans);font-size:calc(17px * var(--ts));color:var(--muted);letter-spacing:0}
+.gm-list{list-style:none;margin:0;padding:0;display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.gm-card{scroll-margin-top:120px;border:2px solid var(--edge);border-radius:var(--r);background:var(--paper);padding:16px 18px;box-shadow:4px 4px 0 var(--teal)}
+.gm-card[hidden]{display:none}
+.gm-card h3{font:700 calc(20px * var(--ts))/1.25 var(--sans);margin:0 0 10px}
+.gm-card dl{margin:0;display:grid;gap:10px}
+.gm-card dt{font-size:calc(14px * var(--ts));font-weight:700;color:var(--teal)}
+.gm-card dd{margin:2px 0 0;font-size:calc(16px * var(--ts));line-height:1.5}
+.gm-notes{background:var(--fuchsia-wash);border-radius:6px;padding:8px 10px}
+.gm-notes dt{color:var(--ink)}
+.gm-mods dd a{font-weight:700}
+.gm-card:target{box-shadow:4px 4px 0 var(--yellow);outline:3px solid var(--yellow);outline-offset:2px}
+@media (max-width:760px){.gm-tools{grid-template-columns:1fr}}

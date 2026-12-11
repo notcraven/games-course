@@ -1,0 +1,220 @@
+# Games database: source for games.html.
+# Format: "## Category" starts a category. Each game is one line:
+# Game | Skills it can exercise | What it asks of the player | Strength it can indicate | Content notes (optional, separate with ;)
+# Lines starting with "#" (one hash and a space) are comments.
+
+## Souls-like and high-difficulty games
+Elden Ring | Distress tolerance; persistence; asking for help (summoning allies); pacing difficulty | Exploring a vast, unforgiving world, retrying hard fights, and choosing when to seek help or return later | Persistence, resourcefulness, and willingness to ask for support
+Dark Souls | Frustration tolerance; learning from failure; tolerating ambiguity | Learning enemy patterns through repeated death while navigating an interconnected world with little guidance | Frustration tolerance and comfort with ambiguity
+Sekiro | Regulating arousal under pressure; deliberate practice; patience with timing | Reading an opponent's rhythm and responding with precise timing under pressure | Composure, focus, and capacity for deliberate practice
+Bloodborne | Approaching feared encounters; calibrated risk taking; recovering after setbacks | Fighting aggressively at close range, staying in danger to regain health, and pushing through fear | Courage, calibrated risk taking, and recovery after setbacks
+Hollow Knight | Persistence through loss; tolerating loneliness and uncertainty; navigating without a clear map | Mapping a vast world without much direction, losing currency on death, and returning to retrieve it | Self-direction, resilience after loss, and tolerance for solitude
+Cuphead | Frustration tolerance; pattern recognition; incremental practice toward mastery | Memorizing multi-phase boss patterns and executing them with fast reflexes | Pattern recognition, incremental practice, and stamina for repeated attempts
+Super Meat Boy | Frustration tolerance; rapid retry; mastery through repetition | Executing precise platforming with instant retries across very short levels | Rapid recovery from failure and a high threshold for repetition
+Getting Over It with Bennett Foddy | Frustration tolerance; accepting setbacks that undo progress; self-talk around perfectionism | Climbing with awkward controls where one slip can erase long stretches of progress | Perseverance and the ability to keep going after major setbacks
+
+## Cozy games
+Stardew Valley | Pacing and routine; self-compassion; behavioral activation through small daily tasks; respecting an energy limit | Managing a daily schedule of small tasks, relationships, and limited energy across seasons | Self-pacing, steady routine, and long-term investment in relationships
+Animal Crossing | Gentle routine; savoring small pleasures; low-pressure social connection | Checking in daily, tending a home and island, and building light relationships with neighbors | Consistency, gentleness, and capacity for low-pressure connection
+Cozy Grove | Daily structure with built-in stopping points; patience with unfinished stories; kindness toward others | Returning each day to complete a set of small tasks that move a story forward | Routine, patience, and caring for others
+A Short Hike | Low-pressure exploration; accepting help from others; savoring small moments | Wandering at your own pace, chatting with other hikers, and helping people along the way | Openness to help, curiosity, and appreciation of small moments
+Coffee Talk | Active listening; nonjudgmental presence; holding space for other people's stories | Listening to customers' stories and serving drinks that suit their moods | Empathy, attentive listening, and nonjudgmental presence
+PowerWash Simulator | Mindful focus on a repetitive task; satisfaction from completion; calming routine | Cleaning surfaces methodically until each job is complete | Sustained attention, satisfaction in finishing, and self-soothing through repetitive tasks
+Unpacking | Reflecting on life transitions; memory and meaning attached to objects; reading a story without words | Placing a person's belongings in new homes over many years and inferring the story from the objects | Observation, reflection on life transitions, and comfort with wordless storytelling
+Slime Rancher | Gentle caretaking; routine; low-stakes resource management | Feeding and tending slimes, collecting resources, and expanding a ranch at a relaxed pace | Nurturing, gentle planning, and a sense of steady progress
+Wylde Flowers | Community belonging; identity affirmation; gentle routine | Farming, brewing, and building relationships in a small town while exploring identity | Belonging, self-expression, and care for community
+Dorfromantik | Calm spatial planning; patience; low-pressure satisfaction | Placing tiles to build a landscape that satisfies matching rules at a calm pace | Patience, spatial planning, and acceptance of imperfect layouts
+Tiny Glade | Open-ended creating with no goals; calm focus; savoring | Shaping small scenes with no goals, timers, or failure states | Creativity without an audience and ease with open-endedness
+
+## Childhood-joy revisits
+Kingdom Hearts | Inner child work; self-soothing; holding onto sincerity and hope | Fighting alongside beloved characters while following a story about friendship and light | Sincerity, hope, and attachment to supportive bonds
+Disney Dreamlight Valley | Reparenting; routine caretaking; connection | Tending a valley, completing small quests, and befriending familiar characters over time | Nurturance, routine, and capacity for warm connection
+Spyro Reignited Trilogy | Play and joy; savoring; mastery at a gentle pace | Gliding, collecting, and exploring colorful worlds with forgiving challenge | Playfulness and ease with joy
+Crash Bandicoot N. Sane Trilogy | Frustration tolerance delivered with humor; persistence; mastery through repetition | Jumping through hard obstacle courses where mistakes send you back | Frustration tolerance with good humor and persistence through repetition
+Pokémon (mainline games) | Goal setting; nurturing; graded mastery; collecting as steady progress | Raising a team, completing a collection, and working toward gym badges over a long journey | Goal setting, nurturing, and sustained effort toward long-term aims
+Link's Awakening | Problem solving; curiosity; sitting with bittersweet endings | Exploring an island, solving puzzles, and reaching a bittersweet ending | Curiosity, problem solving, and capacity to hold mixed feelings
+Banjo-Kazooie | Play and curiosity; mastery at a gentle pace; humor as a regulation tool | Exploring open worlds, collecting items, and solving playful challenges | Curiosity, humor, and relaxed persistence
+Super Mario Odyssey | Joyful exploration; mastery with low frustration; play for its own sake | Exploring compact worlds full of hidden rewards with forgiving platforming | Joyful curiosity and openness to discovery
+EarthBound | Sincerity and found family; comfort with bittersweet feelings; nostalgia as warmth | Traveling with a small band of friends through a quirky world and facing strange foes | Sincerity, loyalty, and comfort with bittersweet feeling
+Pikmin 4 | Delegation; gentle caretaking; managing time without panic | Directing small helpers to gather resources and clear obstacles before nightfall | Delegation, time management, and caretaking
+Sea of Stars | Cooperation; nostalgia as comfort; friendship as a source of strength | Coordinating a party in turn-based combat with timed button presses | Cooperation and attachment to friendship
+Ni no Kuni | Grief and loss processing; meaning-making; hope | Following a young hero who travels between worlds to mend people's broken hearts | Compassion and hope in the face of loss | Grief and loss themes
+Kirby games | Low-pressure mastery; flexibility through adapting to new abilities | Copying enemy abilities to overcome obstacles in a low-pressure platformer | Flexibility and adaptability
+Mario Kart | Losing gracefully; good-natured competition; shared play | Racing against friends or strangers with items that shuffle the standings | Good sportsmanship and ease with losing | Play with strangers
+Disney Illusion Island | Cooperative play; shared joy; communication across a team | Cooperating with up to three other players to explore and platform through a shared world | Teamwork and shared joy
+Lil Gator Game | Imaginative play; reconnecting with a sibling; kindness through helping others | Playing imaginatively with a sibling and helping island kids with their projects | Imagination and responsiveness to others' needs
+Super Mario Bros. Wonder | Joy and surprise; mastery with low frustration; play for its own sake | Platforming through levels that change in surprising ways | Delight in novelty and flexible attention
+Luigi's Mansion 3 | Facing fear with humor; playful bravery; careful exploration | Exploring spooky floors as a nervous hero and vacuuming up ghosts | Playful bravery and willingness to move toward fear
+The Legend of Zelda: Ocarina of Time | Growing up and taking on responsibility; nostalgia as comfort; persistence | Growing from child to hero across time while solving dungeons and puzzles | Persistence, responsibility, and perspective across time
+Chrono Trigger | Friendship; hope across hardship; a sense of shared purpose | Traveling through time with a party of friends to prevent a catastrophe | Hope, loyalty, and a sense of shared purpose
+Super Smash Bros. Ultimate | Shared play with family and friends; good-natured rivalry; losing gracefully | Competing in fast matches against friends and family | Sportsmanship and comfort with friendly rivalry
+
+## Roguelikes
+Hades | Cognitive defusion (a death ends a run and carries no verdict); repair of relationships across repeated attempts | Fighting through the underworld repeatedly while relationships deepen between attempts | Resilience and the ability to treat failure as part of the story
+Hades II | Cognitive defusion; continuing to build across failed attempts; tolerating repetition | Building on past runs with new tools and relationships through repeated attempts | Growth through repetition and patience with process
+Slay the Spire | Cost-benefit decision making; flexible strategy; accepting randomness | Building a deck and choosing which risks to take on a climb with permanent consequences | Strategic flexibility and acceptance of randomness
+Dead Cells | Fast adaptation; risk tolerance; persistence | Moving and fighting quickly while adapting to randomized weapons each run | Adaptability, quick decisions, and persistence
+Balatro | Risk and reward evaluation; flexible strategy; adapting to chance | Building card hands and weighing risk against reward under rising targets | Risk evaluation and flexible planning
+Vampire Survivors | Incremental progress; awareness and positioning under rising pressure; savoring small power-ups | Positioning to survive while enemy waves grow and upgrades accumulate | Awareness under pressure and enjoyment of incremental growth
+FTL: Faster Than Light | Decision making under uncertainty; accepting bad luck; adapting after losses | Commanding a ship through crises with limited resources and hard luck | Composure under uncertainty and acceptance of bad luck
+Spelunky 2 | Frustration tolerance; accepting setbacks; recovering quickly | Descending through trap-filled caves where small mistakes end a run | Frustration tolerance and quick recovery
+Rogue Legacy 2 | Progress carried across failures; adapting to inherited limits; humor about failing | Playing successive heirs with random traits and carrying upgrades across deaths | Resilience and humor about failure
+Risk of Rain 2 | Building strength across attempts; cooperative play; risk management | Surviving escalating waves while stacking items, alone or with friends | Risk management and cooperative effort
+
+## Sandbox builders and life simulation
+Minecraft | Sense of agency; planning and goal setting; creative expression; behavioral experiments | Gathering, building, and exploring with no fixed goal, alone or with others | Agency, creativity, and self-directed planning
+Terraria | Staged goal setting; preparation before risk; agency | Preparing for boss fights by mining, crafting, and building in stages | Goal setting and preparation before risk
+Subnautica | Graded exposure to feared environments at the player's own pace; resource planning; tolerating the unknown | Exploring a dangerous alien ocean at your own pace while managing oxygen and supplies | Courage in facing fear gradually, plus planning
+Factorio | Systems thinking; breaking large problems into steps; tolerating imperfect solutions | Designing automated production lines and fixing bottlenecks as they emerge | Systems thinking and tolerance for iterative repair
+Valheim | Cooperative survival; preparation before risk; shared goals with friends | Surviving, building, and fighting through a Viking-themed world with friends | Preparation, cooperation, and shared goals
+The Sims 4 | Perspective-taking; rehearsing life choices; identity exploration | Guiding simulated people through relationships, careers, and daily needs | Perspective-taking and experimentation with identity and life choices
+Kerbal Space Program | Learning from failed attempts; humor in failure; iterative problem solving | Designing rockets, watching them fail, and revising the design | Experimentation, humor about failure, and iterative problem solving
+Cities: Skylines | Systems thinking; long-term planning; letting go of control | Planning roads, zoning, and services for a growing city | Systems thinking and long-term planning
+RimWorld | Managing people under stress; accepting loss; narrative meaning-making | Managing colonists with distinct personalities through crises and loss | Leadership, resilience, and capacity to find meaning in story | Death and loss
+Townscaper | Open-ended creating with no goals; calm focus; play without evaluation | Placing blocks to form small towns with no objectives | Creativity and ease with play for its own sake
+
+## MMOs and live-service co-op
+Final Fantasy XIV | Behavioral activation; belonging; commitment to a role; social skills | Filling a role in a group, keeping a regular schedule, and following a long story | Commitment, belonging, and reliability | Online play with others
+Destiny 2 | Team coordination; keeping a scheduled commitment; tolerating repeated failure alongside others | Coordinating with teammates in raids and strikes that take many attempts | Teamwork and shared persistence | Online play with others
+Fallout 76 | Cooperative problem solving; low-pressure social contact | Surviving and rebuilding a wasteland with optional co-op | Cooperative problem solving and self-direction | Online play with others
+World of Warcraft | Belonging in a guild; role commitment; leadership and conflict navigation | Joining a guild, taking on a role, and meeting scheduled group goals | Leadership, loyalty, and reliability | Online play with others
+Sea of Thieves | Cooperative play with humor; shared adventure; improvising together | Crewing a ship and improvising adventures with friends | Humor, improvisation, and shared adventure | Online play with others
+Helldivers 2 | Team coordination under pressure; humor after mistakes; forgiving friendly fire | Coordinating missions under pressure where friendly fire happens | Team coordination and forgiveness after mistakes | Online play with others
+Guild Wars 2 | Low-pressure cooperation; belonging; sharing goals with strangers | Joining spontaneous group events without needing to organize a party | Easy cooperation and generosity with strangers | Online play with others; Play with strangers
+Old School RuneScape | Long-term goal setting; incremental progress; community belonging | Pursuing long-term skill goals through slow, repetitive effort | Patience, sustained effort, and community participation | Online play with others
+Warframe | Incremental progress; tolerating grind; cooperative play | Grinding for upgrades while mastering fast movement, alone or with others | Perseverance and comfort with incremental progress | Online play with others
+The Elder Scrolls Online | Solo-friendly social contact; pacing; belonging | Questing alone or in groups in a shared world with a gentle social layer | Self-pacing and flexible sociability | Online play with others
+Roblox | Peer connection; creative expression; identity exploration | Playing and creating in user-made worlds with friends | Creativity, social connection, and identity exploration | Online play with others; User-made content
+
+## Cooperative communication games
+Overcooked | Clear communication under stress; delegation; repair after conflict | Dividing tasks and calling out orders in a chaotic kitchen | Communication under stress and willingness to repair after conflict
+It Takes Two | Partner communication; cooperative problem solving; repair after rupture | Solving puzzles that require both players to act together while a couple works on their relationship | Collaboration and capacity for repair
+Keep Talking and Nobody Explodes | Clear, concise communication; active listening; staying calm while someone depends on you | Describing a bomb to a partner who holds the manual | Clear communication and calm while someone depends on you
+Portal 2 (co-op mode) | Cooperative planning; checking understanding; shared problem solving | Planning and executing multi-step puzzles with a partner | Shared planning and checking for understanding
+A Way Out | Trust; cooperation; shared problem solving between two players | Playing a two-person prison break story that requires constant teamwork | Trust and cooperative problem solving
+We Were Here | Communication without a shared view; trust; precise description | Describing what you see to a partner who sees something different | Precise description and trust in a partner's information
+Moving Out | Coordination; humor under chaos; shared effort | Moving furniture through chaotic spaces with teammates | Coordination and humor under chaos
+Unravel Two | Partnership; interdependence; cooperative problem solving | Swinging and tethering two characters together to reach goals | Interdependence and partnership
+
+## Moral-weight games
+Frostpunk | Values clarification; tolerating moral distress; leadership under scarcity | Leading a city through freezing conditions where each law has a cost | Responsibility and ability to act under moral strain | Moral distress
+This War of Mine | Prioritizing under scarcity; awareness of moral injury; empathy | Keeping civilians alive in a besieged city when every option has a cost | Empathy and moral sensitivity | War; Moral distress
+The Witcher | Tolerating moral ambiguity; accepting consequences; deciding with incomplete information | Choosing between imperfect outcomes in stories without clear right answers | Comfort with moral ambiguity and accountability for choices
+Papers, Please | Decisions under constraint; moral distress; prioritizing competing obligations | Inspecting documents under rules that conflict with your conscience and your family's needs | Ability to weigh competing obligations | Moral distress
+The Walking Dead (Telltale) | Decisions under time pressure; attachment and loss; living with consequences | Making fast dialogue choices that shape relationships and survival | Attachment, decisiveness, and capacity to live with outcomes | Death and loss
+Life is Strange | Weighing consequences; regret; grief and friendship | Using time rewind to weigh consequences in a story about friendship and loss | Reflection on consequences and loyalty | Grief and loss themes
+Detroit: Become Human | Empathy; decisions with competing outcomes; perspective-taking | Switching between three android perspectives and choosing how each story ends | Perspective-taking and empathy
+The Last of Us Part II | Grief; cycles of revenge; perspective-taking across opposing sides | Playing both sides of a cycle of revenge and experiencing the cost of violence | Willingness to see multiple perspectives and sit with grief | Violence; Grief and loss themes
+Spec Ops: The Line | Moral injury; complicity and denial; examining justification | Pressing through a war story that questions your justifications | Capacity for moral self-examination | War; Moral distress
+Pentiment | Moral complexity; consequences of truth-telling; community accountability | Investigating a mystery in a medieval community where truth carries consequences | Moral complexity and community-mindedness
+Fallout: New Vegas | Competing values; living with factional consequences; deciding with incomplete information | Navigating rival factions with competing values and no clear good side | Value-driven decision making and acceptance of consequences
+
+## Narrative and emotion-focused games
+Celeste | Coping with anxiety and panic; self-talk; accepting help and adjusting difficulty without shame | Climbing a mountain while confronting a panic-ridden inner voice, with optional assists | Self-compassion and willingness to adjust support without shame | Anxiety and panic themes
+Journey | Wordless connection; awe; accompanying another person without talking | Traveling wordlessly with a stranger toward a shared destination | Openness to connection without language and capacity for awe | Play with strangers
+Gris | Grief processing; emotional expression without words; meaning-making after loss | Moving through stages of grief in a wordless world | Emotional expression and meaning-making after loss | Grief and loss themes
+Spiritfarer | End-of-life care; saying goodbye; caregiving and grief | Caring for spirits in their final days and helping them cross over | Caregiving and ability to say goodbye | Death and end of life
+Night in the Woods | Navigating change and low mood; community connection; tolerating unresolved questions | Returning home and navigating a changed town, changed friends, and low mood | Honesty about change and connection to community | Low mood themes
+Disco Elysium | Self-reflection; hearing and negotiating internal voices; shame and self-forgiveness | Dialoguing with your own skills as inner voices while rebuilding a life | Self-reflection and capacity for self-forgiveness
+Undertale | Compassion and empathy; nonviolent problem solving; living with consequences | Choosing mercy or violence in every encounter and living with the results | Compassion and willingness to find nonviolent solutions
+What Remains of Edith Finch | Grief and family memory; accepting mortality; storytelling as remembrance | Exploring a family's past through short vignettes about each member's death | Comfort with mortality and appreciation of family memory | Death and loss
+Ori and the Blind Forest | Loss and hope; resilience; renewal after grief | Platforming through a story of loss, with demanding escape sequences | Hope and resilience after grief | Grief and loss themes
+Florence | Relationship arcs; grief after a breakup; rebuilding routine and identity | Moving through the beginning and end of a romance via interactive vignettes | Emotional openness and capacity to rebuild after loss | Breakup
+Before Your Eyes | Grief and memory; accepting the passage of time; attention to the present | Following a story you control by blinking, where moments pass without delay | Presence and acceptance of time passing | Grief and loss themes
+Oxenfree | Communication; adolescent friendship; unresolved grief | Choosing dialogue in real time among friends during a supernatural night | Communication and capacity for connection among peers | Grief and loss themes
+Life is Strange: True Colors | Empathy; emotional awareness; boundaries around other people's feelings | Using empathy to perceive others' emotions and decide how to respond | Emotional awareness and compassion with boundaries
+Citizen Sleeper | Coping with scarcity; pacing limited energy; building community under precarity | Allocating limited energy each cycle while building ties on a station | Pacing under scarcity and resourcefulness in community
+Omori | Avoidance and grief as themes; guilt; facing painful memory | Exploring a dreamlike world that conceals painful memories | Willingness to face difficult memory | Grief and loss themes; Guilt
+To the Moon | Memory and regret; end-of-life reflection; compassion | Reconstructing a dying man's memories to grant a final wish | Compassion and comfort with regret | Death and end of life
+That Dragon, Cancer | Anticipatory grief; sitting with helplessness; family caregiving | Experiencing a family's journey through a child's illness | Capacity to stay with helplessness and love | A child's serious illness
+
+## Companion approval systems
+Dragon Age | Values-based decisions; tolerating disapproval; relationship repair | Leading a party whose members approve or disapprove of your choices | Values-driven leadership and ability to repair relationships
+Mass Effect | Assertiveness; leadership; attachment awareness | Leading a crew through dialogue choices and loyalty missions | Assertiveness and relational awareness
+Baldur's Gate 3 | Boundaries; tolerating disapproval; noticing attachment patterns in who gets romanced and who stays in the party | Managing companions whose approval, romance, and personal stories shift with your choices | Boundary setting and self-awareness in relationships
+Persona 5 Royal | Balancing obligations; time management; building supportive relationships | Balancing school, social bonds, and dungeon crawling on a limited calendar | Time management and commitment to relationships
+Fire Emblem: Three Houses | Relationship building; leadership; attachment and loss | Teaching students, building bonds, and leading them through war | Mentorship and capacity to bear loss | War; Death and loss
+Star Wars: Knights of the Old Republic | Moral choice and companion loyalty; tolerating disapproval; aligning actions with values | Making moral choices that affect companions and your path | Moral self-awareness and loyalty
+Dream Daddy: A Dad Dating Simulator | Identity; parenting; humor in relationship building | Dating other dads while parenting a daughter | Humor, openness, and balancing roles
+Fallout 4 | Tolerating disapproval; aligning actions with values; relationship maintenance | Gaining companion approval through choices and building settlements | Awareness of how choices affect relationships
+
+## Grounded, punishing realism
+Kingdom Come: Deliverance | Reversing learned helplessness; testing whether effort pays off; patience; deliberate practice | Training slowly, managing needs, and taking on a world that won't bend to a hero | Patience and persistence when effort pays off slowly
+Red Dead Redemption 2 | Consequences and mortality; moral reflection; slow-paced routine | Living a slow-paced outlaw life with daily routines and moral stakes | Reflection and acceptance of mortality | Mortality themes
+Death Stranding | Persistence while carrying a burden; connection through shared effort; kindness to strangers | Carrying cargo across hostile terrain while connecting with others indirectly | Perseverance and prosocial effort
+Euro Truck Simulator 2 | Calming solitary routine; steady pacing; low-demand focus | Driving long routes calmly within the rules of the road | Steady focus and comfort with solitude
+The Long Dark | Self-reliance; managing scarcity; tolerating solitude | Surviving a frozen wilderness alone with limited supplies | Self-reliance and tolerance for solitude
+Farming Simulator 22 | Calm routine; steady planning; seeing effort pay off | Planting, harvesting, and managing equipment across seasons | Patience and steady planning
+Microsoft Flight Simulator | Calm focused attention; preparation and planning; low-pressure mastery | Preparing, flying, and landing aircraft with careful checks | Calm attention and willingness to prepare
+
+## Wide-open exploration
+No Man's Sky | Curiosity; telling approach apart from avoidance; tolerating open-endedness | Exploring planets without a fixed path | Curiosity and comfort with open-endedness
+The Legend of Zelda: Breath of the Wild | Curiosity; creative problem solving; self-directed pacing | Choosing your own route and solving problems with experimental tools | Curiosity and creative problem solving
+Outer Wilds | Tolerating uncertainty; curiosity; accepting that time ends | Investigating a solar system on a repeating twenty-two-minute loop | Curiosity, tolerance of uncertainty, and acceptance that time ends
+Sable | Coming-of-age; choosing a path; exploring identity without pressure | Exploring a desert world on a rite-of-passage journey | Self-determination and openness to identity exploration
+The Elder Scrolls V: Skyrim | Self-directed pacing; identity play; immersion | Wandering freely, picking up quests, and shaping a character | Autonomy and identity exploration
+Firewatch | Solitude and connection by radio; guilt and avoidance as themes; tolerating ambiguity | Working alone in a fire lookout while talking to a coworker by radio | Capacity for connection at a distance and honesty about avoidance | Guilt
+Abzû | Awe; calm; wordless presence | Swimming through an ocean world with no words or combat | Awe and calm presence
+Sky: Children of the Light | Generosity without chat; gentle social connection; awe | Traveling a luminous world and connecting with strangers through gestures | Generosity and gentle social ease | Play with strangers
+Eastshade | Slow, nonviolent exploration; creative observation; patience | Painting landscapes and helping villagers in a nonviolent world | Observation and patience
+
+## Strategy and planning games
+Civilization VI | Long-term planning; delayed gratification; weighing competing priorities | Guiding a civilization across eras and balancing long-term priorities | Long-range planning and delayed gratification
+XCOM 2 | Risk assessment; tolerating loss; resilience after setbacks | Leading a squad under permanent loss and shifting odds | Risk assessment and resilience after loss | Death and loss
+Into the Breach | Planning ahead; accepting imperfect outcomes; limiting damage | Planning each turn to limit damage with full information | Forethought and acceptance of imperfect outcomes
+Crusader Kings III | Long-term consequences; accepting flawed people; family dynamics | Managing a dynasty's relationships and consequences across generations | Perspective on flawed people and long-term consequences
+Age of Empires II | Planning; patience; managing several demands at once | Managing economy, military, and expansion at once | Planning, patience, and multitasking
+Football Manager | Leadership; handling losses; long-term planning | Managing a team across a season of wins and losses | Leadership and composure after setbacks
+Chess (online) | Planning; delayed gratification; regulating emotion after mistakes | Planning moves ahead against another person | Foresight and emotional regulation after mistakes
+
+## Puzzle and flow games
+Tetris | Absorbed attention; flow; used in experimental research on intrusive memories after distressing events | Fitting falling shapes together at increasing speed | Absorbed attention and flow
+Tetris Effect: Connected | Mindful attention; flow; rhythm and sensory grounding | Playing Tetris within music and visuals that respond to your actions | Mindful absorption and sensory grounding
+Monument Valley | Calm problem solving; shifting perspective; patience | Rotating impossible architecture to guide a character | Patience and perspective shifting
+Baba Is You | Cognitive flexibility; reframing rules; tolerating being stuck | Rewriting the rules of each level to solve puzzles | Cognitive flexibility and tolerance for being stuck
+The Witness | Patience; noticing; insight after being stuck | Learning an unspoken puzzle language through observation | Noticing and persistence toward insight
+Return of the Obra Dinn | Deductive reasoning; patience; tolerating uncertainty | Deducing identities and fates from frozen moments of death | Deductive reasoning and patience with uncertainty | Depictions of death
+Wordle | Daily ritual; tolerating wrong guesses; low-stakes sharing | Guessing a daily word within six tries | Ritual, low-stakes risk taking, and sharing results
+Mini Metro | Calm planning; adapting to rising demand; accepting overload | Drawing subway lines for a growing city until it overloads | Calm planning and acceptance of eventual overload
+
+## Movement and rhythm games
+Beat Saber | Behavioral activation through movement; rhythm and embodiment; mood lift from exercise | Slashing blocks to music with whole-body movement | Embodied engagement and willingness to be active
+Ring Fit Adventure | Physical activity as behavioral activation; small daily goals; tracking progress | Exercising to power an RPG with daily goals | Routine and motivation through small goals
+Just Dance | Embodied joy; shared play; low-pressure movement | Copying dance routines, alone or with others | Embodied joy and comfort being seen moving
+Pokémon GO | Getting out of the house; walking as behavioral activation; low-stakes social contact | Walking outside to find and catch creatures, often with others | Willingness to leave home and light social contact | Played in public
+Dance Dance Revolution | Movement and rhythm; performing in front of others; exposure to being watched | Stepping to arrows in rhythm, often in public | Rhythm, coordination, and tolerance of being watched | Played in public
+Wii Sports | Light family movement; low-stakes play; shared laughter | Playing simple motion-controlled sports with family | Playfulness and shared laughter
+Nintendo Switch Sports | Shared movement; good-natured competition; family play | Playing motion-based sports with friends and family | Friendly competition and shared play
+Fitness Boxing | Behavioral activation; routine; releasing tension through movement | Punching to rhythm in guided workouts | Routine and release of tension through movement
+Zombies, Run! | Narrative motivation for running; behavioral activation; pacing | Running in real life while a story tells you to escape zombies | Motivation through story and pacing | Played in public
+
+## Horror games
+Resident Evil 2 | Tolerating fear in a controlled setting; arousal regulation; resource management under threat | Surviving with limited ammo and managing fear while solving puzzles | Composure and resource management under threat | Horror
+Alien: Isolation | Staying with fear; stillness and slow breathing; tolerating uncertainty | Hiding from an unkillable alien and moving carefully | Tolerance of fear and uncertainty | Horror
+Phasmophobia | Shared exposure to fear with friends; coping together; arousal regulation | Investigating haunted locations with friends using voice chat | Courage with support and shared coping | Horror; Online play with others
+Silent Hill 2 | Guilt, grief, and denial as themes; reflecting on avoidance | Traveling through a foggy town that mirrors a man's guilt | Willingness to look at guilt and grief | Horror; Grief and loss themes; Guilt
+Amnesia: The Dark Descent | Tolerating anxiety; approach versus avoidance; staying with fear | Exploring a castle in the dark without a way to fight back | Capacity to stay with anxiety | Horror
+Five Nights at Freddy's | Anticipatory anxiety; tolerating startle; vigilance and release | Watching cameras and managing power while animatronics approach | Vigilance and tolerance of dread | Horror; Jump scares
+Little Nightmares | Powerlessness and vulnerability as themes; tolerating fear; slow, careful movement | Sneaking past giant enemies as a small child | Tolerance of vulnerability and careful pacing | Horror
+
+## Branching-choice horror
+Until Dawn | Perfectionism work (choices can't be undone within a run); acceptance of imperfect outcomes; decision making under time pressure | Making timed choices that decide which friends survive a horror night, with consequences that stay hidden until later | Decisiveness, tolerance of imperfect outcomes, and willingness to keep going after a costly choice | Horror; Characters can die
+The Dark Pictures Anthology (Man of Medan, Little Hope, House of Ashes, The Devil in Me) | Perfectionism work; acceptance of loss and imperfect endings; decision making with incomplete information | Choosing between imperfect options for a group of characters, any of whom can die, and continuing the story with the results | Acceptance of outcomes, flexibility, and ease with not getting the ideal ending | Horror; Characters can die
+The Quarry | Decision making under time pressure; acceptance of imperfect outcomes; perfectionism work | Making timed choices for a group of camp counselors over one night, with deaths and survivals that carry forward | Decisiveness and tolerance for consequences you can't preview | Horror; Characters can die
+
+## Competitive multiplayer
+League of Legends | Emotion regulation under tilt; teamwork; setting boundaries with toxic chat | Coordinating with four strangers in long matches that invite tilt | Emotion regulation and boundary setting | Competitive play; Play with strangers; Hostile chat
+Rocket League | Losing gracefully; rapid recovery after mistakes; friendly teamwork | Playing fast soccer with cars in short matches | Quick recovery after mistakes and friendly teamwork | Competitive play
+Valorant | Communication under pressure; staying composed after a loss; handling difficult teammates | Communicating plans and keeping composure in tense rounds | Composure and communication under pressure | Competitive play
+Fortnite | Peer connection; creative building; teamwork | Surviving a hundred-player match and building structures with friends | Peer connection and creative building | Competitive play
+Apex Legends | Wordless team communication; composure in ranked play; recovering after a loss | Coordinating a trio with a ping system in high-stakes matches | Wordless coordination and composure after a loss | Competitive play
+Overwatch 2 | Team roles; communication; handling frustration with teammates | Playing a team role and adapting to the opposing team | Role flexibility and handling frustration with others | Competitive play
+Street Fighter 6 | Learning from losses by reviewing replays; frustration tolerance; persistence | Studying matchups and losses to improve in one-on-one fights | Persistence and learning from review | Competitive play
+Counter-Strike 2 | Callouts and clear communication; composure under pressure; accepting mistakes | Giving clear callouts and executing plans under pressure | Clear communication and acceptance of mistakes | Competitive play
+
+## Creative and observational games
+Super Mario Maker 2 | Designing for other people; perspective-taking; accepting feedback | Designing levels that other people will play and respond to | Perspective-taking and openness to feedback
+LittleBigPlanet 3 | Creative expression; sharing creations; playful collaboration | Building and sharing levels and playing others' creations | Creativity and playful collaboration
+Dreams | Creative expression; collaboration; learning by experimenting | Creating art, music, and games with in-game tools | Creative expression and willingness to experiment
+New Pokémon Snap | Mindful observation; patience; savoring | Photographing creatures in their habitats | Observation and patience
+Toem | Curiosity; kindness through helping others; photography as attention | Photographing quirky scenes and helping locals | Curiosity and kindness

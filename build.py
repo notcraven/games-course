@@ -337,6 +337,8 @@ def build():
     audit_full = None
 
     # Modules
+    live_order = [k for k, mm in modules.items()
+                  if mm.get("live") and (CONTENT / "modules" / mm["slug"] / "module.yml").exists()]
     for n, m in modules.items():
         mdir = CONTENT / "modules" / m["slug"]
         base = f"modules/{m['slug']}/"
@@ -391,6 +393,13 @@ def build():
         for i, s in enumerate(steps):
             s["prev"] = steps[i - 1] if i else None
             s["next"] = steps[i + 1] if i + 1 < len(steps) else None
+        # the wrap-up leads on to the next live module, or to the progress page after the last one
+        later = [k for k in live_order if k > n]
+        if later:
+            nm = modules[later[0]]
+            steps[-1]["next"] = {"slug": f"../{nm['slug']}/index", "title": f"Module {nm['number']}: {nm['title']}"}
+        else:
+            steps[-1]["next"] = {"slug": "../../progress", "title": "See your progress"}
         refs = (mdir / "references.md").read_text(encoding="utf-8") if (mdir / "references.md").exists() else ""
         ctx = dict(m=m, data=data, steps=steps, page_id="modules", mkey=m["slug"])
         render("module_index.html", base + "index.html", step=steps[0], **ctx)

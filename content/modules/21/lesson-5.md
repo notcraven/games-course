@@ -17,7 +17,7 @@ Keep the stance this course has taught: games can matter. A client who's steppin
     - Refer when the problem is beyond your training or the client needs a higher level of care.
     - Consult when you're unsure.
 
-The ACA Code asks counselors to practice within their competence (Module 3). Consider consultation or referral when:
+Your ethics code asks you to practice within your competence (Module 3). Consider consultation or referral when:
 
 - Gaming disorder is severe, or the client hasn't improved with outpatient treatment.
 - Gaming co-occurs with serious depression, suicide risk, substance use, or gambling problems you aren't trained to treat.

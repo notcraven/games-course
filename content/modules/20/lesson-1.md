@@ -5,7 +5,7 @@
     - Other clinicians, payers, and clients may read them, and most of them haven't played the game.
     - Build on the Module 2 habit: skill, delivery, what you said, what happened.
 
-The ACA Code asks counselors to keep documentation that's sufficient and timely enough to support the delivery and continuity of services, and to take reasonable steps so the record accurately reflects the client's progress and the services provided (American Counseling Association, 2014, A.1.b). That applies to game-informed work the same way it applies to anything else you do.
+The ACA Code asks counselors to keep documentation that's sufficient and timely enough to support the delivery and continuity of services, and to take reasonable steps so the record accurately reflects the client's progress and the services provided (American Counseling Association, 2014, A.1.b). Social workers and psychologists have matching standards on records: NASW 3.04(a) and 3.04(b) (National Association of Social Workers, 2021) and APA 6.01 (American Psychological Association, 2017). That applies to game-informed work the same way it applies to anything else you do.
 
 The trouble is that game language doesn't travel well. A note that says "Client talked about Animal Crossing for most of the session, seemed to enjoy it" tells a reader almost nothing. Was this treatment, rapport, or small talk? What skill was practiced? Did anything change?
 

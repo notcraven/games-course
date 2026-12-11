@@ -195,6 +195,10 @@ LISTEN_REGIONS = {"lesson.html": "[data-screen]", "module_index.html": "[data-li
 
 SITE_URL = "https://games.creativemodecounseling.com/"
 SITEMAP = []   # pages search engines should index, collected as they render
+# While True, every page gets noindex and the sitemap is empty, so search engines drop the course.
+# Crawling stays allowed: search engines have to read a page to see its noindex tag.
+# Set to False when Cort's LLPC is issued and the course is ready to be found.
+HIDE_FROM_SEARCH = True
 
 PAGE_DESCRIPTIONS = {
     "start-here.html": "What Co-op Mode covers, who it's for, how it handles evidence, and how to use the modules, reading settings, and saved progress.",
@@ -253,7 +257,7 @@ def render(template, rel, **ctx):
     ctx.setdefault("root", root)
     ctx.setdefault("page_url", SITE_URL + ("" if rel == "index.html" else rel))
     ctx["description"] = describe(rel, ctx)
-    ctx.setdefault("noindex", rel in ("404.html", "search.html") or template == "stub.html")
+    ctx.setdefault("noindex", HIDE_FROM_SEARCH or rel in ("404.html", "search.html") or template == "stub.html")
     if not ctx["noindex"]:
         SITEMAP.append(ctx["page_url"])
     html = env.get_template(template).render(**ctx)
@@ -443,7 +447,10 @@ def build():
     # Search engines: sitemap and robots.txt
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{u}</loc></url>\n" for u in SITEMAP) + "</urlset>\n")
-    write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n")
+    if HIDE_FROM_SEARCH:
+        write("robots.txt", "User-agent: *\nAllow: /\n")
+    else:
+        write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n")
 
     # Site search (search.html reads the index built from the finished pages) and the 404 page
     render("search.html", "search.html", page_id="search")

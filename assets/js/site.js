@@ -49,8 +49,9 @@
     });
     $$("[data-complete]").forEach((b) => {
       const done = isDone(b.dataset.complete);
-      b.setAttribute("aria-pressed", done ? "true" : "false");
-      b.textContent = done ? "Completed ✓ (undo)" : b.dataset.label;
+      b.textContent = done ? "Completed ✓" : b.dataset.label;
+      const undo = b.nextElementSibling;
+      if (undo && undo.matches("[data-undo-complete]")) undo.hidden = !done;
     });
     $$("[data-resume-module]").forEach((a) => {
       const steps = STEPS[a.dataset.resumeModule] || [];
@@ -109,14 +110,31 @@
     });
   }
 
+  /* The main button only ever marks complete, so clicking it after the lesson completed itself can't undo it.
+     Undoing is a separate, smaller button that appears once something is complete. */
   $$("[data-complete]").forEach((b) => {
     b.dataset.label = b.textContent;
+    b.removeAttribute("aria-pressed");
+    const k = b.dataset.complete;
+    const msg = () => b.parentElement.querySelector(".complete-msg");
+    const undo = document.createElement("button");
+    undo.type = "button";
+    undo.className = "linkish undo-complete";
+    undo.dataset.undoComplete = k;
+    undo.textContent = "Mark as not complete";
+    undo.hidden = true;
+    b.after(undo);
     b.addEventListener("click", () => {
-      const k = b.dataset.complete;
-      const now = !isDone(k);
-      setDone(k, now);
-      const msg = b.parentElement.querySelector(".complete-msg");
-      if (msg) msg.textContent = now ? "Saved. Use Next below to keep going." : "Marked as not complete.";
+      const was = isDone(k);
+      setDone(k, true);
+      const m = msg();
+      if (m) m.textContent = was ? "Already marked complete. Use Next below to keep going." : "Saved. Use Next below to keep going.";
+    });
+    undo.addEventListener("click", () => {
+      setDone(k, false);
+      const m = msg();
+      if (m) m.textContent = "Marked as not complete.";
+      b.focus();
     });
   });
 
@@ -719,7 +737,7 @@
       if (isDone(k)) return;
       setDone(k, true);
       const msg = $(".complete-msg", end);
-      if (msg) msg.textContent = "Marked complete because you reached the end. Use the button to undo.";
+      if (msg) msg.textContent = "Marked complete because you reached the end.";
     };
     let view = store.get("gwt-view", "step");
     let cur = 1;
@@ -734,6 +752,9 @@
       screens.forEach((s) => (s.hidden = step && +s.dataset.screen !== cur));
       nav.hidden = !step;
       end.hidden = step && cur !== total;
+      // the page-level Next goes to the next lesson, so in one-section-at-a-time view it waits for the last section
+      const pagerNext = $(".pager-next");
+      if (pagerNext) pagerNext.hidden = step && cur !== total;
       prev.disabled = cur === 1;
       next.hidden = cur === total;
       const nt = tocLinks[cur] ? tocLinks[cur].dataset.title : "";

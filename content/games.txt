@@ -219,8 +219,7 @@ Dreams | Creative expression; collaboration; learning by experimenting | Creatin
 New Pokémon Snap | Mindful observation; patience; savoring | Photographing creatures in their habitats | Observation and patience
 Toem | Curiosity; kindness through helping others; photography as attention | Photographing quirky scenes and helping locals | Curiosity and kindness
 
-## Tabletop and role-playing games
-Dungeons & Dragons | Role-play; perspective-taking; social skills practice in a group (used in therapeutic group work) | Playing a character in a shared story and making choices as a group | Perspective-taking, imagination, and group participation
+## Tabletop games
 Pandemic | Cooperative communication; shared decisions; losing together | Planning cooperatively against a board that is trying to beat you | Shared decision making and graceful losing
 Hanabi | Communication with limited information; theory of mind; trust | Giving partners clues about cards you can't see | Theory of mind and trust
 Magic: The Gathering | Strategic thinking; tolerating variance; belonging in a community | Building a deck and playing against others while managing variance | Strategic thinking and community belonging

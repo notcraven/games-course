@@ -28,7 +28,7 @@ There are 21 modules in five parts: Foundations, Reading the Game, Interventions
 
 Most modules take about an hour, including practice and reflection. You can work through them in order or go straight to what you need, though Modules 2 and 3, on evidence and ethics, are worth reading first.
 
-The course also has a [glossary](glossary.html), a [Gaming History Interview Guide](gaming-history-interview.html), a [Companion Guide Template](companion-guide-template.html) for writing your own guide to any game, and an [Ethics Codes Crosswalk](ethics-crosswalk.html). The modules use the ACA Code of Ethics as their running example, and the crosswalk lines each standard up with the NASW and APA codes.
+The course also has a [glossary](glossary.html), a [Gaming History Interview Guide](gaming-history-interview.html), a [Companion Guide Template](companion-guide-template.html) for writing your own guide to any game, a [Games Database](games.html) of 182 games and the skills they can exercise, and an [Ethics Codes Crosswalk](ethics-crosswalk.html). The modules use the ACA Code of Ethics as their running example, and the crosswalk lines each standard up with the NASW and APA codes.
 
 ## Making It Work for You
 

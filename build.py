@@ -207,6 +207,7 @@ PAGE_DESCRIPTIONS = {
     "gaming-history-interview.html": "A printable gaming history interview guide for therapists: intake openers, six areas to explore, signs that call for a closer look, and a note template.",
     "ethics-crosswalk.html": "An ethics codes crosswalk for therapists: each ACA Code standard cited in Co-op Mode lined up with the closest NASW Code of Ethics and APA Ethics Code standards.",
     "companion-guide-template.html": "A companion guide template for therapists: game basics, content and safety notes, mechanics mapped to skills with evidence labels, session ideas, cautions, and documentation language.",
+    "games.html": "A searchable database of 182 video games and tabletop games for therapists: the skills each one can exercise, what it asks of players, the strengths it can point to, and content notes.",
     "glossary.html": "Key terms for game-informed therapy, with definitions, clinical context, and links to the modules that cover each one.",
     "progress.html": "Your progress through Co-op Mode, saved in this browser, with options to save it to a file or move it to another device.",
     "search.html": "Search every lesson and the glossary of Co-op Mode.",
@@ -266,6 +267,66 @@ def render(template, rel, **ctx):
         html, needed = narration.annotate(html, LISTEN_REGIONS[template])
         NARRATION.update(needed)
     write(rel, html)
+
+
+# Games database (content/games.txt). Skill themes group the free-text skills for the filter;
+# a game gets every theme whose pattern matches its skills column.
+SKILL_THEMES = [
+    ("Frustration and distress tolerance", r"frustration|distress tolerance|setback|failure|failing|failed|retry|losing gracefully|losing together|recover"),
+    ("Emotion regulation and calm", r"regulat|calm|self-sooth|compos|anxiety|panic|arousal|tilt|tension"),
+    ("Facing fear", r"fear|exposure|startle|anxiety|approach versus avoidance|approaching feared"),
+    ("Tolerating uncertainty", r"uncertain|ambigu|unknown|randomness|chance|variance|bad luck|open-ended|incomplete information|being stuck"),
+    ("Behavioral activation and routine", r"behavioral activation|routine|daily|physical activity|movement|getting out|pacing"),
+    ("Mindful attention and savoring", r"mindful|savor|attention|flow|awe|present|grounding|noticing|observation"),
+    ("Grief, loss, and mortality", r"grief|loss|mortality|end-of-life|goodbye|regret|time ends|passage of time"),
+    ("Connection and belonging", r"connection|belonging|community|friendship|found family|social|peer|shared play|family"),
+    ("Communication and teamwork", r"communicat|team|cooperat|callouts|listening|coordination|partner|collaboration"),
+    ("Relationships and repair", r"repair|relationship|attachment|approval|disapproval|trust|loyalty"),
+    ("Boundaries and assertiveness", r"boundar|assertive"),
+    ("Values and moral reasoning", r"values|moral|consequences|justification|complicity|truth|obligations"),
+    ("Perspective-taking and empathy", r"perspective|empathy|compassion|theory of mind|kindness|holding space"),
+    ("Self-compassion and self-reflection", r"self-compassion|self-talk|reflect|memory|shame|self-forgiveness|perfectionism|defusion|inner child|reparenting|internal voices|self-reflection"),
+    ("Planning and problem solving", r"planning|goal|problem solving|strateg|systems thinking|decision|delegation|time management|risk|preparation|prioritiz|deductive|scarcity"),
+    ("Persistence and mastery", r"persist|mastery|practice|incremental|repetition|patience|progress"),
+    ("Creativity and play", r"creat|play\b|joy|imagin|humor|curiosity|surprise"),
+    ("Identity and agency", r"identity|agency|self-reliance|self-direct|choosing a path|coming-of-age|autonomy|growing up"),
+]
+GAME_MODULES = {  # modules that discuss the game (three or more mentions, or a module's running example)
+    "Elden Ring": [2, 5, 8, 20], "Stardew Valley": [19], "Animal Crossing": [20], "Disney Dreamlight Valley": [15],
+    "Final Fantasy XIV": [3], "World of Warcraft": [6], "Celeste": [15], "Dragon Age": [6], "Mass Effect": [11],
+    "Baldur's Gate 3": [17], "Red Dead Redemption 2": [11], "Tetris": [1, 2, 18], "Until Dawn": [18],
+}
+
+
+def slugify(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def games_page(modules):
+    cats, cur = [], None
+    for line in (CONTENT / "games.txt").read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("# "):
+            continue
+        if line.startswith("## "):
+            cur = {"name": line[3:].strip(), "games": []}
+            cur["slug"] = slugify(cur["name"])
+            cats.append(cur)
+            continue
+        cells = [c.strip() for c in line.split(" | ")]
+        if len(cells) < 4 or cur is None:
+            raise SystemExit(f"games.txt: can't read this line: {line}")
+        name, skills, asks, strength = cells[:4]
+        notes = [n.strip() for n in cells[4].split(";")] if len(cells) > 4 and cells[4] else []
+        themes = [t for t, pat in SKILL_THEMES if re.search(pat, skills, re.I)]
+        mods = [{"n": n, "title": modules[n]["title"], "href": f"modules/{n:02d}/index.html"}
+                for n in GAME_MODULES.get(name, []) if n in modules]
+        cur["games"].append(smarten({"name": name, "skills": skills, "asks": asks, "strength": strength,
+                                     "notes": notes, "themes": themes}) | {"id": slugify(name), "mods": mods,
+                                     "theme_slugs": " ".join(slugify(t) for t in themes)})
+    total = sum(len(c["games"]) for c in cats)
+    themes = [{"name": t, "slug": slugify(t)} for t, _ in SKILL_THEMES]
+    render("games.html", "games.html", cats=cats, total=total, themes=themes, page_id="tool-games")
 
 
 def reading_minutes(text):
@@ -342,6 +403,8 @@ def build():
     letters = sorted({e["term"][0].upper() for e in gl["entries"]})
     render("glossary.html", "glossary.html", gl=gl, letters=letters, page_id="glossary",
            intro_html=[md_inline(x) for x in gl["intro"]], note_html=md_inline(gl["note"]))
+    if opt("games.txt"):
+        games_page(modules)
     audit_full = None
 
     # Modules

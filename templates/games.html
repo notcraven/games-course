@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block title %}Games Database · {{ site.title }}{% endblock %}
+{% block body %}
+<main id="main" class="reading wide">
+  <header class="page-head">
+    <p class="kicker">Reference</p>
+    <h1>Games Database</h1>
+    <p class="lede">{{ total }} games your clients might bring up, with the skills each one can exercise, what it asks of the player, and the strengths sustained play can point to.</p>
+  </header>
+
+  <details class="refs gm-about" open>
+    <summary>How to use this database</summary>
+    <div class="prose">
+      <p>If a client mentions a game you’ve never played, look it up here before your next session. Each entry gives you three things to work with:</p>
+      <ul>
+        <li><strong>Skills it can exercise</strong> name the capacities the game puts to work.</li>
+        <li><strong>What it asks of the player</strong> describes what playing it involves.</li>
+        <li><strong>Strength it can indicate</strong> names what a client’s sustained engagement can point to.</li>
+      </ul>
+      <p><strong>Treat each entry as a hypothesis to test with the client, in the client’s words.</strong> Someone who plays Dark Souls might be building frustration tolerance, or might be using it to avoid something harder. The <a href="gaming-history-interview.html">Gaming History Interview Guide</a> helps you find out which. Transfer to daily life gets built in session, one plank at a time.</p>
+      <p>Content notes flag horror, grief and death, war and moral distress, and play with strangers or online, based on what each entry describes. They aren’t a full content review. Horror and grief-themed titles can stir real distress for some clients, so ask about the experience of playing before assuming it’s regulating. <a href="modules/18/index.html">Module 18</a> covers informed choice about game content, and the <a href="companion-guide-template.html">Companion Guide Template</a> walks through checking a game’s ratings and features.</p>
+      <p>Where a game comes up in the course, its entry links to the module, and the module covers the evidence for that use.</p>
+      <p><em>Label: Practice-based. Some skills named here are well supported on their own. Delivering them through a particular game is practice-based unless a module shows research for it.</em></p>
+    </div>
+  </details>
+
+  <div class="gm-tools" role="search" hidden data-gm-tools>
+    <div class="gm-field gm-q">
+      <label for="gm-q">Search games, skills, and strengths</label>
+      <input id="gm-q" type="search" autocomplete="off" placeholder="Try “grief” or “Minecraft”">
+    </div>
+    <div class="gm-field">
+      <label for="gm-cat">Category</label>
+      <select id="gm-cat">
+        <option value="">All categories</option>
+        {% for c in cats %}<option value="{{ c.slug }}">{{ c.name }}</option>{% endfor %}
+      </select>
+    </div>
+    <div class="gm-field">
+      <label for="gm-skill">Skill area</label>
+      <select id="gm-skill">
+        <option value="">All skill areas</option>
+        {% for t in themes %}<option value="{{ t.slug }}">{{ t.name }}</option>{% endfor %}
+      </select>
+    </div>
+    <div class="gm-foot">
+      <p class="gm-count" aria-live="polite"><span data-gm-count>{{ total }}</span> of {{ total }} games</p>
+      <button type="button" class="btn btn-small btn-ghost" data-gm-reset hidden>Clear filters</button>
+    </div>
+  </div>
+
+  <div class="gm">
+    {% for c in cats %}
+    <section class="gm-group" data-gm-cat="{{ c.slug }}" aria-labelledby="cat-{{ c.slug }}">
+      <h2 class="gm-cat" id="cat-{{ c.slug }}">{{ c.name }} <span class="gm-cat-n">({{ c.games|length }})</span></h2>
+      <ul class="gm-list" role="list">
+        {% for g in c.games %}
+        <li class="gm-card" id="{{ g.id }}" data-gm data-themes="{{ g.theme_slugs }}">
+          <h3>{{ g.name }}</h3>
+          <dl>
+            <div><dt>Skills it can exercise</dt><dd>{{ g.skills }}</dd></div>
+            <div><dt>What it asks of the player</dt><dd>{{ g.asks }}</dd></div>
+            <div><dt>Strength it can indicate</dt><dd>{{ g.strength }}</dd></div>
+            {% if g.notes %}<div class="gm-notes"><dt>Content notes</dt><dd>{{ g.notes|join("; ") }}</dd></div>{% endif %}
+            {% if g.mods %}<div class="gm-mods"><dt>In the course</dt><dd>{% for m in g.mods %}<a href="{{ m.href }}">Module {{ m.n }}: {{ m.title }}</a>{% if not loop.last %}<br>{% endif %}{% endfor %}</dd></div>{% endif %}
+          </dl>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </div>
+  <p class="gm-none" hidden>No games match. Try a broader search, or ask your client to walk you through the game. They’re the expert on what it means to them.</p>
+</main>
+{% endblock %}

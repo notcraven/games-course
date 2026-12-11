@@ -17,7 +17,7 @@ Other clinicians have been developing this work for years. Anthony Bean's *Worki
 ### Where It Stops
 
 !!! keypoints "Key points"
-    - Gaming disorder is a recognized diagnosis. Estimates put it at about 2 to 3% of people, and it can do real harm.
+    - Gaming disorder is a diagnosis in the WHO's ICD-11. The DSM-5-TR lists it only as a condition for further study. Estimates put it at about 2 to 3% of people, and it can do real harm.
     - Screen for it the way you'd screen for any coping strategy that's stopped working.
     - Ask what the play is doing for the client right now, and what it's costing them.
 

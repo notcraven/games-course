@@ -201,6 +201,7 @@ PAGE_DESCRIPTIONS = {
     "index.html": "A self-paced course for therapists on delivering evidence-based skills through the video games clients already play.",
     "accessibility.html": "How Co-op Mode is built and tested for accessibility, its known limitations, and how to report a barrier.",
     "gaming-history-interview.html": "A printable gaming history interview guide for therapists: intake openers, six areas to explore, signs that call for a closer look, and a note template.",
+    "ethics-crosswalk.html": "An ethics codes crosswalk for therapists: each ACA Code standard cited in Co-op Mode lined up with the closest NASW Code of Ethics and APA Ethics Code standards.",
     "companion-guide-template.html": "A companion guide template for therapists: game basics, content and safety notes, mechanics mapped to skills with evidence labels, session ideas, cautions, and documentation language.",
     "glossary.html": "Key terms for game-informed therapy, with definitions, clinical context, and links to the modules that cover each one.",
     "progress.html": "Your progress through Co-op Mode, saved in this browser, with options to save it to a file or move it to another device.",
@@ -315,6 +316,9 @@ def build():
     if opt("pages/companion-guide-template.md"):
         render("page.html", "companion-guide-template.html", title="Companion Guide Template", kicker="Practice tool",
                body=md(opt("pages/companion-guide-template.md").read_text(encoding="utf-8"), root=""), page_id="tool-companion")
+    if opt("pages/ethics-crosswalk.md"):
+        render("page.html", "ethics-crosswalk.html", title="Ethics Codes Crosswalk", kicker="Reference",
+               body=md(opt("pages/ethics-crosswalk.md").read_text(encoding="utf-8"), root=""), page_id="tool-crosswalk")
     for part in cur["parts"]:
         p = CONTENT / f"pages/part-{part['number']}.md"
         part["has_intro"] = p.exists()

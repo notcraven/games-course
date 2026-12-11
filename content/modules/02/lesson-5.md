@@ -5,7 +5,7 @@
     - Say what's well supported, what's newer, and what the client can choose instead.
     - Keep it short, and invite questions.
 
-Clients have a right to know what kind of approach you're using. For counselors, ACA standards A.2.b and C.7.b make that explicit: explain the nature of services, and for developing techniques, the risks, benefits, and ethical considerations (American Counseling Association, 2014).
+Clients have a right to know what kind of approach you're using. For counselors, ACA standards A.2.b and C.7.b make that explicit: explain the nature of services, and for developing techniques, the risks, benefits, and ethical considerations (American Counseling Association, 2014). Social workers and psychologists have the same duty under NASW 1.03(a) and APA 10.01(a) and 10.01(b).
 
 This doesn't need to be a lecture. Most clients want three things: what you're proposing, why you think it might help, and how sure anyone is. **A two-sentence explanation, followed by "What questions do you have?", usually does it.**
 

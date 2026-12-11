@@ -32,7 +32,9 @@ If you're a counselor, the ACA Code of Ethics (2014) sets three standards under 
 
 Standard A.2.b adds that counselors explain the nature of all services, including techniques, limitations, risks, and benefits.
 
+Social workers and psychologists have close counterparts. In the NASW Code, standard 4.01(c) asks social workers to base practice on recognized knowledge, including research-based evidence, and standard 1.04(c) asks them to take responsible steps to ensure competence and protect clients in emerging areas without recognized standards (National Association of Social Workers, 2021). In the APA Ethics Code, standard 2.04 bases psychologists' work on established scientific and professional knowledge, and standard 10.01(b) asks psychologists using treatments without established techniques to explain the developing nature of the treatment, its potential risks, alternatives, and that participation is voluntary (American Psychological Association, 2017). The [Ethics Codes Crosswalk](../../ethics-crosswalk.html) has the full list.
+
 **Most game-informed work sits between C.7.a and C.7.b: grounded in theory and established skills, delivered in a newer way.** That's a workable place to be. It means you owe the client a clear explanation of what's well supported and what's newer. Lesson 2.5 covers how to say it.
 
-!!! note "A note on the ACA Code"
-    The ACA is finalizing a revised Code of Ethics. Until it's adopted, the 2014 Code is the one in force, and that's the version this course cites. Standard numbers may change in the new version, so check the current Code when you apply these standards.
+!!! note "A note on revisions"
+    The ACA is finalizing a revised Code of Ethics, and the APA is revising its Ethics Code too. Until the new versions are adopted, the ACA's 2014 Code and the APA's 2017 Code are the ones in force, and those are the versions this course cites. Standard numbers may change, so check the current code when you apply these standards.

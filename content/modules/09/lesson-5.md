@@ -27,7 +27,7 @@ Some cautions:
 - **Content.** GTA VI is a mature game with violence, drug use, and sexual content. Screen before you build work around it, and follow the client's lead.
 - **Body systems.** Games that track food, weight, or fitness can be harmful for clients with eating or body image concerns. Skip those features.
 - **Relationship systems.** A game that tracks whether you answered your partner's texts may feel like surveillance to a client leaving a controlling relationship.
-- **Gaming disorder.** If play shows impaired control or continued use despite harm, Module 4's guidance on looking closer applies, and Module 21 covers this in depth.
+- **Gaming disorder.** If play shows impaired control or continued use despite harm, Module 4's guidance on looking closer applies, and Module 22 covers this in depth.
 
 Document BA the way you would without games:
 

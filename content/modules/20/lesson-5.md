@@ -9,7 +9,7 @@ Sometimes a game is where risk shows up: a message the client sent in a game cha
 
 > Client reported typing "I wish I could just log out of life" in a game chat after a hard week. Completed suicide risk assessment: client denied current intent or plan and identified reasons for living. Reviewed and updated safety plan, including two people to contact. Will reassess next session.
 
-If you're concerned about the gaming itself, describe its impact on sleep, work, relationships, and other activities. Hours alone aren't a clinical finding. Module 21 covers assessment when gaming is the clinical concern.
+If you're concerned about the gaming itself, describe its impact on sleep, work, relationships, and other activities. Hours alone aren't a clinical finding. Module 22 covers assessment when gaming is the clinical concern.
 
 **A risk is a risk, whatever screen it appeared on.**
 

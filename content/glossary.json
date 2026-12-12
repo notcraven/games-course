@@ -53,7 +53,7 @@
   {
    "term": "Behavioral addiction",
    "definition": "A repeated behavior causing significant harm or distress that the person doesn't reduce and that persists over time.",
-   "context": "Exclude intense involvement without impairment, coping, or another better explanation. See Module 21."
+   "context": "Exclude intense involvement without impairment, coping, or another better explanation. See Module 22."
   },
   {
    "term": "Behavioral experiment",
@@ -153,7 +153,7 @@
   {
    "term": "Escape motive",
    "definition": "Playing to get away from painful feelings or problems.",
-   "context": "Strongly associated with gaming disorder symptoms. Ask what gaming helps the client avoid. See Module 21."
+   "context": "Strongly associated with gaming disorder symptoms. Ask what gaming helps the client avoid. See Module 22."
   },
   {
    "term": "ESRB rating",
@@ -236,6 +236,11 @@
    "context": "Online play can ease or add to it. Plan for safety. See Module 17."
   },
   {
+   "term": "Goal attainment scaling",
+   "definition": "An individualized outcome measure in which the client and clinician write goals and describe in advance what different levels of outcome would look like, so progress can be scored.",
+   "context": "Pairs well with a standardized measure to track a skill practiced through a game. See Module 21."
+  },
+  {
    "term": "Hindsight bias",
    "definition": "Judging past choices using information learned only afterward. Common in trauma-related guilt (Kubany & Manke, 1995).",
    "context": "Games with hidden information can make it visible. Ask what the client knew at the time. See Module 18."
@@ -263,7 +268,7 @@
   {
    "term": "Internet gaming disorder",
    "definition": "The DSM-5-TR's proposed condition, listed in Section III as a condition for further study.",
-   "context": "ICD-11 lists gaming disorder as a diagnosis. See Module 21."
+   "context": "ICD-11 lists gaming disorder as a diagnosis. See Module 22."
   },
   {
    "term": "Interoception",
@@ -273,7 +278,7 @@
   {
    "term": "Loot box",
    "definition": "An in-game item bought with real money that contains randomized contents.",
-   "context": "Spending on loot boxes is linked to problem gambling severity. Ask about it. See Module 21."
+   "context": "Spending on loot boxes is linked to problem gambling severity. Ask about it. See Module 22."
   },
   {
    "term": "Masking",
@@ -314,6 +319,11 @@
    "term": "Neurodiversity-affirming practice",
    "definition": "An approach that treats autistic, ADHD, and other neurodivergent differences as differences to understand and accommodate.",
    "context": "Adapt the session itself and ask clients what language they use. See Module 16."
+  },
+  {
+   "term": "Not on track",
+   "definition": "A client whose progress on an outcome measure falls short of what's expected at that point in treatment.",
+   "context": "Routine outcome monitoring helps most for these clients. Check life events, support, motivation, and the alliance. See Module 21."
   },
   {
    "term": "Open notes",
@@ -361,6 +371,11 @@
    "context": "The second set puts the client's own influence on the table. See Module 11."
   },
   {
+   "term": "Reliable change",
+   "definition": "Change in a client's score that's larger than measurement error alone would explain.",
+   "context": "On the PHQ-9, a 5-point change is the minimal clinically important difference for one person. See Module 21."
+  },
+  {
    "term": "Resourcing",
    "definition": "Building internal and external anchors that help a person return to their window of tolerance.",
    "context": "Stabilization work. Module 8 uses Elden Ring's Sites of Grace as a model."
@@ -369,6 +384,11 @@
    "term": "Respawn",
    "definition": "In games, returning to play after a character dies, usually near where they were.",
    "context": "Used in Module 7 as a frame for treating mistakes as information for the next attempt."
+  },
+  {
+   "term": "Routine outcome monitoring",
+   "definition": "Giving clients a brief, validated measure at regular intervals, usually every session, and using the results in treatment. Also called progress feedback or measurement-based care.",
+   "context": "A check on whether practice-based game delivery is helping a particular client. See Module 21."
   },
   {
    "term": "Rupture repair",

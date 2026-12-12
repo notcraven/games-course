@@ -9,6 +9,13 @@
   <p class="meta">Times are estimates. Your place is saved, so take it in as many sittings as you need.</p>
 </header>
 
+{% if data.notice %}
+<div class="admonition note" data-listen-read>
+  <p class="admonition-title">{{ data.notice.title }}</p>
+  {{ data.notice.body | md | safe }}
+</div>
+{% endif %}
+
 <div class="listen-row">
 {% include "_listen.html" %}
 </div>

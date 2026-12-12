@@ -9,7 +9,7 @@ Most gaming histories won't raise concern. When they do, the ICD-11 features of 
 
 **Listen for those patterns in the client's own words:** "I keep saying one more match and then it's 4 a.m." "I stopped seeing my friends because I'd rather play." "I know I'm going to lose this job, and I still can't stop."
 
-If you hear them, a brief screening tool can help. The Gaming Disorder Test (GDT) is a four-item measure developed to assess gaming disorder according to the WHO framework (Pontes et al., 2021). A screen gives you a structured starting point. **It doesn't make a diagnosis on its own.** Module 21 covers assessment and treatment when gaming is the clinical concern.
+If you hear them, a brief screening tool can help. The Gaming Disorder Test (GDT) is a four-item measure developed to assess gaming disorder according to the WHO framework (Pontes et al., 2021). A screen gives you a structured starting point. **It doesn't make a diagnosis on its own.** Module 22 covers assessment and treatment when gaming is the clinical concern.
 
 ### Documenting the History
 

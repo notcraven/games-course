@@ -29,6 +29,6 @@ Good cautions are specific:
 
 - **Screening:** who the game may not suit and why.
 - **Signs to slow down:** for example, a client staying up late for "one more day."
-- **Avoidance:** what to do if the game is crowding out other parts of life. Module 9 covers scheduling play alongside other activities, and Module 21 covers when gaming is the concern.
+- **Avoidance:** what to do if the game is crowding out other parts of life. Module 9 covers scheduling play alongside other activities, and Module 22 covers when gaming is the concern.
 
 **A guide without cautions is incomplete.** *Label: Practice-based.*

@@ -213,7 +213,7 @@ quiz:
         - {text: By hours alone}
         - {text: As addiction}
         - {text: They shouldn't be}
-      explanation: Module 21 covers assessment when gaming is the concern.
+      explanation: Module 22 covers assessment when gaming is the concern.
 
 case_return:
   intro: Return to Bashir and Colette after Bashir read his notes in the portal.
@@ -231,7 +231,7 @@ takeaways:
   - Document risk from games like any other risk, and leave other players' details out.
 
 closing: |
-  Good documentation makes game-informed work visible to everyone who reads the record, including the client. Module 21 turns to the times gaming itself is the clinical concern.
+  Good documentation makes game-informed work visible to everyone who reads the record, including the client. Module 21 turns to the next question: whether the work is helping.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.

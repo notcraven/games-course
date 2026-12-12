@@ -84,7 +84,7 @@ def link_chapters(html, current=None, root=""):
 
     def num_link(n):
         n = int(n)
-        if n == current or not 1 <= n <= 21:
+        if n == current or not 1 <= n <= 22:
             return str(n)
         return f'<a class="xref" href="{root}modules/{n:02d}/index.html">{n}</a>'
 
@@ -295,6 +295,7 @@ GAME_MODULES = {  # modules that discuss the game (three or more mentions, or a 
     "Elden Ring": [2, 5, 8, 20], "Stardew Valley": [19], "Animal Crossing": [20], "Disney Dreamlight Valley": [15],
     "Final Fantasy XIV": [3], "World of Warcraft": [6], "Celeste": [15], "Dragon Age": [6], "Mass Effect": [11],
     "Baldur's Gate 3": [17], "Red Dead Redemption 2": [11], "Tetris": [1, 2, 18], "Until Dawn": [18],
+    "Hades II": [21],
 }
 
 

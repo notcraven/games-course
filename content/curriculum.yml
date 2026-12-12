@@ -42,8 +42,9 @@ parts:
       - {number: 18, title: Trauma-Informed Game Choices, subtitle: "You can't save everyone", live: true}
   - number: 5
     title: The Clinician's Toolkit
-    blurb: Building your own companion guides, documenting the work, and knowing when gaming is the concern.
+    blurb: Building your own companion guides, documenting the work, measuring whether it helps, and knowing when gaming is the concern.
     modules:
       - {number: 19, title: Writing Your Own Companion Guide, subtitle: "A template for any game", live: true}
       - {number: 20, title: Documenting Game-Informed Interventions, subtitle: "Clinical language for game-based work", live: true}
-      - {number: 21, title: When Gaming Is the Clinical Concern, subtitle: "From comfort to avoidance", live: true}
+      - {number: 21, title: Measuring Whether It Works, subtitle: "What you carry back from each run", live: true}
+      - {number: 22, title: When Gaming Is the Clinical Concern, subtitle: "From comfort to avoidance", live: true}

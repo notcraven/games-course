@@ -53,7 +53,7 @@
   {
    "term": "Behavioral addiction",
    "definition": "A repeated behavior causing significant harm or distress that the person doesn't reduce and that persists over time.",
-   "context": "Exclude intense involvement without impairment, coping, or another better explanation. See Module 22."
+   "context": "Exclude intense involvement without impairment, coping, or another better explanation. See Module 23."
   },
   {
    "term": "Behavioral experiment",
@@ -64,6 +64,11 @@
    "term": "Bid for connection",
    "definition": "A small attempt to connect with someone, like a question, a joke, or a touch. Responses can turn toward, away, or against the bid (Gottman & DeClaire, 2001).",
    "context": "GTA VI's relationship meter makes bids and neglect visible. See Module 13."
+  },
+  {
+   "term": "Biographical disruption",
+   "definition": "Bury's term for how chronic illness can disrupt everyday life, the knowledge behind it, and a person's sense of their own life story.",
+   "context": "Losing a way of playing can be part of it. Test the idea with each client. See Module 19."
   },
   {
    "term": "Bull's-Eye Values Survey",
@@ -93,7 +98,7 @@
   {
    "term": "Companion guide",
    "definition": "A structured clinical guide to one game: content and safety notes, mechanics mapped to established skills with evidence labels, session ideas, cautions, and documentation language.",
-   "context": "Use the Companion Guide Template. See Module 19."
+   "context": "Use the Companion Guide Template. See Module 20."
   },
   {
    "term": "Content descriptors",
@@ -113,7 +118,7 @@
   {
    "term": "Core loop",
    "definition": "What a player does over and over in a game, minute to minute.",
-   "context": "Start a companion guide by describing it. See Module 19."
+   "context": "Start a companion guide by describing it. See Module 20."
   },
   {
    "term": "DEAR MAN",
@@ -124,6 +129,11 @@
    "term": "Digital therapeutic",
    "definition": "Software, including a game, designed and tested to treat a medical or psychological condition, sometimes authorized by a regulator such as the FDA.",
    "context": "EndeavorRx was the first game-based therapeutic the FDA authorized. See Module 2."
+  },
+  {
+   "term": "Disability-affirmative therapy",
+   "definition": "Olkin's case formulation template for working with disabled clients, used on top of the clinician's usual approach.",
+   "context": "Warns against both overinflating and underestimating the role of disability. See Module 19."
   },
   {
    "term": "Distress tolerance",
@@ -151,9 +161,14 @@
    "context": "See Module 2."
   },
   {
+   "term": "Energy management",
+   "definition": "Planning activity to stay within a person's energy limits instead of pushing through symptoms. Central to the 2021 NICE guideline for ME/CFS.",
+   "context": "Plan gaming like any other activity, with its energy cost in mind. See Module 19."
+  },
+  {
    "term": "Escape motive",
    "definition": "Playing to get away from painful feelings or problems.",
-   "context": "Strongly associated with gaming disorder symptoms. Ask what gaming helps the client avoid. See Module 22."
+   "context": "Strongly associated with gaming disorder symptoms. Ask what gaming helps the client avoid. See Module 23."
   },
   {
    "term": "ESRB rating",
@@ -238,12 +253,17 @@
   {
    "term": "Goal attainment scaling",
    "definition": "An individualized outcome measure in which the client and clinician write goals and describe in advance what different levels of outcome would look like, so progress can be scored.",
-   "context": "Pairs well with a standardized measure to track a skill practiced through a game. See Module 21."
+   "context": "Pairs well with a standardized measure to track a skill practiced through a game. See Module 22."
   },
   {
    "term": "Hindsight bias",
    "definition": "Judging past choices using information learned only afterward. Common in trauma-related guilt (Kubany & Manke, 1995).",
    "context": "Games with hidden information can make it visible. Ask what the client knew at the time. See Module 18."
+  },
+  {
+   "term": "Identity-first language",
+   "definition": "Language that names disability as part of identity, such as “disabled person” or “blind person,” in contrast to person-first language like “person with a disability.”",
+   "context": "Many disabled people prefer it. Ask the client and use their words. See Module 19."
   },
   {
    "term": "Informal mindfulness",
@@ -268,7 +288,7 @@
   {
    "term": "Internet gaming disorder",
    "definition": "The DSM-5-TR's proposed condition, listed in Section III as a condition for further study.",
-   "context": "ICD-11 lists gaming disorder as a diagnosis. See Module 22."
+   "context": "ICD-11 lists gaming disorder as a diagnosis. See Module 23."
   },
   {
    "term": "Interoception",
@@ -278,7 +298,7 @@
   {
    "term": "Loot box",
    "definition": "An in-game item bought with real money that contains randomized contents.",
-   "context": "Spending on loot boxes is linked to problem gambling severity. Ask about it. See Module 22."
+   "context": "Spending on loot boxes is linked to problem gambling severity. Ask about it. See Module 23."
   },
   {
    "term": "Masking",
@@ -323,12 +343,12 @@
   {
    "term": "Not on track",
    "definition": "A client whose progress on an outcome measure falls short of what's expected at that point in treatment.",
-   "context": "Routine outcome monitoring helps most for these clients. Check life events, support, motivation, and the alliance. See Module 21."
+   "context": "Routine outcome monitoring helps most for these clients. Check life events, support, motivation, and the alliance. See Module 22."
   },
   {
    "term": "Open notes",
    "definition": "Clients' online access to their clinicians' notes, often through a patient portal.",
-   "context": "Write every progress note as if the client will read it. See Module 20."
+   "context": "Write every progress note as if the client will read it. See Module 21."
   },
   {
    "term": "Personal virtual relationship",
@@ -343,7 +363,7 @@
   {
    "term": "Progress note",
    "definition": "The part of the clinical record documenting each session: services provided, the client's response, and progress toward the treatment plan.",
-   "context": "Put the skill, the game delivery, and the client's response here. See Module 20."
+   "context": "Put the skill, the game delivery, and the client's response here. See Module 21."
   },
   {
    "term": "Prolonged grief disorder",
@@ -358,7 +378,7 @@
   {
    "term": "Psychotherapy notes",
    "definition": "Under HIPAA, a mental health professional's notes on session conversation, kept separate from the record. They can't include diagnosis, treatment plan, symptoms, or progress.",
-   "context": "Most game-informed documentation belongs in the progress note instead. See Module 20."
+   "context": "Most game-informed documentation belongs in the progress note instead. See Module 21."
   },
   {
    "term": "Re-authoring",
@@ -373,7 +393,7 @@
   {
    "term": "Reliable change",
    "definition": "Change in a client's score that's larger than measurement error alone would explain.",
-   "context": "On the PHQ-9, a 5-point change is the minimal clinically important difference for one person. See Module 21."
+   "context": "On the PHQ-9, a 5-point change is the minimal clinically important difference for one person. See Module 22."
   },
   {
    "term": "Resourcing",
@@ -388,7 +408,7 @@
   {
    "term": "Routine outcome monitoring",
    "definition": "Giving clients a brief, validated measure at regular intervals, usually every session, and using the results in treatment. Also called progress feedback or measurement-based care.",
-   "context": "A check on whether practice-based game delivery is helping a particular client. See Module 21."
+   "context": "A check on whether practice-based game delivery is helping a particular client. See Module 22."
   },
   {
    "term": "Rupture repair",
@@ -418,7 +438,7 @@
   {
    "term": "SOAP note",
    "definition": "A progress note format with four parts: Subjective, Objective, Assessment, and Plan.",
-   "context": "Place the game where it does clinical work, often in the Plan. See Module 20."
+   "context": "Place the game where it does clinical work, often in the Plan. See Module 21."
   },
   {
    "term": "Spoon theory",

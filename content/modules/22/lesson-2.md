@@ -1,36 +1,40 @@
-## Assessing Gaming as a Concern
+## What Routine Outcome Monitoring Is
 
 !!! keypoints "Key points"
-    - Start with impact: work, sleep, relationships, money, health.
-    - Ask about control and priority in the client's own words.
-    - A brief screen like the Gaming Disorder Test can structure the conversation.
+    - Routine outcome monitoring means giving a brief measure regularly and using the results in treatment.
+    - The feedback goes to the clinician, and often to the client too.
+    - It's meant to catch clients who aren't improving as expected.
 
-When gaming might be the concern, start with impact. Ask about work or school, sleep, relationships, finances, health, and other interests. Then ask about control and priority: Has the client tried to play less? What happened? What has gaming replaced?
+Routine outcome monitoring (ROM) means asking clients to complete a brief, validated measure at regular intervals, usually every session, and feeding the results back into treatment. You'll also see it called progress feedback or measurement-based care.
 
-The Gaming Disorder Test (GDT), which Module 4 introduced, is a four-item measure based on the WHO framework (Pontes et al., 2021). Use it to start a conversation. **A screen doesn't make a diagnosis.**
+The goal is practical. Scores show you a client's trajectory, so you can notice when someone isn't improving as expected and change course while there's still time. Clients who aren't progressing as expected are called **not on track**.
 
-Keep Module 4's finding in mind: hours played aren't a good measure of well-being on their own. Ask what the hours cost.
+A meta-analysis of 24 studies looked at the two most studied ROM systems, the Partners for Change Outcome Management System (PCOMS) and the Outcome Questionnaire System. Two-thirds of the studies found that ROM-assisted therapy did better than treatment as usual from the same clinicians. Feedback reduced deterioration and nearly doubled rates of clinically significant or reliable change among clients predicted to have a poor outcome (Lambert et al., 2018).
 
-### What Is the Gaming For?
+**ROM's main job is spotting the clients who aren't getting better, early enough to do something about it.**
 
-!!! keypoints "Key points"
-    - Playing to escape painful feelings is strongly associated with gaming disorder symptoms.
-    - Escape motives point to what needs treatment underneath.
-    - Ask what gaming gives the client, and what it helps them avoid.
-
-A meta-analysis of 46 studies with more than 49,000 participants found that playing to escape was among the motives most strongly associated with gaming disorder symptoms, with correlations around .50 (Bäcklund et al., 2022). The studies were correlational, so they don't show that escape motives cause problems. Heterogeneity between studies was high.
-
-Clinically, the function matters. A client who plays to escape panic, grief, loneliness, or a job they dread may need treatment for those things. Reducing play without addressing them leaves the client with less coping and the same pain.
-
-**Ask what the game gives the client, and what it lets them avoid.** "When do you most want to play?" "What would you be feeling if you weren't playing right now?"
-
-### Look for What Else Is Going On
+### How Big the Effect Is
 
 !!! keypoints "Key points"
-    - Screen for depression, anxiety, ADHD, and substance use.
-    - Consider whether another condition better explains the gaming.
-    - Autistic clients may report more problematic-use symptoms. Module 16 covers this.
+    - The largest meta-analysis found a small effect on symptoms overall.
+    - Effects were somewhat larger for not-on-track clients, and larger again with structured problem-solving tools.
+    - Feedback was linked to less dropout.
 
-Problem gaming often sits alongside other conditions. Screen for depression, anxiety, ADHD, substance use, and suicide risk as you would with any client who presents with a behavior causing harm. If depression better explains the withdrawal into gaming, treat the depression, and track whether the gaming changes.
+The most comprehensive meta-analysis so far pooled 58 studies with 21,699 patients. Progress feedback had a small effect on symptom reduction compared with no feedback (d = 0.15), a similar effect for not-on-track cases (d = 0.17), and a small favorable effect on dropout (de Jong et al., 2021).
 
-Module 16 covered research showing autistic adults report more problematic-use symptoms on average, and that playing to escape was linked to more symptoms in autistic and non-autistic players alike. **Look at function and impairment before drawing conclusions from symptom counts.**
+Some systems add clinical support tools: structured checklists that help the clinician look for reasons a client isn't improving. A research review found that effects for not-on-track cases rose to roughly g = 0.36 to 0.53 when these tools were added. The same review noted that effects were smaller in more recent studies, studies outside the United States, and studies without the feedback system's developer as a co-author (Barkham et al., 2023).
+
+**The effect is small on average and larger for the clients who need it most.**
+
+### Where the Evidence Is Mixed
+
+!!! keypoints "Key points"
+    - A Cochrane review found no conclusive benefit and rated study quality low to moderate.
+    - One feedback system showed an effect in counseling settings and none in psychiatric settings.
+    - Most positive counseling-setting studies had researcher allegiance.
+
+A Cochrane review of 17 studies with 8,787 participants didn't find routine monitoring conclusively helpful for symptom outcomes, and it rated study quality low to moderate (Kendrick et al., 2016).
+
+A meta-analysis of 18 studies of PCOMS, with 2,910 participants, found a small overall effect (g = 0.27). Broken down by setting, there was no effect in psychiatric settings (g = 0.10) and a positive effect in counseling settings (g = 0.45). Almost all of the counseling-setting studies had a positive researcher allegiance and used the Outcome Rating Scale, part of PCOMS, as their only outcome measure. The authors say both may have biased those results, and heterogeneity was substantial (Østergård et al., 2020).
+
+**Measure because it helps you see what's happening, and expect a modest boost from the measuring itself.** The research supports ROM most clearly for clients who aren't improving. *Label: Emerging. Many trials, with small effects that vary by setting.*

@@ -1,13 +1,5 @@
-American Counseling Association. (2014). *ACA code of ethics*. American Counseling Association.
+Entertainment Software Rating Board. (n.d.). *Ratings guide*. https://www.esrb.org/ratings-guide/
 
-American Psychological Association. (2017). *Ethical principles of psychologists and code of conduct* (2002, amended effective June 1, 2010, and January 1, 2017). https://www.apa.org/ethics/code
+Hunicke, R., LeBlanc, M., & Zubek, R. (2004). *MDA: A formal approach to game design and game research* [Workshop paper]. AAAI Workshop on Challenges in Game AI (WS-04-04). https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/
 
-Cromer, R., Denneson, L. M., Pisciotta, M., Williams, H., Woods, S., & Dobscha, S. K. (2017). Trust in mental health clinicians among patients who access clinical notes online. *Psychiatric Services, 68*(5), 520–523. https://doi.org/10.1176/appi.ps.201600168
-
-Denneson, L. M., Chen, J. I., Pisciotta, M., Tuepker, A., & Dobscha, S. K. (2018). Patients' positive and negative responses to reading mental health clinical notes online. *Psychiatric Services, 69*(5), 593–596. https://doi.org/10.1176/appi.ps.201700353
-
-National Association of Social Workers. (2021). *NASW code of ethics*. https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English
-
-Office of the National Coordinator for Health Information Technology. (2020). 21st Century Cures Act: Interoperability, information blocking, and the ONC Health IT Certification Program. *Federal Register, 85*(85), 25642–25961.
-
-Weed, L. L. (1968). Medical records that guide and teach. *New England Journal of Medicine, 278*(11), 593–600. https://doi.org/10.1056/NEJM196803142781105
+Six, S. G., Byrne, K. A., Tibbett, T. P., & Pericot-Valverde, I. (2021). Examining the effectiveness of gamification in mental health apps for depression: Systematic review and meta-analysis. *JMIR Mental Health, 8*(11), e32199. https://doi.org/10.2196/32199

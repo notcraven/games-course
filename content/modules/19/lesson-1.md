@@ -1,32 +1,38 @@
-## What a Companion Guide Does
+## Disability in Your Caseload
 
 !!! keypoints "Key points"
-    - A companion guide connects one game to clinical work: what it contains, which skills it can support, and how to use it safely.
-    - A good guide labels evidence honestly, includes content and safety notes, and gives documentation language.
-    - This module walks through the Companion Guide Template using one example game.
+    - More than 1 in 4 U.S. adults report a disability.
+    - Many disabilities, like chronic pain or a learning disability, aren't visible.
+    - Disabled clients often meet discrimination, including in mental health care.
 
-Clients bring the games they love into therapy. When several clients play the same game, it helps to know it well, and a companion guide is a way to gather what you've learned in one place.
+Disability isn't a niche population. More than 1 in 4 U.S. adults report a disability. In CDC data, 13.9% of adults have serious difficulty with concentrating, remembering, or making decisions, 12.2% with walking or climbing stairs, 6.2% with hearing, and 5.5% with seeing, even with glasses (Centers for Disease Control and Prevention, 2024).
 
-A companion guide typically covers nine things, and the [Companion Guide Template](../../companion-guide-template.html) gives a section for each:
+Guidelines from the American Psychological Association (2022) note that many disabled people still meet blatant and subtle discrimination, including in mental health services. They also point out that people with invisible disabilities, like learning disabilities, brain injury, or chronic pain, may have trouble convincing others they have a disability at all.
 
-1. **Game basics:** what it is, how long it takes, and what it costs.
-2. **Content and safety notes:** what's in it and who it may not suit.
-3. **Core loop and mechanics:** what the player actually does.
-4. **Mechanics to skills:** which established skills the game can support, with evidence labels.
-5. **Questions for session.**
-6. **Session ideas.**
-7. **Cautions.**
-8. **Documentation language.**
-9. **References.**
+**You already have disabled clients, whether or not they've told you.** Some of them play games, and some of them play in ways you won't see unless you ask. *Label: Established.*
 
-**The template is also available as a Word file**, linked from the template page.
-
-### The Running Example
+### A Disability-Affirmative Frame
 
 !!! keypoints "Key points"
-    - This module uses Stardew Valley as its example.
-    - Every guide carries the same honest label for the game delivery.
+    - Disability-affirmative therapy is an overlay on your usual approach.
+    - The two common errors are overinflating the disability and underestimating it.
+    - The presenting problem may or may not be about the disability.
 
-Stardew Valley, released in 2016 by Eric Barone (ConcernedApe), is a farming game. The player inherits their late grandfather's run-down farm, grows crops, raises animals, befriends the townspeople, and helps restore the town's Community Center. Many clients play it to unwind.
+Olkin (2017) developed disability-affirmative therapy as a case formulation template that sits on top of whatever approach a clinician already uses. It names two common mistakes: making the disability the center of everything, and treating it as if it barely matters.
 
-**A guide is a clinical aid. It doesn't claim the game is therapy.** The skills in a guide may be Established. The game delivery is Practice-based, and the guide should say so.
+Both mistakes show up in game-informed work. A clinician might assume a wheelchair user's gaming is "compensation" for what they can't do offline. Another might talk about a client's raid schedule for weeks without asking how they play with one working hand.
+
+**Ask what the disability means in this client's life, and let the answer shape how much room it takes in the work.** *Label: Practice-based.*
+
+### Language
+
+!!! keypoints "Key points"
+    - Person-first ("person with a disability") and identity-first ("disabled person") are both respectful choices.
+    - Many disabled people and groups prefer identity-first language.
+    - Ask the client, and use what they use.
+
+Person-first language ("person with a disability") puts the person before the condition. Identity-first language ("disabled person," "blind person," "Deaf person") treats disability as part of identity, often with pride. Dunn and Andrews (2015) argue that psychologists should use identity-first language alongside person-first language, in response to the concerns of disability communities.
+
+APA Style treats both as acceptable and says the expressed preference of disabled people supersedes matters of style (American Psychological Association, n.d.). Some Deaf people culturally prefer "Deaf," capitalized, over "people with hearing loss."
+
+**Ask how the client describes themselves, and use their words.** This course uses both forms. *Label: Practice-based.*

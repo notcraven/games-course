@@ -200,6 +200,11 @@ SITEMAP = []   # pages search engines should index, collected as they render
 # Crawling stays allowed: search engines have to read a page to see its noindex tag.
 # Set to False when Cort's LLPC is issued and the course is ready to be found.
 HIDE_FROM_SEARCH = True
+# The footer's About the author link goes to Cort's practice site. Keep False until the LLPC is issued:
+# that page describes him as an LLPC.
+SHOW_AUTHOR_LINK = False
+AUTHOR_URL = "https://creativemodecounseling.com/about.html"
+CAPSTONE_MINUTES = (45, 60)  # keep in step with the time line in content/pages/capstone.md
 
 PAGE_DESCRIPTIONS = {
     "start-here.html": "What Co-op Mode covers, who it's for, how it handles evidence, and how to use the modules, reading settings, and saved progress.",
@@ -212,6 +217,7 @@ PAGE_DESCRIPTIONS = {
     "glossary.html": "Key terms for game-informed therapy, with definitions, clinical context, and links to the modules that cover each one.",
     "progress.html": "Your progress through Co-op Mode, saved in this browser, with options to save it to a file or move it to another device.",
     "search.html": "Search every lesson and the glossary of Co-op Mode.",
+    "capstone.html": "A capstone case for therapists: one adult client followed from intake to discharge, with questions at each stage and sample responses drawn from the course.",
     "references.html": "Every source cited in Co-op Mode in one alphabetical list, with links to the modules that cite each one.",
 }
 STEP_DESC = {
@@ -392,6 +398,7 @@ def build():
     site = cur["site"]
     env.globals["site"] = site
     env.globals["site_url"] = SITE_URL
+    env.globals["author_url"] = AUTHOR_URL if SHOW_AUTHOR_LINK else None
     modules = {}
     for part in cur["parts"]:
         for m in part["modules"]:
@@ -408,9 +415,15 @@ def build():
     def opt(name):
         f = CONTENT / name
         return f if f.exists() else None
+    def course_hours():
+        lo, hi = CAPSTONE_MINUTES
+        for f in sorted((CONTENT / "modules").glob("*/module.yml")):
+            nums = [int(x) for x in re.findall(r"\d+", yaml.safe_load(f.read_text(encoding="utf-8"))["time"])[:2]]
+            lo, hi = lo + nums[0], hi + nums[1]
+        return f"about {lo // 60} to {math.ceil(hi / 60)} hours"
     if opt("pages/start-here.md"):
         render("page.html", "start-here.html", title="Start Here", kicker="From Cort Craven",
-               body=md(opt("pages/start-here.md").read_text(encoding="utf-8"), root=""), page_id="start",
+               body=md(opt("pages/start-here.md").read_text(encoding="utf-8").replace("{{course_time}}", course_hours()), root=""), page_id="start",
                next_link={"href": "modules/01/index.html", "label": "Module 1: Why Games Belong in the Therapy Room"})
     if opt("pages/accessibility.md"):
         render("page.html", "accessibility.html", title="Accessibility Statement", kicker="About this site",
@@ -424,6 +437,10 @@ def build():
     if opt("pages/ethics-crosswalk.md"):
         render("page.html", "ethics-crosswalk.html", title="Ethics Codes Crosswalk", kicker="Reference",
                body=md(opt("pages/ethics-crosswalk.md").read_text(encoding="utf-8"), root=""), page_id="tool-crosswalk")
+    if opt("pages/capstone.md"):
+        render("page.html", "capstone.html", title="Capstone: Wren's Case", kicker="Capstone",
+               body=md(opt("pages/capstone.md").read_text(encoding="utf-8"), root=""), page_id="capstone",
+               next_link={"href": "progress.html", "label": "See your progress"})
     for part in cur["parts"]:
         p = CONTENT / f"pages/part-{part['number']}.md"
         part["has_intro"] = p.exists()
@@ -510,7 +527,7 @@ def build():
             nm = modules[later[0]]
             steps[-1]["next"] = {"slug": f"../{nm['slug']}/index", "title": f"Module {nm['number']}: {nm['title']}"}
         else:
-            steps[-1]["next"] = {"slug": "../../progress", "title": "See your progress"}
+            steps[-1]["next"] = {"slug": "../../capstone", "title": "Capstone: Wren's Case"}
         refs = (mdir / "references.md").read_text(encoding="utf-8") if (mdir / "references.md").exists() else ""
         for entry in [x.strip() for x in refs.split("\n\n") if x.strip()]:
             doi = re.search(r"doi\.org/(\S+)", entry)

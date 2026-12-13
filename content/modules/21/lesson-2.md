@@ -19,7 +19,7 @@
 
 For the example game, a few notes from the template:
 
-- **Basics:** farming and life simulation; single-player, with online co-op for up to four players; no fixed ending, so play can go on indefinitely.
+- **Basics:** farming and life simulation; single-player, with co-op for up to eight players on PC and up to four on most consoles (ConcernedApe, 2024; Stardew Valley Wiki, n.d.); no fixed ending, so play can go on indefinitely.
 - **Content:** the story starts with a grandfather's death; fishing, mining with light combat, and drinking at the town saloon.
 - **Online features:** co-op with friends or others.
 - **Time:** each day runs on a clock and ends when the character sleeps, which can make "one more day" easy.

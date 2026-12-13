@@ -941,3 +941,7 @@ html[data-rs-theme=light] .gm-cat{color:var(--purple)}
 .gm-mods dd a{font-weight:700}
 .gm-card:target{box-shadow:4px 4px 0 var(--yellow);outline:3px solid var(--yellow);outline-offset:2px}
 @media (max-width:760px){.gm-tools{grid-template-columns:1fr}}
+
+.model{margin:20px 0 28px;border:2px solid var(--line);border-radius:10px;padding:4px 18px}
+.model>summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.model[open]>summary{border-bottom:1px solid var(--line);margin-bottom:12px}

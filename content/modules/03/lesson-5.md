@@ -31,3 +31,24 @@ When a client describes harassment, respond the way you would to harassment anyw
 Module 1 covered the lens you bring to gaming in general. Content brings its own reactions. You might find a game's violence distasteful, its humor offensive, or its community unfamiliar. Those reactions are worth noticing.
 
 **What matters clinically is what the game means to your client.** If a client's game includes content you find hard, get curious about their experience of it and take your own reaction to consultation. That's the same ethical stance you'd take with any part of a client's life that's different from yours.
+
+### Telling a Client You Play
+
+!!! keypoints "Key points"
+    - Self-disclosure that shows similarity has been linked to better client ratings of the therapist and the session.
+    - Keep a disclosure brief, and bring the focus back to the client.
+    - Ask yourself whose need the disclosure serves.
+
+If you play games, sooner or later a client will mention one you know well. Saying "I play that too" can be a quick bridge.
+
+The research on therapist self-disclosure is mostly favorable. A meta-analysis of 53 experimental and quasi-experimental studies found that counselor self-disclosure had a favorable impact overall. Disclosures that showed similarity between client and counselor led to more favorable views of the counselor and more willingness to return (Henretty et al., 2014). In a naturalistic study of 52 therapy pairs at a university counseling center, the number of disclosures wasn't related to alliance or outcome, and disclosures that conveyed similarity were associated with fewer client symptoms and interpersonal problems after the session (Levitt et al., 2016). A qualitative meta-analysis of 21 studies found that self-disclosure was most often followed by positive processes, like a stronger relationship and new insight (Hill et al., 2018).
+
+The risk with a shared game is that the session drifts. Talk about bosses and builds is fun, and it can become a conversation about your play. A few habits help:
+
+- **Keep it brief.** "I've played it. What's it like for you?" says enough.
+- **Return the focus.** Bring the conversation back to what the game means to the client.
+- **Check the purpose.** Ask whether the disclosure serves the client's work or your own enthusiasm.
+- **Hold your opinions loosely.** Your view of a game, a character, or a playstyle can steer a client who wants your approval.
+- **Keep accounts separate.** Lesson 3.2 covers usernames, friend requests, and playing together.
+
+**A short disclosure can build rapport. Keep it short, and bring the focus back to the client.** *Label: Emerging for self-disclosure. Practice-based for disclosures about games.*

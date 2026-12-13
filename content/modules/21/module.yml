@@ -1,243 +1,243 @@
 number: 21
 part: 5
-title: Documenting Game-Informed Interventions
-subtitle: Clinical language for game-based work
-time: About 45 to 60 minutes (15 to 20 reading, 30 to 40 practice and reflection)
+title: Writing Your Own Companion Guide
+subtitle: A template for any game
+time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
 
 objectives:
-  - Explain why game-informed notes need to make sense to readers who haven't played the game.
-  - Write progress notes that name the skill first, the game delivery second, and the client's response.
-  - Translate common game terms into clinical language.
-  - Distinguish progress notes from psychotherapy notes, and write notes with the client as a likely reader.
-  - Document informed consent, treatment plan objectives, and medical necessity for game-informed work.
-  - Document risk that comes up through games, and leave out what doesn't belong in the record.
+  - Describe what a companion guide covers, using the Companion Guide Template.
+  - Play a game with a guide in mind, check facts against dated sources, and record content, online, and spending features.
+  - Map mechanics to metaphors and established skills, labeling the skill's evidence and the game delivery separately.
+  - Write opening, mechanic, and bridge questions, structured session ideas, and specific cautions.
+  - Review a guide for accuracy, honest labels, safety, and client privacy before using or sharing it.
+  - Include documentation language in every guide.
 
 opening: |
-  Bashir is 40 and in treatment for depression. Most mornings he checks on his island in Animal Crossing: New Horizons before work, and his therapist, Colette, has been using that routine to help him schedule small activities in the rest of his day. It's working. He's back to walking in the evenings.
+  Hollis is a therapist in a group practice. This month, three of his adult clients have mentioned Stardew Valley. One plays to calm down after work, one plays with her sister across the country, and one stays up until 2 a.m. "finishing one more day."
 
-  Then Bashir reads his notes in the patient portal. "You made it sound like we just chat about my island," he tells Colette. "That's not what we've been doing."
+  Hollis has never played it. He wonders whether he should learn it, and how to turn what he learns into something he and his colleagues can use.
 
-  He's right. Colette's notes say things like "discussed client's game." This module is about writing notes that show the work.
+  This module walks through building a companion guide, with Stardew Valley as the example.
 
 lessons:
   - slug: lesson-1
-    title: Why game-informed notes need care
-    summary: Who reads your notes, and the habit from Module 2.
+    title: What a companion guide does
+    summary: The nine sections of a companion guide, and the running example.
     check:
-      prompt: What should a reader who has never played the game be able to tell from your note?
+      prompt: What label should a companion guide give the game delivery?
       options:
-        - text: What clinical work happened and how the client responded
-          feedback: The skill and the response carry the note.
+        - text: Practice-based
+          feedback: The skill may be Established. The game delivery is Practice-based.
           correct: true
-        - text: How the game works
-          feedback: The reader doesn't need game detail.
-        - text: Which level the client reached
-          feedback: That's game detail with no clinical meaning on its own.
+        - text: Established
+          feedback: Game delivery hasn't been tested.
+        - text: No label needed
+          feedback: Honest labels are part of every guide.
   - slug: lesson-2
-    title: Note formats and clinical language
-    summary: SOAP and DAP notes, translating game terms, and quoting the client.
+    title: Play it and check it
+    summary: Playing with a guide in mind, checking dated sources, and noting content and features.
     check:
-      prompt: How would you document a client's "rage quit"?
+      prompt: Why should you date the sources in a guide?
       options:
-        - text: Stopped the activity abruptly when frustrated
-          feedback: Clinical language first keeps the note readable.
+        - text: Games change through updates after release
+          feedback: A guide written before an update can be out of date.
           correct: true
-        - text: “Rage quit” with no explanation
-          feedback: Many readers won't know the term.
-        - text: Leave it out
-          feedback: It may be clinically useful. Translate it.
+        - text: It's required by the rating board
+          feedback: It's about keeping the guide accurate.
+        - text: It isn't necessary
+          feedback: Games change, so dates matter.
   - slug: lesson-3
-    title: Progress notes and psychotherapy notes
-    summary: What HIPAA separates, clients reading their notes, and what builds trust.
+    title: Mapping mechanics to skills
+    summary: The MDA framework, honest mapping, and an example table.
     check:
-      prompt: Where does the skill, the game delivery, and the client's response belong?
+      prompt: What did Six et al. (2021) find about gamified depression apps?
       options:
-        - text: In the progress note
-          feedback: Psychotherapy notes can't hold treatment or progress summaries.
+        - text: Adding game elements didn't make them more effective
+          feedback: The skill does the work.
           correct: true
-        - text: In psychotherapy notes
-          feedback: The definition excludes treatment plans, symptoms, and progress.
-        - text: Nowhere
-          feedback: The record needs to reflect the services provided.
+        - text: Game elements doubled their effect
+          feedback: Gamification didn't improve effectiveness.
+        - text: Apps don't help depression
+          feedback: The question was about the game elements.
   - slug: lesson-4
-    title: Consent, plans, and medical necessity
-    summary: Documenting consent, writing goals, and tying sessions to the plan.
+    title: Questions, sessions, and cautions
+    summary: Three kinds of questions, a session structure, and specific cautions.
     check:
-      prompt: Where does the game belong in a treatment plan?
+      prompt: Which is a bridge question?
       options:
-        - text: In the interventions
-          feedback: The goal and objective describe change in the client's life.
+        - text: “Where does your energy go on a real Tuesday?”
+          feedback: It moves from the game to the client's life.
           correct: true
-        - text: As the goal
-          feedback: The goal should be about symptoms and functioning.
-        - text: It shouldn't appear at all
-          feedback: Naming it as part of the intervention is accurate.
+        - text: “What do you like doing on your farm?”
+          feedback: That's an opening question.
+        - text: “What do you do when your energy bar gets low?”
+          feedback: That's a mechanic question.
   - slug: lesson-5
-    title: Risk, privacy, and a final check
-    summary: Documenting risk from games, what to leave out, and five questions.
+    title: Checking and sharing your guide
+    summary: A review checklist, client privacy, and documentation language.
     check:
-      prompt: How should you refer to another player in a note?
+      prompt: What should never appear in a shared companion guide?
       options:
-        - text: As “another player,” without a username
-          feedback: Other players didn't consent to being in the record.
+        - text: Details that could identify a client
+          feedback: Keep client stories out without consent and supervision guidance.
           correct: true
-        - text: By their username
-          feedback: That puts someone else's identifying information in the chart.
-        - text: By attaching a screenshot
-          feedback: Describe what you saw in words.
+        - text: References
+          feedback: References belong in every guide.
+        - text: Cautions
+          feedback: Cautions are essential.
 
 practice:
-  intro: Each scenario shows a documentation decision. Choose one to see what it communicates.
+  intro: Each scenario shows a decision you might face while writing or using a companion guide. Choose one to see what it communicates.
   scenarios:
-    - title: The short note
-      setup: You used a client's Elden Ring boss fight to practice a thought record. Your draft note says, “Talked about Elden Ring.”
+    - title: Never played it
+      setup: Hollis has never played Stardew Valley and wants to write a guide this week.
       options:
-        - text: Keep it. You'll remember what it means.
-          feedback: Other readers won't, and the record doesn't show the service.
-        - text: Name the skill, describe the game example briefly, and record the client's response.
-          feedback: Your note now shows the clinical work.
+        - text: Write it from online summaries.
+          feedback: You'll miss how the game feels and where the hard content is.
+        - text: Play the first few hours, note the core loop and content, and check facts against dated sources.
+          feedback: You learn the game and keep the guide accurate.
           best: true
-        - text: Write a full summary of the boss fight.
-          feedback: The reader needs only the clinical point.
-    - title: The private notes
-      setup: A colleague keeps all game-related details, including the treatment plan, in separate psychotherapy notes so clients can't see them.
+        - text: Ask his clients to explain it and write that down.
+          feedback: Clients aren't your research team, and that risks privacy.
+    - title: The big claim
+      setup: A colleague's draft guide says, “Stardew Valley treats depression.”
       options:
-        - text: Do the same.
-          feedback: Psychotherapy notes can't hold the treatment plan, symptoms, or progress.
-        - text: Explain that the clinical work belongs in the progress note, and suggest checking policy.
-          feedback: You're accurate and collegial.
+        - text: Leave it. The game is relaxing.
+          feedback: That overstates the evidence.
+        - text: Suggest rewording it to name the skill, like activity scheduling, with the skill's evidence and a Practice-based label for the game.
+          feedback: You keep the guide honest.
           best: true
-        - text: Ignore it.
-          feedback: The record may not reflect the services provided.
-    - title: The hours
-      setup: A client plays about five hours a night. You're writing the assessment.
+        - text: Delete the guide.
+          feedback: The guide can be fixed.
+    - title: One more day
+      setup: A client stays up until 2 a.m. playing, and you're writing the cautions section.
       options:
-        - text: “Client is addicted to video games.”
-          feedback: That's a judgment, and it may not be accurate.
-        - text: Describe the hours and their impact on sleep, work, and relationships.
-          feedback: You're factual and clinically useful.
+        - text: Skip cautions. Everyone likes this game.
+          feedback: A guide without cautions is incomplete.
+        - text: Note that the day-by-day structure can make late nights easy, and point to screening for sleep and avoidance.
+          feedback: Your caution is specific and useful.
           best: true
-        - text: Leave gaming out.
-          feedback: It may matter clinically.
-    - title: The username
-      setup: A client shows you threats from another player, with the username visible.
+        - text: Say the game is dangerous.
+          feedback: That overstates the risk.
+    - title: A great story
+      setup: You want to include a client's moving story about their farm in a guide you'll share online.
       options:
-        - text: Record the username in case it's needed.
-          feedback: That puts someone else's identifying details in the chart.
-        - text: Document the threats, your assessment, and the plan, referring to “another player.”
-          feedback: You document the risk and protect others' privacy.
+        - text: Include it with the name changed.
+          feedback: Disguised details can still identify a client.
+        - text: Leave client stories out, and describe the idea in general terms.
+          feedback: You protect client privacy.
           best: true
-        - text: Save the screenshot to the record.
-          feedback: Describe it in words.
-    - title: The portal
-      setup: A client reads a note that says they “spent the session talking about games” and feels dismissed.
+        - text: Include it. It's inspiring.
+          feedback: Privacy comes first.
+    - title: Patch day
+      setup: A major update changes how a mechanic in your guide works.
       options:
-        - text: Explain that notes are just paperwork.
-          feedback: That dismisses the client again.
-        - text: Acknowledge it, talk about what the sessions involved, and write future notes that reflect the work.
-          feedback: You repair the rupture and improve your notes.
+        - text: Update the guide and the date you checked.
+          feedback: You keep the guide accurate.
           best: true
-        - text: Stop writing about games.
-          feedback: The record should reflect the services provided.
+        - text: Ignore it. The old version was fine.
+          feedback: Your guide is now wrong.
+        - text: Delete the section.
+          feedback: Updating is usually better.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: What does the ACA Code ask of documentation?
+    - prompt: Which is one of the nine sections of a companion guide?
       options:
-        - {text: That it's sufficient and timely and accurately reflects progress and services, correct: true}
-        - {text: That it's as brief as possible}
-        - {text: That it uses the client's exact words}
-        - {text: That it's kept only on paper}
-      explanation: See A.1.b.
-    - prompt: In what order should a game-informed note describe the work?
+        - {text: Content and safety notes, correct: true}
+        - {text: Client testimonials}
+        - {text: Purchase links}
+        - {text: High scores}
+      explanation: Every guide includes content, online, and spending features.
+    - prompt: What should you do before writing a guide?
       options:
-        - {text: "Skill, delivery, what you said, what happened", correct: true}
-        - {text: "Game, level, score, mood"}
-        - {text: "Delivery, then skill"}
-        - {text: Only the client's response}
-      explanation: The habit from Module 2.
-    - prompt: Where does the game belong in a SOAP note?
+        - {text: Play enough to know the core loop and content, correct: true}
+        - {text: Finish the whole game}
+        - {text: Read only reviews}
+        - {text: Nothing}
+      explanation: You don't need to finish a 60-hour game.
+    - prompt: What does the ESRB provide?
       options:
-        - {text: "Where it does clinical work, as the client's example or the delivery", correct: true}
-        - {text: Only in the Subjective section}
-        - {text: As a separate section}
-        - {text: Nowhere}
-      explanation: Keep game detail to what serves the clinical point.
-    - prompt: What should you do with a game term a reader won't know?
+        - {text: An age rating with content descriptors and interactive elements, correct: true}
+        - {text: A clinical rating}
+        - {text: A difficulty score}
+        - {text: A price guide}
+      explanation: Add what you saw yourself.
+    - prompt: In the MDA framework, what are mechanics?
       options:
-        - {text: "Lead with clinical language, and add the game term once if it helps", correct: true}
-        - {text: Use the game term alone}
-        - {text: Always leave it out}
-        - {text: Link to a game wiki}
-      explanation: A quoted client phrase can stay in quotation marks.
-    - prompt: What can HIPAA psychotherapy notes not include?
+        - {text: The rules and systems of the game, correct: true}
+        - {text: How the game feels}
+        - {text: The graphics}
+        - {text: The story}
+      explanation: Start a guide with mechanics because they're concrete.
+    - prompt: What should each row of a mechanics-to-skills table include?
       options:
-        - {text: "The treatment plan, symptoms, and progress", correct: true}
-        - {text: The clinician's private impressions}
-        - {text: Analysis of session content}
-        - {text: Anything written by hand}
-      explanation: Those belong in the progress note.
-    - prompt: What did Denneson et al. (2018) find most often upset clients reading their notes?
+        - {text: "The mechanic, metaphor, skill, skill's evidence, and game delivery label", correct: true}
+        - {text: Just the mechanic}
+        - {text: The game's price}
+        - {text: A client's name}
+      explanation: Label the skill and the game delivery separately.
+    - prompt: In Stardew Valley, what can the energy bar support talking about?
       options:
-        - {text: The notes made their problems seem smaller than they were, correct: true}
-        - {text: The notes were too long}
-        - {text: The notes used their names}
-        - {text: The notes mentioned games}
-      explanation: Make sure the note reflects how hard things are.
-    - prompt: Which builds trust when clients read their notes?
+        - {text: Pacing and activity scheduling, correct: true}
+        - {text: Exposure therapy}
+        - {text: Diagnosis}
+        - {text: Medication}
+      explanation: Modules 5 and 9 cover these skills.
+    - prompt: What are the parts of a session idea in the template?
       options:
-        - {text: "Accuracy, showing you listened, and recognizing strengths", correct: true}
-        - {text: Copied-and-pasted text}
-        - {text: Diagnoses the client hasn't heard}
-        - {text: A neutral template for every client}
-      explanation: Cromer et al. (2017) found errors and generic notes eroded trust.
-    - prompt: How should a treatment plan objective be written?
+        - {text: "Objective, setup, in-game task, reflection questions, real-world step", correct: true}
+        - {text: Title and score}
+        - {text: Hours and price}
+        - {text: Diagnosis and code}
+      explanation: Each idea ends with a real-world step.
+    - prompt: What makes a caution useful?
       options:
-        - {text: In terms of change in the client's life, correct: true}
-        - {text: In terms of progress in the game}
-        - {text: As a list of games}
-        - {text: Without measurement}
-      explanation: The game belongs in the interventions.
-    - prompt: How is a risk disclosed through a game documented?
+        - {text: "It's specific about who, when, and what to do", correct: true}
+        - {text: It's vague}
+        - {text: It says games are dangerous}
+        - {text: It's optional}
+      explanation: Include screening, signs to slow down, and avoidance.
+    - prompt: How should client stories be handled in a shared guide?
       options:
-        - {text: "Like any other disclosure: what was said, your assessment, and what you did", correct: true}
-        - {text: As game content only}
-        - {text: With a screenshot attached}
-        - {text: It isn't documented}
-      explanation: A risk is a risk, whatever screen it appeared on.
-    - prompt: How should concerns about the amount of gaming be documented?
+        - {text: Left out without consent and supervision guidance, correct: true}
+        - {text: Included with names changed}
+        - {text: Included with permission from a colleague}
+        - {text: Included if inspiring}
+      explanation: Disguised details can still identify a client.
+    - prompt: What should a guide's sample note name?
       options:
-        - {text: "In terms of impact on sleep, work, relationships, and other activities", correct: true}
-        - {text: By hours alone}
-        - {text: As addiction}
-        - {text: They shouldn't be}
-      explanation: Module 23 covers assessment when gaming is the concern.
+        - {text: "The skill, the game delivery, and the client's response", correct: true}
+        - {text: The client's score}
+        - {text: The game's price}
+        - {text: Nothing}
+      explanation: Module 22 goes deeper on documentation.
 
 case_return:
-  intro: Return to Bashir and Colette after Bashir read his notes in the portal.
+  intro: Three of Hollis's clients play Stardew Valley for different reasons, and he's never played it. Return to his guide.
   questions:
-    - How might Colette rewrite “discussed client's game” to show the behavioral activation work?
-    - How could she respond to Bashir's feedback in session?
-    - What would a treatment plan objective for Bashir look like, and where would Animal Crossing appear?
+    - What would Hollis need to do before writing the content and safety section?
+    - Which Stardew Valley mechanics might he map to established skills, and how would he label them?
+    - What caution would he write with the client who stays up until 2 a.m. in mind, without including that client's details?
 
 takeaways:
-  - Write game-informed notes so a reader who has never played the game can see the clinical work.
-  - Name the skill first, the delivery second, then what you told the client and what happened.
-  - Lead with clinical language and add game terms once, if they help.
-  - Put the clinical work in the progress note, and write it as if the client will read it.
-  - Document consent, keep the game in the interventions, and tie each session to the plan.
-  - Document risk from games like any other risk, and leave other players' details out.
+  - A companion guide gathers what you know about a game into nine sections, from basics to references.
+  - Play first, check facts against dated sources, and record content, online, and spending features.
+  - Map mechanics to established skills, and label the skill and the game delivery separately.
+  - Write opening, mechanic, and bridge questions, structured session ideas, and specific cautions.
+  - Keep client details out, get a peer review, and update the guide as games change.
+  - Include documentation language in every guide.
 
 closing: |
-  Good documentation makes game-informed work visible to everyone who reads the record, including the client. Module 22 turns to the next question: whether the work is helping.
+  A companion guide turns what you learn from one client's favorite game into something you and your colleagues can use with care. Module 22 turns to documenting game-informed interventions.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
   questions:
-    - Look at a recent note about a client's gaming. Would someone who's never played the game know what you did?
-    - Which game terms do you use in notes that a reader might not know?
-    - How would you feel if your client read your last note about them?
-    - How does your setting handle psychotherapy notes and client portal access?
-    - What would you change in your notes after this module?
+    - Which game comes up most often with your clients? What do you know about it?
+    - What would you need to learn to write a guide for it?
+    - Which mechanics in that game connect to skills you already use?
+    - What cautions would you include?
+    - Who could review your guide?

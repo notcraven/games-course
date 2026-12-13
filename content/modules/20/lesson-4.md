@@ -1,34 +1,40 @@
-## Questions, Sessions, and Cautions
+## Adult Family Members
 
 !!! keypoints "Key points"
-    - Write three kinds of questions: opening, mechanic, and bridge.
-    - Give each session idea an objective, setup, task, reflection questions, and a real-world step.
-    - Write cautions that tell a colleague when not to use the game.
+    - Gaming can connect adult siblings, adult children, and their parents.
+    - Shared households bring conflicts over noise, money, and shared spaces.
+    - Treat adult family members as adults negotiating a shared life.
 
-**Questions** move from the game to the client's life:
+Gaming shows up in adult families too. Adult siblings keep a weekly online session going across states. An adult child and a parent play the same mobile game and trade tips. Wang et al. (2018) found that family co-play went with more family satisfaction and closeness, though their sample was parents reporting on their own families.
 
-- **Opening:** "What do you like doing on your farm?"
-- **Mechanic:** "What do you do when your energy bar gets low?"
-- **Bridge:** "Where does your energy go on a real Tuesday?"
+Shared households bring their own conflicts: an adult child gaming late in a parent's home, roommates sharing a TV, spending on a shared credit card. These are negotiations between adults, and the same skills apply as with any household conflict, like DEAR MAN from Module 12 or the bids from Module 13.
 
-**Session ideas** follow one structure. An example:
+**Treat family conflict about gaming as a negotiation between adults with their own needs.** *Label: Practice-based.*
 
-- **Objective:** notice energy limits and plan around them.
-- **Setup:** talked about in session; the client plays at home as usual.
-- **In-game task:** notice which tasks you do first when energy is full, and what you skip when it's low.
-- **Reflection questions:** "What did you choose to spend energy on? What did you leave for tomorrow?"
-- **Real-world step:** plan tomorrow's three most important tasks for the time your energy is highest.
-
-### Writing Cautions
+### When the Client Is a Worried Parent
 
 !!! keypoints "Key points"
-    - Cautions protect clients and help colleagues use your guide well.
-    - Include screening, signs to slow down, and what to do if play becomes avoidance.
+    - Your client is the parent, and the teen isn't in your care.
+    - In a review of 27 studies, no type of parental mediation was consistently linked to less problematic screen use.
+    - Family cohesion went with fewer problems, and family conflict with more.
 
-Good cautions are specific:
+Sometimes an adult client is worried about their teenager's gaming. Your client is the parent. You can help them think through their worry, their relationship with their teen, and their own responses. If the teen needs assessment or treatment, refer to a clinician who works with adolescents.
 
-- **Screening:** who the game may not suit and why.
-- **Signs to slow down:** for example, a client staying up late for "one more day."
-- **Avoidance:** what to do if the game is crowding out other parts of life. Module 9 covers scheduling play alongside other activities, and Module 23 covers when gaming is the concern.
+Parents often reach for rules first. Nielsen et al. (2019) reviewed 27 publications on parental mediation and adolescents' problematic internet use and problematic online gaming. No type of mediation, whether restricting, talking with the teen about their use, or co-playing, was consistently linked to lower or higher rates of problematic use. Doing nothing tended to make problems worse. Across studies, family cohesion went with fewer problems and family conflict with more.
 
-**A guide without cautions is incomplete.** *Label: Practice-based.*
+That gives you a direction for work with the parent. Rules can help, but the research points to the relationship as the more consistent factor. Help the parent stay curious about what the game gives their teen, talk without criticism, and lower the temperature of conflict at home.
+
+**Help a worried parent invest in the relationship along with the rules.** Module 24 covers when gaming itself is the concern. *Label: Emerging. A systematic review of survey studies.*
+
+### Using Games as Shared Ground
+
+!!! keypoints "Key points"
+    - A parent can learn about the game from the teen.
+    - Asking to be taught can lower defensiveness.
+    - The parent doesn't have to like the game.
+
+One practical step for a worried parent is to ask the teen to teach them the game. Watching, asking questions, and being bad at it can open conversations that arguments about screen time close down. The parent doesn't need to enjoy the game. The goal is to understand what it means to their teen.
+
+The same move works between adults. An adult client who feels shut out by a sibling's or partner's gaming can ask to watch or learn.
+
+**Asking to be taught is a bid for connection with low stakes.** *Label: Practice-based.*

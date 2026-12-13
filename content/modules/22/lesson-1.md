@@ -1,42 +1,43 @@
-## When a Session Feels Good
+## Why Game-Informed Notes Need Care
 
 !!! keypoints "Key points"
-    - A lively, engaged session can feel like progress without being progress.
-    - Game-informed sessions can be especially enjoyable for both people in the room.
-    - Your sense of how a client is doing needs a second source.
+    - Your notes need to show the clinical work, whatever the delivery.
+    - Other clinicians, payers, and clients may read them, and most of them haven't played the game.
+    - Build on the Module 2 habit: skill, delivery, what you said, what happened.
 
-Jonah's sessions feel like they're working. He shows up, he talks, he laughs. He tells Nadia about runs in Hades II, and they connect each one to the CBT work on trying again after failure. Nadia leaves most sessions with the sense that something good is happening.
+The ACA Code asks counselors to keep documentation that's sufficient and timely enough to support the delivery and continuity of services, and to take reasonable steps so the record accurately reflects the client's progress and the services provided (American Counseling Association, 2014, A.1.b). Social workers and psychologists have matching standards on records: NASW 3.04(a) and 3.04(b) (National Association of Social Workers, 2021) and APA 6.01 (American Psychological Association, 2017). That applies to game-informed work the same way it applies to anything else you do.
 
-Then the PHQ-9 says Jonah's depression hasn't moved.
+The trouble is that game language doesn't travel well. A note that says "Client talked about Animal Crossing for most of the session, seemed to enjoy it" tells a reader almost nothing. Was this treatment, rapport, or small talk? What skill was practiced? Did anything change?
 
-That gap between how a session feels and how a client is doing is the subject of this module. Earlier modules taught you to bring a client's games into evidence-based work. This one asks how you'll know whether that work is helping this particular client.
+**Write so a reader who has never played the game can see the clinical work.**
 
-**A good session and a good outcome can come apart, and from inside the room it's hard to tell when they have.**
-
-### What Clinicians Notice
+### Who Reads Your Notes
 
 !!! keypoints "Key points"
-    - In one study, therapists rated 3 of 550 clients as likely to leave treatment worse off. Forty did.
-    - Only one of the three predictions was correct.
-    - A questionnaire scored against expected progress did much better.
+    - Clinicians who see the client after you need to know what helped.
+    - Payers and auditors look for a clinical service tied to the treatment plan.
+    - Clients may read their own notes, and Lesson 3 covers that.
 
-In a study at a university clinic, 40 therapists, half of them trainees and half experienced professionals, were asked at the end of each session whether they thought the client would leave treatment worse off than when they started. Over three weeks they made predictions for 550 clients and flagged three. Forty of the 550 clients did leave treatment worse off, and only one of the three predictions was right (Hannan et al., 2005; Lambert, 2015).
+Think about the people who might open the record:
 
-In the same study, a questionnaire scored against each client's expected progress identified 36 of the 40 clients who got worse (Lambert, 2015).
+- **A future clinician** who picks up the case and wants to know what worked.
+- **A payer or auditor** checking that the session was a clinical service connected to the treatment plan.
+- **A supervisor** reviewing your work.
+- **The client**, who in many settings can read their notes online. Lesson 3 covers what that means for how you write.
 
-**Clinical judgment tends to miss clients who are getting worse.** Experience didn't fix it: the one correct prediction came from a trainee (Lambert, 2015).
+None of these readers needs to know how the game works in detail. **Each of them needs the skill, the reason for using the game, and the client's response.**
 
-### Why Game-Informed Work Needs a Check
+### The Habit From Module 2
 
 !!! keypoints "Key points"
-    - Game delivery is Practice-based, so you have no study telling you it works for this client.
-    - Sessions about a client's favorite game can feel engaging whether or not symptoms change.
-    - Few clinicians use standardized progress measures regularly.
+    - Skill first, in standard clinical language.
+    - Delivery second, briefly.
+    - Then what you told the client and what happened.
 
-Module 2 explained why delivering a skill through a game is usually labeled Practice-based: the skill has research behind it, and the game delivery doesn't. That leaves you without a study to lean on. Your own data for this client is the closest thing you'll have.
+Module 2 introduced a simple order for documenting game-informed work: name the skill, describe the delivery, note what you told the client, and record what happened. This module builds that habit into note formats, treatment plans, and the situations that make documentation harder.
 
-Game-informed sessions add a specific risk. Talking about a game the client loves is fun, for both of you. Energy and rapport are good signs for the alliance. They don't tell you whether the depression is lifting.
+Here's the weak note from above, rewritten:
 
-Measuring progress isn't common practice. In a national survey of 504 clinicians, only 13.9% used standardized progress measures at least monthly, and 61.5% never used them, even though attitudes toward monitoring were generally positive (Jensen-Doss et al., 2018a).
+> Practiced behavioral activation (activity scheduling). Used client's daily routine in Animal Crossing: New Horizons, where in-game shops and events follow the real clock, as a model for scheduling one valued activity per day. Discussed that the skill is well supported and the game framing is a practice-based teaching tool. Client scheduled three activities for the coming week and rated current mood 4/10.
 
-**If the delivery is Practice-based, measuring outcomes is how you find out whether it's working for this client.** *Label: Practice-based.*
+**The game shows up once, as the delivery. The skill and the response carry the note.**

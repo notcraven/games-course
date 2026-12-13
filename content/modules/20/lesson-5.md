@@ -1,30 +1,42 @@
-## Checking and Sharing Your Guide
+## Friends and Online Groups
 
 !!! keypoints "Key points"
-    - Review your guide against a checklist before you use or share it.
-    - Never include details that could identify a client.
-    - Date the guide and update it as games and research change.
+    - For some clients, the most important gaming relationships are with friends and online groups.
+    - In one study, players motivated by social connection and team play were most likely to carry online friendships offline.
+    - Treat guilds, raid teams, and co-op partners as real relationships.
 
-Before using or sharing a guide, check it:
+For some clients, the most important relationships in gaming are friends: a guild, a raid team, a long-distance friend who logs on every Sunday. Domahidi et al. (2014) found that players with a strong motive to build social connections, and who liked playing in a team, were the most likely to move relationships from online to offline contact.
 
-- **Facts:** every game detail checked against a current source, with dates.
-- **Research:** every clinical claim cited, with full references.
-- **Labels:** each skill's evidence and the game delivery labeled separately.
-- **Content and safety:** rating, content you saw, online and spending features, and who it may not suit.
-- **Cautions:** screening, signs to slow down, and avoidance.
-- **Privacy:** no client stories or details, even disguised ones, without consent and supervision guidance.
-- **Peer review:** a colleague or supervisor has read it.
+These relationships can matter as much as any others. A guild that falls apart, a friend who stops logging on, or being removed from a group can be a real loss. A client who leaves a toxic raid team may need help with the same boundary work as leaving any unhealthy group.
 
-### Documentation Language
+**Ask about gaming friendships the way you'd ask about any friendship.** *Label: Emerging for the study. Practice-based for the clinical use.*
+
+### Conflict Inside the Group
 
 !!! keypoints "Key points"
-    - Include a sample note in every guide.
-    - Name the skill, the game delivery, and the client's response.
+    - Group conflicts over loot, schedules, leadership, and blame can mirror patterns elsewhere.
+    - Modules 6 and 13 offer ways to read them.
+    - Help the client choose a response that fits their values.
 
-A sample note for the Stardew Valley guide:
+Group games have built-in friction: who gets the reward, who leads, who's to blame for a failed attempt, how many nights a week the group expects. A client who always takes the blame for a wipe, or who can't say no to an extra raid night, may be showing a pattern you'll recognize from their work or family life.
 
-> Behavioral activation using Stardew Valley's energy bar as a shared reference. Client identified spending "full energy" on tasks for others and leaving her own errands for when she's depleted. Planned three priority tasks for her highest-energy morning hours. Plan: review what got done and how energy felt.
+Module 6 covers playstyle as clinical data, and Module 13 covers relational patterns. Use them here. Then help the client choose a response that fits their values, like Module 12's work on saying no.
 
-**A good guide saves you work later.** Module 21 goes deeper on documenting game-informed work.
+**Conflict in a gaming group is relational material.** *Label: Practice-based.*
 
-*The skills in a guide may be Established. The game delivery is Practice-based.*
+### Cautions and Documentation
+
+!!! keypoints "Key points"
+    - Games and accounts can be used to monitor or control a partner.
+    - Keep other people's identifying details out of the record.
+    - In conjoint work, document who attended and what each person agreed to.
+
+A few cautions run through this module:
+
+- **Control through games.** Watch for a partner checking someone's play history, controlling access to accounts or consoles, or controlling money spent on games. Ask about it when you screen for safety.
+- **Other people's privacy.** Module 22 covers keeping other players' usernames and identifying details out of notes. The same applies to family members and friends who aren't your clients.
+- **Conjoint documentation.** Record who attended, the focus, and what each person agreed to try.
+
+> Conjoint session with client and partner. Focus: recurring conflict about client's evening gaming and partner's sense of being disconnected. Each partner identified the underlying want (partner: predictable time together; client: protected time for a long-standing friend group). Agreed to try two screen-free evenings per week and one shared co-op game session. Safety screening completed individually at intake; no concerns reported.
+
+**Screen for control, protect other people's privacy, and document what each person agreed to.** *Label: Practice-based.*

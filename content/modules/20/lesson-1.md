@@ -1,32 +1,40 @@
-## What a Companion Guide Does
+## When Gaming Becomes the Fight
 
 !!! keypoints "Key points"
-    - A companion guide connects one game to clinical work: what it contains, which skills it can support, and how to use it safely.
-    - A good guide labels evidence honestly, includes content and safety notes, and gives documentation language.
-    - This module walks through the Companion Guide Template using one example game.
+    - In a study of 1,333 couples, men's gaming time was linked to conflict over media, and that conflict was linked to aggression.
+    - In a study of 349 couples, quarrels about gaming, mismatched bedtimes, and addictive play went with lower marital satisfaction.
+    - Both studies were correlational.
 
-Clients bring the games they love into therapy. When several clients play the same game, it helps to know it well, and a companion guide is a way to gather what you've learned in one place.
+Sometimes gaming comes into therapy through a relationship. A partner complains, a parent worries, a friend group falls apart.
 
-A companion guide typically covers nine things, and the [Companion Guide Template](../../companion-guide-template.html) gives a section for each:
+Coyne et al. (2012) surveyed 1,333 heterosexual couples. For men, though not for women, more time gaming was linked to more conflict over how much time the couple spent on media and what that media was. That conflict was in turn linked to more physical and relational aggression in the relationship. The authors offered conflict over media as one explanation for the link between gaming and aggression in couples.
 
-1. **Game basics:** what it is, how long it takes, and what it costs.
-2. **Content and safety notes:** what's in it and who it may not suit.
-3. **Core loop and mechanics:** what the player actually does.
-4. **Mechanics to skills:** which established skills the game can support, with evidence labels.
-5. **Questions for session.**
-6. **Session ideas.**
-7. **Cautions.**
-8. **Documentation language.**
-9. **References.**
+Ahlstrom et al. (2012) studied 349 married couples in which at least one partner played online role-playing games. Lower marital satisfaction went with specific patterns: quarreling about gaming, not going to bed at the same time, and addictive gaming behavior. The authors also found positive effects when couples played together.
 
-**The template is also available as a Word file**, linked from the template page.
+**The research points to what surrounds the play, like arguments, bedtimes, and compulsive patterns, more than to play itself.** Both studies were cross-sectional surveys, so they can't show what caused what. *Label: Emerging.*
 
-### The Running Example
+### Acceptance Matters
 
 !!! keypoints "Key points"
-    - This module uses Stardew Valley as its example.
-    - Every guide carries the same honest label for the game delivery.
+    - In a study of 6,756 couples in 16 countries, more gaming by one partner went with better adjustment for the other.
+    - How much each partner accepted the other's gaming shaped that link.
+    - Ask how each partner feels about the gaming, along with how much there is.
 
-Stardew Valley, released in 2016 by Eric Barone (ConcernedApe), is a farming game. The player inherits their late grandfather's run-down farm, grows crops, raises animals, befriends the townspeople, and helps restore the town's Community Center. Many clients play it to unwind.
+Norton et al. (2020) analyzed data from 6,756 couples in 16 countries. Higher reported gaming by one partner went with better relationship adjustment for the other. Partners' acceptance of each other's gaming moderated the link between gaming and how the relationship was going.
 
-**A guide is a clinical aid. It doesn't claim the game is therapy.** The skills in a guide may be Established. The game delivery is Practice-based, and the guide should say so.
+That's a useful counterweight. Gaming in a relationship isn't harmful on its face. A lot depends on what each partner thinks it means.
+
+**Ask both partners what the gaming means to them, along with how many hours it takes.** "When she's raiding, what do you tell yourself about it?" "When he asks you to stop, what do you hear?" *Label: Emerging.*
+
+### The Bid Behind the Complaint
+
+!!! keypoints "Key points"
+    - A complaint about gaming can be a bid for connection.
+    - Module 13's work on bids applies directly.
+    - Listen for what the complaining partner wants more of.
+
+Module 13 introduced bids for connection: small attempts to get a partner's attention, interest, or support. "You're always on that game" can be a bid. So can "Want to watch something tonight?" asked to someone wearing a headset.
+
+In the therapy room, translate the complaint into the want underneath it. A partner who says "You care more about your guild than me" may want time, reassurance, or a sense that they come first sometimes. The gamer may hear an attack on something that gives them rest or friendship.
+
+**Help each partner hear the want under the complaint.** *Label: Practice-based.*

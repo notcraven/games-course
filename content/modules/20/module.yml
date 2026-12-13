@@ -1,243 +1,243 @@
 number: 20
-part: 5
-title: Writing Your Own Companion Guide
-subtitle: A template for any game
-time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+part: 4
+title: Couples, Families, and Friends
+subtitle: Playing together, fighting about playing
+time: About 50 to 65 minutes (15 to 20 reading, 35 to 45 practice and reflection)
 
 objectives:
-  - Describe what a companion guide covers, using the Companion Guide Template.
-  - Play a game with a guide in mind, check facts against dated sources, and record content, online, and spending features.
-  - Map mechanics to metaphors and established skills, labeling the skill's evidence and the game delivery separately.
-  - Write opening, mechanic, and bridge questions, structured session ideas, and specific cautions.
-  - Review a guide for accuracy, honest labels, safety, and client privacy before using or sharing it.
-  - Include documentation language in every guide.
+  - Summarize what research shows about gaming, conflict, acceptance, and satisfaction in couples, including its limits.
+  - Translate complaints about gaming into the needs underneath them.
+  - Work with one partner in individual therapy, and recognize the competence and safety screening conjoint work requires.
+  - Use shared play as a between-session experiment when both people want it and it's safe.
+  - Support adult family members and worried parents, using research on family cohesion and parental mediation.
+  - Treat friendships and online groups as real relationships, screen for control through games, and document conjoint sessions.
 
 opening: |
-  Hollis is a therapist in a group practice. This month, three of his adult clients have mentioned Stardew Valley. One plays to calm down after work, one plays with her sister across the country, and one stays up until 2 a.m. "finishing one more day."
+  Jae, 34, and Morgan, 36, have been together for eight years. Three nights a week, Morgan raids with a team she's played with since college. Jae used to say he didn't mind. Now he sits in the next room with the TV on and waits for her headset to come off.
 
-  Hollis has never played it. He wonders whether he should learn it, and how to turn what he learns into something he and his colleagues can use.
+  "I always come second to that game," Jae tells their therapist, Ifeoma, at their first session. Morgan says the raid team is the only time all week she gets to see her friends.
 
-  This module walks through building a companion guide, with Stardew Valley as the example.
+  Both of them are right about something. This module is about the people clients play with, and the people who wish they'd stop.
 
 lessons:
   - slug: lesson-1
-    title: What a companion guide does
-    summary: The nine sections of a companion guide, and the running example.
+    title: When gaming becomes the fight
+    summary: Research on gaming and couple conflict, acceptance, and the bid behind the complaint.
     check:
-      prompt: What label should a companion guide give the game delivery?
+      prompt: "A client says, “My husband games every night and I'm done.” Which question gets closest to what the research highlights?"
       options:
-        - text: Practice-based
-          feedback: The skill may be Established. The game delivery is Practice-based.
+        - text: "What happens between you around his gaming, like arguments, bedtimes, or time together?"
+          feedback: The research points to the patterns around play.
           correct: true
-        - text: Established
-          feedback: Game delivery hasn't been tested.
-        - text: No label needed
-          feedback: Honest labels are part of every guide.
+        - text: Exactly how many hours does he play?
+          feedback: Hours alone tell you less than the patterns around them.
+        - text: Do you think he's addicted?
+          feedback: That asks her to diagnose someone who isn't in the room.
   - slug: lesson-2
-    title: Play it and check it
-    summary: Playing with a guide in mind, checking dated sources, and noting content and features.
+    title: One partner or both in the room
+    summary: Individual work about a relationship, couple therapy evidence, and screening before conjoint sessions.
     check:
-      prompt: Why should you date the sources in a guide?
+      prompt: "A couple asks you for joint sessions about his gaming. You haven't been trained in couple therapy. What's the best step?"
       options:
-        - text: Games change through updates after release
-          feedback: A guide written before an update can be out of date.
+        - text: Get training and supervision before taking them on, or refer
+          feedback: Conjoint work is a specialty. Module 3 covers competence.
           correct: true
-        - text: It's required by the rating board
-          feedback: It's about keeping the guide accurate.
-        - text: It isn't necessary
-          feedback: Games change, so dates matter.
+        - text: Start right away since gaming is your specialty
+          feedback: Knowing games doesn't make you competent in couple therapy.
+        - text: See only the partner who games
+          feedback: That changes the request without talking with them about it.
   - slug: lesson-3
-    title: Mapping mechanics to skills
-    summary: The MDA framework, honest mapping, and an example table.
+    title: Playing together
+    summary: Shared play as a resource, a game built for two, and when not to suggest it.
     check:
-      prompt: What did Six et al. (2021) find about gamified depression apps?
+      prompt: "A couple agrees to play a co-op game at home between sessions. What do you explore afterward?"
       options:
-        - text: Adding game elements didn't make them more effective
-          feedback: The skill does the work.
+        - text: Who led, what happened when they got stuck, and how they repaired
+          feedback: The interaction is the point.
           correct: true
-        - text: Game elements doubled their effect
-          feedback: Gamification didn't improve effectiveness.
-        - text: Apps don't help depression
-          feedback: The question was about the game elements.
+        - text: How far they got in the game
+          feedback: Progress in the game tells you little about the relationship.
+        - text: Which of them is the better player
+          feedback: That can turn the experiment into another competition.
   - slug: lesson-4
-    title: Questions, sessions, and cautions
-    summary: Three kinds of questions, a session structure, and specific cautions.
+    title: Families and worried parents
+    summary: Adult family members, a parent worried about a teen, and using games as shared ground.
     check:
-      prompt: Which is a bridge question?
+      prompt: "An adult client wants rules to stop her 15-year-old from gaming. What does the review by Nielsen et al. (2019) suggest?"
       options:
-        - text: “Where does your energy go on a real Tuesday?”
-          feedback: It moves from the game to the client's life.
+        - text: Pay attention to family cohesion and conflict along with any rules
+          feedback: No mediation type was consistently linked to fewer problems. Cohesion and conflict were.
           correct: true
-        - text: “What do you like doing on your farm?”
-          feedback: That's an opening question.
-        - text: “What do you do when your energy bar gets low?”
-          feedback: That's a mechanic question.
+        - text: Strict time limits always reduce problem gaming
+          feedback: Restrictive mediation's link to problems varied.
+        - text: Ignore it. Teens grow out of it.
+          feedback: Doing nothing tended to make problems worse.
   - slug: lesson-5
-    title: Checking and sharing your guide
-    summary: A review checklist, client privacy, and documentation language.
+    title: Friends, groups, cautions, and documentation
+    summary: Gaming friendships, conflict inside groups, control through games, and conjoint notes.
     check:
-      prompt: What should never appear in a shared companion guide?
+      prompt: "A client is devastated after being removed from his raid team of six years. How do you treat it?"
       options:
-        - text: Details that could identify a client
-          feedback: Keep client stories out without consent and supervision guidance.
+        - text: As a real loss of friendships and routine
+          feedback: Gaming friendships can matter as much as any others.
           correct: true
-        - text: References
-          feedback: References belong in every guide.
-        - text: Cautions
-          feedback: Cautions are essential.
+        - text: As a small setback since it's only a game
+          feedback: That dismisses a real loss.
+        - text: As proof that he games too much
+          feedback: The loss tells you about the friendships. It doesn't show a problem with gaming.
 
 practice:
-  intro: Each scenario shows a decision you might face while writing or using a companion guide. Choose one to see what it communicates.
+  intro: Each scenario shows a decision in work with couples, families, or friends. Choose a response to see the feedback.
   scenarios:
-    - title: Never played it
-      setup: Hollis has never played Stardew Valley and wants to write a guide this week.
+    - title: The absent partner
+      setup: Your individual client says her partner is "addicted to games" and asks you to agree.
       options:
-        - text: Write it from online summaries.
-          feedback: You'll miss how the game feels and where the hard content is.
-        - text: Play the first few hours, note the core loop and content, and check facts against dated sources.
-          feedback: You learn the game and keep the guide accurate.
+        - text: Agree. It sounds like addiction.
+          feedback: You can't assess someone who isn't your client.
+        - text: Explore what she's experiencing and what she wants, without labeling her partner.
+          feedback: You stay with your client's part of the pattern.
           best: true
-        - text: Ask his clients to explain it and write that down.
-          feedback: Clients aren't your research team, and that risks privacy.
-    - title: The big claim
-      setup: A colleague's draft guide says, “Stardew Valley treats depression.”
+        - text: Tell her it's probably fine.
+          feedback: That dismisses her concern.
+    - title: The private disclosure
+      setup: Before a couples session, one partner tells you privately that the other once threw a controller at them during an argument about gaming.
       options:
-        - text: Leave it. The game is relaxing.
-          feedback: That overstates the evidence.
-        - text: Suggest rewording it to name the skill, like activity scheduling, with the skill's evidence and a Practice-based label for the game.
-          feedback: You keep the guide honest.
+        - text: Bring it up in the joint session right away.
+          feedback: That could put the disclosing partner at risk.
+        - text: Assess safety with them privately, and reconsider whether conjoint sessions are safe right now.
+          feedback: Safety comes before treating the gaming conflict.
           best: true
-        - text: Delete the guide.
-          feedback: The guide can be fixed.
-    - title: One more day
-      setup: A client stays up until 2 a.m. playing, and you're writing the cautions section.
+        - text: Treat it as a one-time incident and continue.
+          feedback: Assess before deciding that.
+    - title: The co-op night
+      setup: A couple says they'd like to try a co-op game together. One partner rarely plays and looks hesitant.
       options:
-        - text: Skip cautions. Everyone likes this game.
-          feedback: A guide without cautions is incomplete.
-        - text: Note that the day-by-day structure can make late nights easy, and point to screening for sleep and avoidance.
-          feedback: Your caution is specific and useful.
+        - text: Assign it as homework anyway.
+          feedback: Shared play works when both people want it.
+        - text: Ask the hesitant partner what they'd want from it, and offer other shared activities too.
+          feedback: You make sure it's wanted by both.
           best: true
-        - text: Say the game is dangerous.
-          feedback: That overstates the risk.
-    - title: A great story
-      setup: You want to include a client's moving story about their farm in a guide you'll share online.
+        - text: Let the experienced player pick the hardest game.
+          feedback: That sets up a frustrating, uneven experience.
+    - title: The worried parent
+      setup: A father says his son "lives in his room on that game" and asks how to take the console away for good.
       options:
-        - text: Include it with the name changed.
-          feedback: Disguised details can still identify a client.
-        - text: Leave client stories out, and describe the idea in general terms.
-          feedback: You protect client privacy.
+        - text: Help him plan how to take the console.
+          feedback: You skip the relationship, which the research points to.
+        - text: Explore his worry, his relationship with his son, and what he knows about the game, and suggest he ask his son to teach him.
+          feedback: You work with your client and the relationship.
           best: true
-        - text: Include it. It's inspiring.
-          feedback: Privacy comes first.
-    - title: Patch day
-      setup: A major update changes how a mechanic in your guide works.
+        - text: Assess the son for gaming disorder yourself.
+          feedback: The son isn't your client. Refer if he needs assessment.
+    - title: The guild drama
+      setup: A client says she's the one who always takes the blame when her raid team fails, just like at work.
       options:
-        - text: Update the guide and the date you checked.
-          feedback: You keep the guide accurate.
+        - text: Suggest she quit the game.
+          feedback: That skips the pattern she's noticed.
+        - text: Explore the pattern across both settings, and practice a response she could try in the next raid.
+          feedback: You use the group as relational material.
           best: true
-        - text: Ignore it. The old version was fine.
-          feedback: Your guide is now wrong.
-        - text: Delete the section.
-          feedback: Updating is usually better.
+        - text: Tell her it's only a game.
+          feedback: She's noticed something meaningful.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: Which is one of the nine sections of a companion guide?
+    - prompt: "What did Coyne et al. (2012) find in 1,333 couples?"
       options:
-        - {text: Content and safety notes, correct: true}
-        - {text: Client testimonials}
-        - {text: Purchase links}
-        - {text: High scores}
-      explanation: Every guide includes content, online, and spending features.
-    - prompt: What should you do before writing a guide?
+        - {text: "Men's gaming time was linked to conflict over media, which was linked to aggression", correct: true}
+        - {text: Women's gaming caused divorce}
+        - {text: Gaming had no link to conflict}
+        - {text: Couples who gamed together fought more}
+      explanation: The study was correlational.
+    - prompt: "In Ahlstrom et al. (2012), which patterns went with lower marital satisfaction?"
       options:
-        - {text: Play enough to know the core loop and content, correct: true}
-        - {text: Finish the whole game}
-        - {text: Read only reviews}
-        - {text: Nothing}
-      explanation: You don't need to finish a 60-hour game.
-    - prompt: What does the ESRB provide?
+        - {text: "Quarrels about gaming, mismatched bedtimes, and addictive play", correct: true}
+        - {text: Playing together}
+        - {text: Any gaming at all}
+        - {text: Playing on weekends}
+      explanation: The authors also found positive effects of playing together.
+    - prompt: "What did Norton et al. (2020) find moderated the link between gaming and relationship adjustment?"
       options:
-        - {text: An age rating with content descriptors and interactive elements, correct: true}
-        - {text: A clinical rating}
-        - {text: A difficulty score}
-        - {text: A price guide}
-      explanation: Add what you saw yourself.
-    - prompt: In the MDA framework, what are mechanics?
+        - {text: Partners' acceptance of each other's gaming, correct: true}
+        - {text: The genre of game}
+        - {text: The console used}
+        - {text: The country only}
+      explanation: Ask what the gaming means to each partner.
+    - prompt: What should you avoid in individual therapy when the client describes a partner's gaming?
       options:
-        - {text: The rules and systems of the game, correct: true}
-        - {text: How the game feels}
-        - {text: The graphics}
-        - {text: The story}
-      explanation: Start a guide with mechanics because they're concrete.
-    - prompt: What should each row of a mechanics-to-skills table include?
+        - {text: Diagnosing or labeling the partner who isn't there, correct: true}
+        - {text: Asking about the client's own needs}
+        - {text: Using values work}
+        - {text: Talking about bids for connection}
+      explanation: You only hear one side.
+    - prompt: "What did Rathgeber et al. (2019) find about couple therapy?"
       options:
-        - {text: "The mechanic, metaphor, skill, skill's evidence, and game delivery label", correct: true}
-        - {text: Just the mechanic}
-        - {text: The game's price}
-        - {text: A client's name}
-      explanation: Label the skill and the game delivery separately.
-    - prompt: In Stardew Valley, what can the energy bar support talking about?
+        - {text: Medium effects after treatment that were smaller six months later, correct: true}
+        - {text: No effect}
+        - {text: Large effects that grew over time}
+        - {text: That games work better than therapy}
+      explanation: Couple therapy is Established. Game delivery is Practice-based.
+    - prompt: What should happen before a conjoint session about gaming conflict?
       options:
-        - {text: Pacing and activity scheduling, correct: true}
-        - {text: Exposure therapy}
-        - {text: Diagnosis}
-        - {text: Medication}
-      explanation: Modules 5 and 9 cover these skills.
-    - prompt: What are the parts of a session idea in the template?
+        - {text: "Screen each partner privately for safety, and set a secrets policy", correct: true}
+        - {text: Ask the couple to play a competitive game}
+        - {text: Assess only the partner who games}
+        - {text: Nothing special}
+      explanation: Conflict over media has been linked to aggression.
+    - prompt: "What did Wang et al. (2018) find about family co-play?"
       options:
-        - {text: "Objective, setup, in-game task, reflection questions, real-world step", correct: true}
-        - {text: Title and score}
-        - {text: Hours and price}
-        - {text: Diagnosis and code}
-      explanation: Each idea ends with a real-world step.
-    - prompt: What makes a caution useful?
+        - {text: More frequent co-play went with more family satisfaction and closeness, correct: true}
+        - {text: Co-play increased family conflict}
+        - {text: Co-play had no link to family closeness}
+        - {text: Only families with good communication benefited}
+      explanation: Families with poor communication appeared to benefit more.
+    - prompt: "In Nielsen et al. (2019), what was consistently linked to fewer problems?"
       options:
-        - {text: "It's specific about who, when, and what to do", correct: true}
-        - {text: It's vague}
-        - {text: It says games are dangerous}
-        - {text: It's optional}
-      explanation: Include screening, signs to slow down, and avoidance.
-    - prompt: How should client stories be handled in a shared guide?
+        - {text: Family cohesion, correct: true}
+        - {text: Restrictive rules}
+        - {text: Doing nothing}
+        - {text: Monitoring software}
+      explanation: No type of mediation was consistently linked to lower problem rates.
+    - prompt: When is suggesting shared play a poor idea?
       options:
-        - {text: Left out without consent and supervision guidance, correct: true}
-        - {text: Included with names changed}
-        - {text: Included with permission from a colleague}
-        - {text: Included if inspiring}
-      explanation: Disguised details can still identify a client.
-    - prompt: What should a guide's sample note name?
+        - {text: "When there's violence, coercion, or one partner only agrees to keep the peace", correct: true}
+        - {text: When both partners enjoy games}
+        - {text: When the couple wants more time together}
+        - {text: When the game is cooperative}
+      explanation: Shared play should be safe and wanted by both.
+    - prompt: How should a conjoint session be documented?
       options:
-        - {text: "The skill, the game delivery, and the client's response", correct: true}
-        - {text: The client's score}
-        - {text: The game's price}
-        - {text: Nothing}
-      explanation: Module 21 goes deeper on documentation.
+        - {text: "Who attended, the focus, and what each person agreed to try", correct: true}
+        - {text: Only what the identified client said}
+        - {text: With other players' usernames}
+        - {text: It shouldn't be documented}
+      explanation: Module 22 covers privacy and documentation.
 
 case_return:
-  intro: Three of Hollis's clients play Stardew Valley for different reasons, and he's never played it. Return to his guide.
+  intro: Return to Jae, Morgan, and their therapist, Ifeoma.
   questions:
-    - What would Hollis need to do before writing the content and safety section?
-    - Which Stardew Valley mechanics might he map to established skills, and how would he label them?
-    - What caution would he write with the client who stays up until 2 a.m. in mind, without including that client's details?
+    - What might Jae want underneath "I always come second," and what might Morgan hear?
+    - What would Ifeoma screen for before continuing conjoint work?
+    - How could shared play, or protected raid nights, become part of an agreement both of them choose?
 
 takeaways:
-  - A companion guide gathers what you know about a game into nine sections, from basics to references.
-  - Play first, check facts against dated sources, and record content, online, and spending features.
-  - Map mechanics to established skills, and label the skill and the game delivery separately.
-  - Write opening, mechanic, and bridge questions, structured session ideas, and specific cautions.
-  - Keep client details out, get a peer review, and update the guide as games change.
-  - Include documentation language in every guide.
+  - Research links couple distress to the patterns around gaming, like arguments, bedtimes, and compulsive play, more than to play itself.
+  - Acceptance matters, so ask what the gaming means to each person.
+  - In individual work, help your client with their part of the pattern without labeling the absent partner.
+  - Conjoint work requires training, individual safety screening, and a clear secrets policy.
+  - Shared play can be a useful experiment when both people want it and it's safe.
+  - With families and friends, invest in the relationship, respect gaming friendships, and screen for control through games.
 
 closing: |
-  A companion guide turns what you learn from one client's favorite game into something you and your colleagues can use with care. Module 21 turns to documenting game-informed interventions.
+  Games are often where clients spend time with the people who matter to them, and sometimes where those people feel left out. Part 5 turns to the clinician's toolkit, starting with Module 21 on writing your own companion guide.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
   questions:
-    - Which game comes up most often with your clients? What do you know about it?
-    - What would you need to learn to write a guide for it?
-    - Which mechanics in that game connect to skills you already use?
-    - What cautions would you include?
-    - Who could review your guide?
+    - When a client complains about someone else's gaming, how do you keep from taking sides?
+    - What training and supervision would you need before offering conjoint sessions?
+    - How do you screen for safety and control in couples and families now?
+    - What shared activity, game or otherwise, might help a couple you work with see their patterns?
+    - How do you view clients' online friendships compared with in-person ones?

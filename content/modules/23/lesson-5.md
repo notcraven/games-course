@@ -1,38 +1,50 @@
-## Without Shame
+## When a Client Isn't on Track
 
 !!! keypoints "Key points"
-    - Shame drives hiding and dropout.
-    - Keep respecting what the game meant to the client.
-    - Game-informed skills can still help a client who's cutting back.
+    - Flat or rising scores over several sessions are a signal to stop and look.
+    - Check the alliance, motivation, social support, and life events.
+    - In the research, missing support and life events were more closely linked to deterioration than the alliance was.
 
-Clients with problem gaming often feel shame and may already have heard that games are a waste of time. A clinician who treats gaming as worthless can sound like one more critic.
+When scores stay flat or get worse over several sessions, treat it as a signal to look closer. Therapy can still turn around, and the earlier you notice, the more room you have.
 
-Keep the stance this course has taught: games can matter. A client who's stepping away from one game may still use its language, or a different game, in therapy. A client who mastered a hard game has persistence and focus you can draw on.
+Clinical support tools give that look some structure. They help clinicians check for common obstacles: problems in the alliance, low motivation, thin social support, and stressful life events. A research review notes that a lack of support and negative life events were more closely associated with deterioration than the alliance was (Barkham et al., 2023).
 
-**You can treat a problem with gaming and still respect what gaming meant to the client.**
+So when Jonah's PHQ-9 stays flat, Nadia starts with his life: what's been happening, who he has around him, and how he feels about their sessions. Hades II can wait.
 
-### When to Refer
+**When the numbers don't move, look at the client's life before you look at the method.** *Label: Practice-based.*
 
-!!! keypoints "Key points"
-    - Refer when the problem is beyond your training or the client needs a higher level of care.
-    - Consult when you're unsure.
-
-Your ethics code asks you to practice within your competence (Module 3). Consider consultation or referral when:
-
-- Gaming disorder is severe, or the client hasn't improved with outpatient treatment.
-- Gaming co-occurs with serious depression, suicide risk, substance use, or gambling problems you aren't trained to treat.
-- Spending has created financial harm that needs specialist support.
-
-**Know which specialists and programs are available in your area before you need them.**
-
-### Documenting the Concern
+### Adjusting the Game Frame
 
 !!! keypoints "Key points"
-    - Describe impact, control, and function in clinical language.
-    - Talk with the client before you document a diagnosis.
+    - Keep the skill and change the delivery, change the dose, or drop the game frame.
+    - Decide together with the client.
+    - Consult or refer when nothing you adjust makes a difference.
 
-Module 21 covered this in detail. In short: describe impact on functioning, attempts to cut back, and the function gaming serves. Avoid "addicted" unless you've assessed for gaming disorder and discussed it with the client.
+If the obstacles check out and the client still isn't improving, look at the approach. With game-informed work, you have several options:
 
-> Client reports playing an online competitive game until 3 to 4 a.m. most nights for the past year, resulting in two written warnings at work. Has tried to stop after midnight several times without success. Describes playing to avoid "thinking about the breakup." GDT administered; score discussed with client. Explored what gaming provides and costs. Client chose a goal of no play after midnight on work nights. Will monitor sleep and work attendance and continue treatment of depressive symptoms.
+- **Keep the skill, change the delivery.** Practice the same CBT skill with a real situation from Jonah's week, and keep the game for later.
+- **Bridge the gap.** If the skill works in game talk and never shows up anywhere else, build in out-of-session practice and track it.
+- **Change the dose.** Use the game as a brief opener instead of the main thread of the session.
+- **Drop the game frame.** Some clients enjoy talking about their games without that talk changing anything else. That's fine to notice.
+- **Consult or refer.** If several changes don't help, bring the case to supervision or consultation, and consider a different treatment or level of care.
 
-**Name the harm, the pattern, and the plan.**
+Make the decision with the client. Show them the graph, say what you see, and ask what they think would help.
+
+**The game is one way into the skill. If it isn't getting the skill into the client's life, change it.** *Label: Practice-based.*
+
+### Cautions and Documentation
+
+!!! keypoints "Key points"
+    - Clients can experience measures as impersonal or symptom-focused. A clear rationale helps.
+    - Some clients may react badly to negative feedback without support.
+    - Record scores, what you made of them, and what you changed.
+
+Measures can feel impersonal or too focused on symptoms. A research review describes clients who worried about the motives behind measurement and wanted a clear rationale and collaborative use. The review also cautions that clients with severe psychopathology may respond badly to negative feedback when clinical support tools aren't available, recommends cultural adaptations so monitoring doesn't disadvantage diverse clients, and notes that clients may be unsure whether a rating matches what they feel (Barkham et al., 2023).
+
+When the scores and the client disagree, talk about it. "Your score went down this week, and you told me it's been a hard week. Help me understand that." The conversation is often more useful than the number.
+
+Write scores and decisions into the progress note, following Module 22's habit of naming the skill first:
+
+> PHQ-9: 17 (intake 16; no reliable change over 9 sessions). Item 9 scored 0. Reviewed graph with client; client agreed progress has stalled. Explored life events and support; client reports increased isolation since a friend moved. Plan: continue CBT for self-criticism, shift practice from in-game examples to work situations, and add a weekly social activity. Reassess in 3 sessions.
+
+**A score is a starting point for a conversation with your client.** *Label: Practice-based.*

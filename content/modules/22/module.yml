@@ -1,243 +1,243 @@
 number: 22
 part: 5
-title: Measuring Whether It Works
-subtitle: What you carry back from each run
+title: Documenting Game-Informed Interventions
+subtitle: Clinical language for game-based work
 time: About 45 to 60 minutes (15 to 20 reading, 30 to 40 practice and reflection)
 
 objectives:
-  - Explain why clinical judgment alone tends to miss clients who aren't improving.
-  - Summarize the evidence for routine outcome monitoring, including where it's mixed.
-  - Choose standardized and individualized measures that fit a client's goals.
-  - Interpret change using reliable change and the minimal clinically important difference.
-  - Separate symptom change, skill use outside the game, and fit of the game frame.
-  - Respond to a not-on-track client by checking obstacles, adjusting the approach with the client, and documenting the decision.
+  - Explain why game-informed notes need to make sense to readers who haven't played the game.
+  - Write progress notes that name the skill first, the game delivery second, and the client's response.
+  - Translate common game terms into clinical language.
+  - Distinguish progress notes from psychotherapy notes, and write notes with the client as a likely reader.
+  - Document informed consent, treatment plan objectives, and medical necessity for game-informed work.
+  - Document risk that comes up through games, and leave out what doesn't belong in the record.
 
 opening: |
-  Jonah is 37, a graphic designer, and in treatment for depression. He plays Hades II most nights. For nine sessions, his therapist, Nadia, has used his runs to work on self-criticism: what he tells himself when a run ends badly, and what he could tell himself instead.
+  Bashir is 40 and in treatment for depression. Most mornings he checks on his island in Animal Crossing: New Horizons before work, and his therapist, Colette, has been using that routine to help him schedule small activities in the rest of his day. It's working. He's back to walking in the evenings.
 
-  The sessions are good. Jonah talks more than he did at the start, and he laughs. Nadia is sure he's improving.
+  Then Bashir reads his notes in the patient portal. "You made it sound like we just chat about my island," he tells Colette. "That's not what we've been doing."
 
-  Then she gives him the PHQ-9 for an insurance review. At intake he scored 16. Today he scores 17. This module is about finding that out sooner, and what to do next.
+  He's right. Colette's notes say things like "discussed client's game." This module is about writing notes that show the work.
 
 lessons:
   - slug: lesson-1
-    title: Why measure game-informed work
-    summary: What clinicians notice, what they miss, and why practice-based delivery needs a check.
+    title: Why game-informed notes need care
+    summary: Who reads your notes, and the habit from Module 2.
     check:
-      prompt: "A client says every session, “This is my favorite hour of the week,” and you both enjoy talking about their game. What does that tell you about their depression?"
+      prompt: What should a reader who has never played the game be able to tell from your note?
       options:
-        - text: Little on its own. You'd need a measure of symptoms to know.
-          feedback: Enjoyment is a good sign for the alliance. It isn't a symptom measure.
+        - text: What clinical work happened and how the client responded
+          feedback: The skill and the response carry the note.
           correct: true
-        - text: That it's improving
-          feedback: Engaging sessions and symptom change can come apart.
-        - text: That the game delivery is working
-          feedback: You can't tell that from enjoyment alone.
+        - text: How the game works
+          feedback: The reader doesn't need game detail.
+        - text: Which level the client reached
+          feedback: That's game detail with no clinical meaning on its own.
   - slug: lesson-2
-    title: What the research says
-    summary: Routine outcome monitoring, the size of its effect, and where the evidence is mixed.
+    title: Note formats and clinical language
+    summary: SOAP and DAP notes, translating game terms, and quoting the client.
     check:
-      prompt: For which clients does the research suggest routine outcome monitoring helps most?
+      prompt: How would you document a client's "rage quit"?
       options:
-        - text: Clients who aren't improving as expected
-          feedback: Effects were larger for not-on-track clients, especially with clinical support tools.
+        - text: Stopped the activity abruptly when frustrated
+          feedback: Clinical language first keeps the note readable.
           correct: true
-        - text: Clients who are improving quickly
-          feedback: The research found larger effects for clients who aren't on track.
-        - text: Clients in psychiatric settings
-          feedback: One meta-analysis found no effect of PCOMS in psychiatric settings.
+        - text: “Rage quit” with no explanation
+          feedback: Many readers won't know the term.
+        - text: Leave it out
+          feedback: It may be clinically useful. Translate it.
   - slug: lesson-3
-    title: Choosing measures
-    summary: The PHQ-9, GAD-7, ORS, SRS, and individualized measures.
+    title: Progress notes and psychotherapy notes
+    summary: What HIPAA separates, clients reading their notes, and what builds trust.
     check:
-      prompt: "A client with panic attacks is practicing grounding through a game. Which pairing tracks both the symptoms and the skill?"
+      prompt: Where does the skill, the game delivery, and the client's response belong?
       options:
-        - text: The GAD-7 plus a count of times they used grounding outside the game
-          feedback: A standardized measure for symptoms and an individualized one for the skill.
+        - text: In the progress note
+          feedback: Psychotherapy notes can't hold treatment or progress summaries.
           correct: true
-        - text: The PHQ-9 alone
-          feedback: It measures depression and leaves out the skill.
-        - text: Their in-game achievements
-          feedback: That's information about the game.
+        - text: In psychotherapy notes
+          feedback: The definition excludes treatment plans, symptoms, and progress.
+        - text: Nowhere
+          feedback: The record needs to reflect the services provided.
   - slug: lesson-4
-    title: Reading change and the game piece
-    summary: Reliable change, three things to track, and looking at the graph together.
+    title: Consent, plans, and medical necessity
+    summary: Documenting consent, writing goals, and tying sessions to the plan.
     check:
-      prompt: "A client's PHQ-9 went from 15 to 13. What's the most accurate reading?"
+      prompt: Where does the game belong in a treatment plan?
       options:
-        - text: Worth noticing, but smaller than the 5-point change that marks a clinically important difference
-          feedback: Watch the trend across more sessions.
+        - text: In the interventions
+          feedback: The goal and objective describe change in the client's life.
           correct: true
-        - text: Clear improvement
-          feedback: A 2-point change is within the range of measurement error.
-        - text: The treatment isn't working
-          feedback: One change this size doesn't tell you that either.
+        - text: As the goal
+          feedback: The goal should be about symptoms and functioning.
+        - text: It shouldn't appear at all
+          feedback: Naming it as part of the intervention is accurate.
   - slug: lesson-5
-    title: When a client isn't on track
-    summary: Checking obstacles, adjusting the game frame, cautions, and documentation.
+    title: Risk, privacy, and a final check
+    summary: Documenting risk from games, what to leave out, and five questions.
     check:
-      prompt: "A client's scores have been flat for six sessions. What's your first step?"
+      prompt: How should you refer to another player in a note?
       options:
-        - text: Show them the graph and ask about their life, support, and how sessions feel
-          feedback: Life events and support are common obstacles, and the client's view matters.
+        - text: As “another player,” without a username
+          feedback: Other players didn't consent to being in the record.
           correct: true
-        - text: Switch to a different game
-          feedback: Check the obstacles first. The game may not be the problem.
-        - text: Stop measuring
-          feedback: Flat scores are exactly what measurement is for.
+        - text: By their username
+          feedback: That puts someone else's identifying information in the chart.
+        - text: By attaching a screenshot
+          feedback: Describe what you saw in words.
 
 practice:
-  intro: Each scenario shows a measurement decision. Choose a response to see the feedback.
+  intro: Each scenario shows a documentation decision. Choose one to see what it communicates.
   scenarios:
-    - title: The great session
-      setup: You and your client spent the session laughing about a boss fight, and you connected it to the skill you're working on. You feel sure it's helping.
+    - title: The short note
+      setup: You used a client's Elden Ring boss fight to practice a thought record. Your draft note says, “Talked about Elden Ring.”
       options:
-        - text: Skip the measure this week. The session went well.
-          feedback: Your impression is exactly what the measure is there to check.
-        - text: Give the measure as usual and compare it with the trend.
-          feedback: You check your impression against data.
+        - text: Keep it. You'll remember what it means.
+          feedback: Other readers won't, and the record doesn't show the service.
+        - text: Name the skill, describe the game example briefly, and record the client's response.
+          feedback: Your note now shows the clinical work.
           best: true
-        - text: Ask the client to rate how much they liked talking about the game.
-          feedback: That measures enjoyment. You still don't know about symptoms.
-    - title: Item 9
-      setup: A client completes the PHQ-9 in the waiting room. You notice item 9 is scored 1 as the session is ending.
+        - text: Write a full summary of the boss fight.
+          feedback: The reader needs only the clinical point.
+    - title: The private notes
+      setup: A colleague keeps all game-related details, including the treatment plan, in separate psychotherapy notes so clients can't see them.
       options:
-        - text: Make a note to ask next week.
-          feedback: Thoughts of death or self-harm need attention in the same session.
-        - text: Ask about it now and follow your risk assessment process.
-          feedback: You respond to the item when it matters.
+        - text: Do the same.
+          feedback: Psychotherapy notes can't hold the treatment plan, symptoms, or progress.
+        - text: Explain that the clinical work belongs in the progress note, and suggest checking policy.
+          feedback: You're accurate and collegial.
           best: true
-        - text: Assume it's a misread item since the client seemed fine.
-          feedback: Check with the client. Don't assume.
-    - title: Leveling up
-      setup: A client proudly tells you they've finally beaten the game's hardest boss. Their GAD-7 hasn't changed in two months.
+        - text: Ignore it.
+          feedback: The record may not reflect the services provided.
+    - title: The hours
+      setup: A client plays about five hours a night. You're writing the assessment.
       options:
-        - text: Treat beating the boss as proof the anxiety work is working.
-          feedback: In-game progress is information about the game.
-        - text: Celebrate it with them, then look at the GAD-7 trend together.
-          feedback: You honor the win and keep the clinical picture in view.
+        - text: “Client is addicted to video games.”
+          feedback: That's a judgment, and it may not be accurate.
+        - text: Describe the hours and their impact on sleep, work, and relationships.
+          feedback: You're factual and clinically useful.
           best: true
-        - text: Tell the client the game is a distraction.
-          feedback: That dismisses something they're proud of and may harm the alliance.
-    - title: The approach item
-      setup: A client's Session Rating Scale scores are high on every item except approach or method, which has dropped for three sessions.
+        - text: Leave gaming out.
+          feedback: It may matter clinically.
+    - title: The username
+      setup: A client shows you threats from another player, with the username visible.
       options:
-        - text: Ignore it. The overall score is high.
-          feedback: A drop on one item is useful information.
-        - text: Ask whether working through the game still fits for them.
-          feedback: You use the item to open a conversation about the game frame.
+        - text: Record the username in case it's needed.
+          feedback: That puts someone else's identifying details in the chart.
+        - text: Document the threats, your assessment, and the plan, referring to “another player.”
+          feedback: You document the risk and protect others' privacy.
           best: true
-        - text: Add more game examples to make sessions more engaging.
-          feedback: The client may be telling you the opposite.
-    - title: Flat for six weeks
-      setup: A client's PHQ-9 has stayed between 15 and 17 for six weeks of game-informed behavioral activation.
+        - text: Save the screenshot to the record.
+          feedback: Describe it in words.
+    - title: The portal
+      setup: A client reads a note that says they “spent the session talking about games” and feels dismissed.
       options:
-        - text: Keep going. Change takes time.
-          feedback: Six flat weeks is a signal to look closer.
-        - text: Review the graph with the client, ask about life events and support, and decide together what to change.
-          feedback: You check obstacles and adjust collaboratively.
+        - text: Explain that notes are just paperwork.
+          feedback: That dismisses the client again.
+        - text: Acknowledge it, talk about what the sessions involved, and write future notes that reflect the work.
+          feedback: You repair the rupture and improve your notes.
           best: true
-        - text: End the game-informed approach without discussing it.
-          feedback: Make the decision with the client.
+        - text: Stop writing about games.
+          feedback: The record should reflect the services provided.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: "In Hannan et al. (2005), how did therapists' predictions of deterioration compare with what happened?"
+    - prompt: What does the ACA Code ask of documentation?
       options:
-        - {text: "They flagged 3 of 550 clients; 40 deteriorated, and one prediction was correct", correct: true}
-        - {text: They predicted deterioration accurately}
-        - {text: They overpredicted deterioration}
-        - {text: Experienced therapists were much more accurate than trainees}
-      explanation: Clinical judgment missed most clients who got worse.
-    - prompt: Why does game-informed work especially benefit from outcome measures?
+        - {text: That it's sufficient and timely and accurately reflects progress and services, correct: true}
+        - {text: That it's as brief as possible}
+        - {text: That it uses the client's exact words}
+        - {text: That it's kept only on paper}
+      explanation: See A.1.b.
+    - prompt: In what order should a game-informed note describe the work?
       options:
-        - {text: "The game delivery is Practice-based, and enjoyable sessions can mask a lack of change", correct: true}
-        - {text: Games make symptoms harder to measure}
-        - {text: Insurers require it for games}
-        - {text: Clients who game can't report symptoms accurately}
-      explanation: Your own data is the closest thing to evidence you'll have for this client.
-    - prompt: "What did the largest meta-analysis of progress feedback find for symptoms overall?"
+        - {text: "Skill, delivery, what you said, what happened", correct: true}
+        - {text: "Game, level, score, mood"}
+        - {text: "Delivery, then skill"}
+        - {text: Only the client's response}
+      explanation: The habit from Module 2.
+    - prompt: Where does the game belong in a SOAP note?
       options:
-        - {text: A small effect, correct: true}
-        - {text: A large effect}
-        - {text: No effect at all}
-        - {text: That feedback made symptoms worse}
-      explanation: "de Jong et al. (2021) found d = 0.15 across 58 studies."
-    - prompt: What did the PCOMS meta-analysis find by setting?
+        - {text: "Where it does clinical work, as the client's example or the delivery", correct: true}
+        - {text: Only in the Subjective section}
+        - {text: As a separate section}
+        - {text: Nowhere}
+      explanation: Keep game detail to what serves the clinical point.
+    - prompt: What should you do with a game term a reader won't know?
       options:
-        - {text: "A positive effect in counseling settings and none in psychiatric settings", correct: true}
-        - {text: The same effect in every setting}
-        - {text: No effect anywhere}
-        - {text: A larger effect in psychiatric settings}
-      explanation: The authors noted the counseling-setting results may be biased by researcher allegiance.
-    - prompt: What range does the PHQ-9 total cover?
+        - {text: "Lead with clinical language, and add the game term once if it helps", correct: true}
+        - {text: Use the game term alone}
+        - {text: Always leave it out}
+        - {text: Link to a game wiki}
+      explanation: A quoted client phrase can stay in quotation marks.
+    - prompt: What can HIPAA psychotherapy notes not include?
       options:
-        - {text: 0 to 27, correct: true}
-        - {text: 0 to 21}
-        - {text: 0 to 10}
-        - {text: 1 to 100}
-      explanation: Nine items, each scored 0 to 3.
-    - prompt: What does the Session Rating Scale measure?
+        - {text: "The treatment plan, symptoms, and progress", correct: true}
+        - {text: The clinician's private impressions}
+        - {text: Analysis of session content}
+        - {text: Anything written by hand}
+      explanation: Those belong in the progress note.
+    - prompt: What did Denneson et al. (2018) find most often upset clients reading their notes?
       options:
-        - {text: The alliance in that session, correct: true}
-        - {text: Depression severity}
-        - {text: How long the session lasted}
-        - {text: Gaming disorder symptoms}
-      explanation: "Its items cover the relationship, goals and topics, approach or method, and the session overall."
-    - prompt: What is reliable change?
+        - {text: The notes made their problems seem smaller than they were, correct: true}
+        - {text: The notes were too long}
+        - {text: The notes used their names}
+        - {text: The notes mentioned games}
+      explanation: Make sure the note reflects how hard things are.
+    - prompt: Which builds trust when clients read their notes?
       options:
-        - {text: Change larger than you'd expect from measurement error alone, correct: true}
-        - {text: Any change in the expected direction}
-        - {text: Change the client says they feel}
-        - {text: Change that lasts a year}
-      explanation: Jacobson and Truax (1991) paired it with clinically significant change.
-    - prompt: Which of these is a clinical outcome?
+        - {text: "Accuracy, showing you listened, and recognizing strengths", correct: true}
+        - {text: Copied-and-pasted text}
+        - {text: Diagnoses the client hasn't heard}
+        - {text: A neutral template for every client}
+      explanation: Cromer et al. (2017) found errors and generic notes eroded trust.
+    - prompt: How should a treatment plan objective be written?
       options:
-        - {text: How often the client uses the skill outside the game, correct: true}
-        - {text: How far the client has gotten in the game}
-        - {text: Hours played this week}
-        - {text: Number of achievements unlocked}
-      explanation: In-game progress is information about the game.
-    - prompt: When a client is not on track, what does the research review suggest checking?
+        - {text: In terms of change in the client's life, correct: true}
+        - {text: In terms of progress in the game}
+        - {text: As a list of games}
+        - {text: Without measurement}
+      explanation: The game belongs in the interventions.
+    - prompt: How is a risk disclosed through a game documented?
       options:
-        - {text: "The alliance, motivation, social support, and life events", correct: true}
-        - {text: Only the alliance}
-        - {text: Only which game they're playing}
-        - {text: Nothing. Stop measuring.}
-      explanation: Missing support and life events were more closely linked to deterioration than the alliance.
-    - prompt: What should go in the progress note when you review scores?
+        - {text: "Like any other disclosure: what was said, your assessment, and what you did", correct: true}
+        - {text: As game content only}
+        - {text: With a screenshot attached}
+        - {text: It isn't documented}
+      explanation: A risk is a risk, whatever screen it appeared on.
+    - prompt: How should concerns about the amount of gaming be documented?
       options:
-        - {text: "The scores, what you made of them with the client, and what you changed", correct: true}
-        - {text: Only the total score}
-        - {text: Nothing. Scores stay in a separate file.}
-        - {text: The client's in-game stats}
-      explanation: Module 21 covers writing notes that show the clinical work.
+        - {text: "In terms of impact on sleep, work, relationships, and other activities", correct: true}
+        - {text: By hours alone}
+        - {text: As addiction}
+        - {text: They shouldn't be}
+      explanation: Module 24 covers assessment when gaming is the concern.
 
 case_return:
-  intro: Return to Jonah and Nadia after his PHQ-9 came back at 17.
+  intro: Return to Bashir and Colette after Bashir read his notes in the portal.
   questions:
-    - What could Nadia have measured from the first session, and how often?
-    - How might she show Jonah his scores and use Hades II to frame the conversation?
-    - What would she ask about before changing anything about the game frame?
+    - How might Colette rewrite “discussed client's game” to show the behavioral activation work?
+    - How could she respond to Bashir's feedback in session?
+    - What would a treatment plan objective for Bashir look like, and where would Animal Crossing appear?
 
 takeaways:
-  - A session can feel productive without symptoms changing, and clinicians tend to miss clients who are getting worse.
-  - Routine outcome monitoring has a small average effect that's larger for clients who aren't on track.
-  - Pair a standardized symptom measure with an individualized measure of the skill.
-  - Read trends, using reliable change and the PHQ-9's 5-point threshold, and keep in-game progress separate from clinical progress.
-  - When a client isn't on track, check life events, support, motivation, and the alliance, then decide with the client what to change.
-  - Look at scores with the client, respond to item 9 the same day, and document what you decided.
+  - Write game-informed notes so a reader who has never played the game can see the clinical work.
+  - Name the skill first, the delivery second, then what you told the client and what happened.
+  - Lead with clinical language and add game terms once, if they help.
+  - Put the clinical work in the progress note, and write it as if the client will read it.
+  - Document consent, keep the game in the interventions, and tie each session to the plan.
+  - Document risk from games like any other risk, and leave other players' details out.
 
 closing: |
-  You won't always know from inside the room whether game-informed work is helping. A brief measure, looked at together, tells you sooner. Module 23 turns to the times gaming itself is the clinical concern.
+  Good documentation makes game-informed work visible to everyone who reads the record, including the client. Module 23 turns to the next question: whether the work is helping.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
   questions:
-    - Think of a client you're sure is improving. What would you use to check?
-    - Which measure would fit your caseload best, and what would make it hard to use every session?
-    - How would you explain to a client why you're asking them to fill out a measure?
-    - Which individualized measure could track the skill you use most often in game-informed work?
-    - How would you respond if a client's scores showed no change after weeks of sessions you both enjoyed?
+    - Look at a recent note about a client's gaming. Would someone who's never played the game know what you did?
+    - Which game terms do you use in notes that a reader might not know?
+    - How would you feel if your client read your last note about them?
+    - How does your setting handle psychotherapy notes and client portal access?
+    - What would you change in your notes after this module?

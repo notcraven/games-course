@@ -1,243 +1,243 @@
 number: 19
-part: 5
-title: Writing Your Own Companion Guide
-subtitle: A template for any game
-time: About 50 to 70 minutes (15 to 20 reading, 35 to 50 practice and reflection)
+part: 4
+title: Disability and Chronic Illness
+subtitle: Every way to hold the controller
+time: About 50 to 65 minutes (15 to 20 reading, 35 to 45 practice and reflection)
 
 objectives:
-  - Describe what a companion guide covers, using the Companion Guide Template.
-  - Play a game with a guide in mind, check facts against dated sources, and record content, online, and spending features.
-  - Map mechanics to metaphors and established skills, labeling the skill's evidence and the game delivery separately.
-  - Write opening, mechanic, and bridge questions, structured session ideas, and specific cautions.
-  - Review a guide for accuracy, honest labels, safety, and client privacy before using or sharing it.
-  - Include documentation language in every guide.
+  - Apply a disability-affirmative frame that neither overinflates nor underestimates a client's disability.
+  - Ask clients about language, access, and what gaming means to them.
+  - Describe what research shows about disabled players, games, and social connection, including its limits.
+  - Recognize adaptive controllers and accessibility settings, and ask whether a lost hobby is an access problem.
+  - Use game-informed work to support energy management and coping with chronic illness and pain, with honest evidence labels.
+  - Adapt game-informed work for clients with intellectual disabilities while respecting their adult choices, and document accommodations clearly.
 
 opening: |
-  Hollis is a therapist in a group practice. This month, three of his adult clients have mentioned Stardew Valley. One plays to calm down after work, one plays with her sister across the country, and one stays up until 2 a.m. "finishing one more day."
+  Dalia is 39 and has had multiple sclerosis for six years. For most of that time, Friday nights meant Forza Horizon 5 with her two brothers. Last spring her hands got weaker and her fatigue got worse, and she stopped joining them.
 
-  Hollis has never played it. He wonders whether he should learn it, and how to turn what he learns into something he and his colleagues can use.
+  Now she's in therapy for depression. "I used to be the fast one," she tells her therapist, Sunil. "Now I'm the one they'd have to wait for. So I just don't play."
 
-  This module walks through building a companion guide, with Stardew Valley as the example.
+  Sunil has been treating the depression. He hasn't asked about Friday nights, or whether there's another way for Dalia to hold the controller.
 
 lessons:
   - slug: lesson-1
-    title: What a companion guide does
-    summary: The nine sections of a companion guide, and the running example.
+    title: A disability-affirmative frame
+    summary: Disability in your caseload, two common errors, and language.
     check:
-      prompt: What label should a companion guide give the game delivery?
+      prompt: "A new client mentions she's blind and plays games most evenings. What's the best first step?"
       options:
-        - text: Practice-based
-          feedback: The skill may be Established. The game delivery is Practice-based.
+        - text: Ask how she plays, what setup works for her, and how she describes herself
+          feedback: You learn about access and language from the client.
           correct: true
-        - text: Established
-          feedback: Game delivery hasn't been tested.
-        - text: No label needed
-          feedback: Honest labels are part of every guide.
+        - text: Assume gaming is how she compensates for blindness
+          feedback: That overinflates the role of the disability.
+        - text: Skip the topic so the disability doesn't take over the session
+          feedback: That underestimates it. Ask, and let her answer set the weight.
   - slug: lesson-2
-    title: Play it and check it
-    summary: Playing with a guide in mind, checking dated sources, and noting content and features.
+    title: Games, access, and connection
+    summary: Playing the same games as everyone else, connection when getting out is hard, and what to ask.
     check:
-      prompt: Why should you date the sources in a guide?
+      prompt: "A homebound client says his online guild is his main social life. How do you treat that?"
       options:
-        - text: Games change through updates after release
-          feedback: A guide written before an update can be out of date.
+        - text: As real social connection worth exploring like any friendship
+          feedback: Research with disabled players describes online play as real connection.
           correct: true
-        - text: It's required by the rating board
-          feedback: It's about keeping the guide accurate.
-        - text: It isn't necessary
-          feedback: Games change, so dates matter.
+        - text: As a substitute for real friendships
+          feedback: For many disabled players, these are real friendships.
+        - text: As a sign of gaming disorder
+          feedback: Heavy online social play alone isn't evidence of a disorder.
   - slug: lesson-3
-    title: Mapping mechanics to skills
-    summary: The MDA framework, honest mapping, and an example table.
+    title: Controllers, settings, and sensory access
+    summary: Adaptive controllers, accessibility settings, and blind, low-vision, Deaf, and hard-of-hearing clients.
     check:
-      prompt: What did Six et al. (2021) find about gamified depression apps?
+      prompt: "A client with arthritis says she gave up gaming because holding the controller hurts. What might you ask?"
       options:
-        - text: Adding game elements didn't make them more effective
-          feedback: The skill does the work.
+        - text: Whether she's looked into adaptive controllers or settings like remapping and button toggles
+          feedback: A lost hobby may be an access problem with a solution.
           correct: true
-        - text: Game elements doubled their effect
-          feedback: Gamification didn't improve effectiveness.
-        - text: Apps don't help depression
-          feedback: The question was about the game elements.
+        - text: Nothing. She's made her decision.
+          feedback: She may not know the options exist.
+        - text: Whether she'd like to try a different hobby instead
+          feedback: Ask about access first.
   - slug: lesson-4
-    title: Questions, sessions, and cautions
-    summary: Three kinds of questions, a session structure, and specific cautions.
+    title: Chronic illness and pain
+    summary: Biographical disruption, energy as a limited resource, and honest evidence on pain.
     check:
-      prompt: Which is a bridge question?
+      prompt: "A client with ME/CFS wants to get back to weekly raids. Which plan fits the NICE guideline?"
       options:
-        - text: “Where does your energy go on a real Tuesday?”
-          feedback: It moves from the game to the client's life.
+        - text: Plan raids within her energy limit, and adjust based on how she feels afterward
+          feedback: Energy management keeps activity within the person's limits.
           correct: true
-        - text: “What do you like doing on your farm?”
-          feedback: That's an opening question.
-        - text: “What do you do when your energy bar gets low?”
-          feedback: That's a mechanic question.
+        - text: Increase raid time by 15 minutes every week
+          feedback: NICE advises against fixed incremental increases for ME/CFS.
+        - text: Push through fatigue to rebuild stamina
+          feedback: The guideline says not to push through symptoms.
   - slug: lesson-5
-    title: Checking and sharing your guide
-    summary: A review checklist, client privacy, and documentation language.
+    title: Intellectual disabilities, adult choices, and documentation
+    summary: Adapting therapy, respecting adult choices, cautions, and documentation.
     check:
-      prompt: What should never appear in a shared companion guide?
+      prompt: "An adult client with an intellectual disability loves a cartoonish game marketed to kids. What do you do?"
       options:
-        - text: Details that could identify a client
-          feedback: Keep client stories out without consent and supervision guidance.
+        - text: Treat it as an adult's choice and use it to make skills concrete
+          feedback: Respect the choice and work with it.
           correct: true
-        - text: References
-          feedback: References belong in every guide.
-        - text: Cautions
-          feedback: Cautions are essential.
+        - text: Suggest a more age-appropriate game
+          feedback: That steers an adult away from their own choice.
+        - text: Avoid bringing it into sessions
+          feedback: It may be the most useful shared language you have.
 
 practice:
-  intro: Each scenario shows a decision you might face while writing or using a companion guide. Choose one to see what it communicates.
+  intro: Each scenario shows a decision in game-informed work with disabled clients. Choose a response to see the feedback.
   scenarios:
-    - title: Never played it
-      setup: Hollis has never played Stardew Valley and wants to write a guide this week.
+    - title: The word choice
+      setup: In your intake note, you write "wheelchair-bound." The client reads it in the portal and says, "My chair is how I get around. It doesn't bind me."
       options:
-        - text: Write it from online summaries.
-          feedback: You'll miss how the game feels and where the hard content is.
-        - text: Play the first few hours, note the core loop and content, and check facts against dated sources.
-          feedback: You learn the game and keep the guide accurate.
+        - text: Explain that it's standard clinical language.
+          feedback: The client's preference supersedes style.
+        - text: Thank them, ask what language they prefer, and correct the note.
+          feedback: You repair and follow the client's lead.
           best: true
-        - text: Ask his clients to explain it and write that down.
-          feedback: Clients aren't your research team, and that risks privacy.
-    - title: The big claim
-      setup: A colleague's draft guide says, “Stardew Valley treats depression.”
+        - text: Remove all mention of the wheelchair.
+          feedback: It may be relevant. Describe it the way the client does.
+    - title: Not a gamer anymore
+      setup: A client with Parkinson's says, "I'm not a gamer anymore. My hands shake too much."
       options:
-        - text: Leave it. The game is relaxing.
-          feedback: That overstates the evidence.
-        - text: Suggest rewording it to name the skill, like activity scheduling, with the skill's evidence and a Practice-based label for the game.
-          feedback: You keep the guide honest.
+        - text: Agree that it's time to let it go.
+          feedback: You haven't checked whether it's an access problem.
+        - text: Ask what gaming meant to them and whether they've looked at adaptive setups or slower game modes.
+          feedback: You explore the loss and the options.
           best: true
-        - text: Delete the guide.
-          feedback: The guide can be fixed.
-    - title: One more day
-      setup: A client stays up until 2 a.m. playing, and you're writing the cautions section.
+        - text: Order them an adaptive controller.
+          feedback: Ask first. Some clients won't want to play again, and that's their call.
+    - title: The long raid
+      setup: A client with long COVID says she felt great during a four-hour raid and spent the next two days in bed.
       options:
-        - text: Skip cautions. Everyone likes this game.
-          feedback: A guide without cautions is incomplete.
-        - text: Note that the day-by-day structure can make late nights easy, and point to screening for sleep and avoidance.
-          feedback: Your caution is specific and useful.
+        - text: Suggest she stop raiding.
+          feedback: That takes away something she values.
+        - text: Explore the cost, and plan shorter sessions with breaks inside her energy limits.
+          feedback: You plan the activity she values with her energy in mind.
           best: true
-        - text: Say the game is dangerous.
-          feedback: That overstates the risk.
-    - title: A great story
-      setup: You want to include a client's moving story about their farm in a guide you'll share online.
+        - text: Tell her to push through and build tolerance.
+          feedback: Pushing through can worsen symptoms in some illnesses.
+    - title: The supporter
+      setup: A client with an intellectual disability arrives with his sister, who starts answering for him.
       options:
-        - text: Include it with the name changed.
-          feedback: Disguised details can still identify a client.
-        - text: Leave client stories out, and describe the idea in general terms.
-          feedback: You protect client privacy.
+        - text: Direct your questions to the sister. She knows him well.
+          feedback: The client is your client.
+        - text: Ask the client, privately if needed, what role he wants his sister to have.
+          feedback: You center the client's consent.
           best: true
-        - text: Include it. It's inspiring.
-          feedback: Privacy comes first.
-    - title: Patch day
-      setup: A major update changes how a mechanic in your guide works.
+        - text: Ask the sister to wait outside.
+          feedback: He may want her there. Ask him.
+    - title: The captions
+      setup: You start a telehealth session with a Deaf client who uses ASL. Your platform's captions are off, and no interpreter is scheduled.
       options:
-        - text: Update the guide and the date you checked.
-          feedback: You keep the guide accurate.
+        - text: Use the chat box for the whole session.
+          feedback: That may work as a stopgap, but English may be her second language.
+        - text: Reschedule with a qualified interpreter, and ask her what access she prefers.
+          feedback: You make the session accessible on her terms.
           best: true
-        - text: Ignore it. The old version was fine.
-          feedback: Your guide is now wrong.
-        - text: Delete the section.
-          feedback: Updating is usually better.
+        - text: Speak slowly and clearly.
+          feedback: That doesn't give her access to her language.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: Which is one of the nine sections of a companion guide?
+    - prompt: What share of U.S. adults report a disability, according to the CDC?
       options:
-        - {text: Content and safety notes, correct: true}
-        - {text: Client testimonials}
-        - {text: Purchase links}
-        - {text: High scores}
-      explanation: Every guide includes content, online, and spending features.
-    - prompt: What should you do before writing a guide?
+        - {text: More than 1 in 4, correct: true}
+        - {text: About 1 in 20}
+        - {text: About 1 in 10}
+        - {text: More than half}
+      explanation: Disability is common in any caseload.
+    - prompt: What two errors does disability-affirmative therapy warn about?
       options:
-        - {text: Play enough to know the core loop and content, correct: true}
-        - {text: Finish the whole game}
-        - {text: Read only reviews}
-        - {text: Nothing}
-      explanation: You don't need to finish a 60-hour game.
-    - prompt: What does the ESRB provide?
+        - {text: Overinflating the disability's role and underestimating it, correct: true}
+        - {text: Using person-first and using identity-first language}
+        - {text: Assessing too often and too rarely}
+        - {text: Referring out and keeping the client}
+      explanation: Ask what the disability means in this client's life.
+    - prompt: How should you choose between person-first and identity-first language?
       options:
-        - {text: An age rating with content descriptors and interactive elements, correct: true}
-        - {text: A clinical rating}
-        - {text: A difficulty score}
-        - {text: A price guide}
-      explanation: Add what you saw yourself.
-    - prompt: In the MDA framework, what are mechanics?
+        - {text: Ask the client and use what they use, correct: true}
+        - {text: Always use person-first language}
+        - {text: Always use identity-first language}
+        - {text: Avoid mentioning disability}
+      explanation: APA Style says the expressed preference of disabled people supersedes style.
+    - prompt: "In Cairns et al. (2021), what did disabled players say games gave them?"
       options:
-        - {text: The rules and systems of the game, correct: true}
-        - {text: How the game feels}
-        - {text: The graphics}
-        - {text: The story}
-      explanation: Start a guide with mechanics because they're concrete.
-    - prompt: What should each row of a mechanics-to-skills table include?
+        - {text: A sense of being enabled and on a level footing with non-disabled players, correct: true}
+        - {text: Physical rehabilitation}
+        - {text: A way to avoid other people}
+        - {text: Nothing beyond entertainment}
+      explanation: Playing the same games as everyone else mattered.
+    - prompt: "What did Nilsen et al. (2024) find about online play for wheelchair users?"
       options:
-        - {text: "The mechanic, metaphor, skill, skill's evidence, and game delivery label", correct: true}
-        - {text: Just the mechanic}
-        - {text: The game's price}
-        - {text: A client's name}
-      explanation: Label the skill and the game delivery separately.
-    - prompt: In Stardew Valley, what can the energy bar support talking about?
+        - {text: "It offered friendships and equality, though most still preferred in-person contact", correct: true}
+        - {text: It replaced the need for in-person contact}
+        - {text: It increased isolation}
+        - {text: It had no social value}
+      explanation: The authors concluded online play can't fully replace physical interaction.
+    - prompt: What does the Xbox Adaptive Controller let players do?
       options:
-        - {text: Pacing and activity scheduling, correct: true}
-        - {text: Exposure therapy}
-        - {text: Diagnosis}
-        - {text: Medication}
-      explanation: Modules 5 and 9 cover these skills.
-    - prompt: What are the parts of a session idea in the template?
+        - {text: "Connect their own switches, buttons, and joysticks", correct: true}
+        - {text: Play only specially designed games}
+        - {text: Skip games automatically}
+        - {text: Control games with eye movement only}
+      explanation: Its ports accept the adaptive devices many players already own.
+    - prompt: Why might captions fall short for a Deaf player whose first language is ASL?
       options:
-        - {text: "Objective, setup, in-game task, reflection questions, real-world step", correct: true}
-        - {text: Title and score}
-        - {text: Hours and price}
-        - {text: Diagnosis and code}
-      explanation: Each idea ends with a real-world step.
-    - prompt: What makes a caution useful?
+        - {text: "English may be a second language for them, and reading it constantly can be tiring", correct: true}
+        - {text: Captions are always inaccurate}
+        - {text: Deaf players don't use captions}
+        - {text: Captions can't be resized}
+      explanation: Sign language support gives access to a first language.
+    - prompt: What does the 2021 NICE guideline say about activity for ME/CFS?
       options:
-        - {text: "It's specific about who, when, and what to do", correct: true}
-        - {text: It's vague}
-        - {text: It says games are dangerous}
-        - {text: It's optional}
-      explanation: Include screening, signs to slow down, and avoidance.
-    - prompt: How should client stories be handled in a shared guide?
+        - {text: "Stay within energy limits, and don't offer graded exercise therapy", correct: true}
+        - {text: Increase activity by a fixed amount each week}
+        - {text: Push through symptoms to rebuild stamina}
+        - {text: Avoid all activity}
+      explanation: Energy management is central to the guideline.
+    - prompt: What did a Cochrane review find about CBT for chronic pain?
       options:
-        - {text: Left out without consent and supervision guidance, correct: true}
-        - {text: Included with names changed}
-        - {text: Included with permission from a colleague}
-        - {text: Included if inspiring}
-      explanation: Disguised details can still identify a client.
-    - prompt: What should a guide's sample note name?
+        - {text: Small or very small benefits for pain and distress, correct: true}
+        - {text: Large benefits}
+        - {text: No benefit at all}
+        - {text: That games work better than CBT}
+      explanation: Keep expectations honest. Game delivery is Practice-based.
+    - prompt: An adult client with an intellectual disability prefers games marketed to children. What's the right stance?
       options:
-        - {text: "The skill, the game delivery, and the client's response", correct: true}
-        - {text: The client's score}
-        - {text: The game's price}
-        - {text: Nothing}
-      explanation: Module 20 goes deeper on documentation.
+        - {text: Respect it as an adult's choice, correct: true}
+        - {text: Steer them toward adult games}
+        - {text: Treat it as a clinical concern}
+        - {text: Ask their family to choose}
+      explanation: Disabled adults make their own choices about play.
 
 case_return:
-  intro: Three of Hollis's clients play Stardew Valley for different reasons, and he's never played it. Return to his guide.
+  intro: Return to Dalia and Sunil after she says she's stopped playing with her brothers.
   questions:
-    - What would Hollis need to do before writing the content and safety section?
-    - Which Stardew Valley mechanics might he map to established skills, and how would he label them?
-    - What caution would he write with the client who stays up until 2 a.m. in mind, without including that client's details?
+    - What might Sunil ask about what Friday nights meant to Dalia?
+    - How could he raise adaptive controllers or game settings without pushing her back into play?
+    - If Dalia does return to Friday nights, how could they plan play within her energy limits?
 
 takeaways:
-  - A companion guide gathers what you know about a game into nine sections, from basics to references.
-  - Play first, check facts against dated sources, and record content, online, and spending features.
-  - Map mechanics to established skills, and label the skill and the game delivery separately.
-  - Write opening, mechanic, and bridge questions, structured session ideas, and specific cautions.
-  - Keep client details out, get a peer review, and update the guide as games change.
-  - Include documentation language in every guide.
+  - Disability is common, often invisible, and best understood by asking what it means in this client's life.
+  - Ask how the client describes themselves, and use their words.
+  - For many disabled players, playing the same games as friends is real connection and a sense of equality.
+  - Before treating a lost hobby as gone, ask whether it's an access problem that adaptive hardware or settings could solve.
+  - With chronic illness, plan play within energy limits, and keep evidence about pain treatment honest.
+  - Adapt the work for intellectual disabilities, respect adult choices, make sessions accessible, and document supports plainly.
 
 closing: |
-  A companion guide turns what you learn from one client's favorite game into something you and your colleagues can use with care. Module 20 turns to documenting game-informed interventions.
+  Some clients will tell you they can't play anymore. Sometimes that's true, and sometimes there's another way to hold the controller. Part 5 turns to the clinician's toolkit, starting with Module 20 on writing your own companion guide.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
   questions:
-    - Which game comes up most often with your clients? What do you know about it?
-    - What would you need to learn to write a guide for it?
-    - Which mechanics in that game connect to skills you already use?
-    - What cautions would you include?
-    - Who could review your guide?
+    - Which of your clients might have a disability you haven't asked about?
+    - When have you overinflated or underestimated a disability in your own work?
+    - What would make your sessions more accessible, in person and by telehealth?
+    - How would you respond if a client told you they'd given up a game they loved because of their body?
+    - What assumptions do you hold about which games are "appropriate" for disabled adults?

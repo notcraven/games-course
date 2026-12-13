@@ -26,4 +26,4 @@ Your notes should make sense to someone who has never played the game. Name the 
 
 **For example:** "Practiced behavioral activation (activity scheduling and rating). Used the client's gaming framework of daily quests to structure the schedule; discussed that the skill is well supported and the game framing is a teaching tool. Client engaged and completed the schedule for three of five days."
 
-Module 20 goes further into documentation. For now, the habit to build is simple: **skill, delivery, what you said, what happened.**
+Module 21 goes further into documentation. For now, the habit to build is simple: **skill, delivery, what you said, what happened.**

@@ -1,28 +1,43 @@
-## Play It and Check It
+## Playing the Same Games as Everyone Else
 
 !!! keypoints "Key points"
-    - Play enough of the game to know how it feels, and check every fact against current sources.
-    - Games change through updates, so date your sources.
-    - Content, online, and spending features belong in every guide.
+    - Disabled players play mainstream games, often with assistive technology and accessibility settings.
+    - In one survey, disabled players described games as making them feel enabled and on a level footing.
+    - Access to the same games carries meaning of its own.
 
-**Play first.** You don't need to finish a 60-hour game, and you do need to know what the first hours feel like, what the core loop is, and where the hard content is.
+Cairns et al. (2021) surveyed 123 disabled players recruited through the AbleGamers Charity and 71 players from the general game community about what makes games important to them. Both groups named familiar reasons, like social connection and escapism. Disabled players added something specific: games helped them feel enabled, or on a level footing with non-disabled players. The authors concluded that the value of accessible games lies partly in playing the same games as everyone else.
 
-**Check facts against sources, and date them.** Games change after release. Stardew Valley has received major updates years after it launched, adding new content and features. A guide written before an update can be out of date. Record what you checked and when.
+That matters clinically. For a client who's lost access to work, sports, or a night out, the game may be one of the few places where disability isn't the first thing anyone notices.
 
-**Start with the rating.** In the U.S. and Canada, the ESRB assigns an age rating with content descriptors and notes interactive elements like in-game purchases (Entertainment Software Rating Board, n.d.). Module 3 covers this in more detail. Then add what you saw yourself.
+**For many disabled clients, playing the same game as their friends is the point.** *Label: Emerging. One survey of self-selected players.*
 
-### What to Note for Stardew Valley
+### Connection When Getting Out Is Hard
 
 !!! keypoints "Key points"
-    - Note the basics, the content, and the features that can affect safety or money.
-    - Write down who the game may not suit.
+    - Disabled adults report more loneliness and social isolation than non-disabled adults.
+    - In one small study, online games gave wheelchair users friendships and a sense of equality.
+    - Most participants still preferred face-to-face contact when they could get it.
 
-For the example game, a few notes from the template:
+In a nationally representative English survey of working-age adults, disabled people reported loneliness, low perceived social support, and social isolation at significantly higher rates than non-disabled people, with the largest gap for loneliness (Emerson et al., 2021).
 
-- **Basics:** farming and life simulation; single-player, with online co-op for up to four players; no fixed ending, so play can go on indefinitely.
-- **Content:** the story starts with a grandfather's death; fishing, mining with light combat, and drinking at the town saloon.
-- **Online features:** co-op with friends or others.
-- **Time:** each day runs on a clock and ends when the character sleeps, which can make "one more day" easy.
-- **May not suit:** a client whose gaming is crowding out sleep or work, or a client whose grief is very recent if the opening is a reminder.
+Nilsen et al. (2024) ran a focus group with seven young men with spinal cord injury, all wheelchair users. Online games gave them a way to socialize when pain, inaccessible places, or long hospital stays made meeting in person hard. Several described lasting friendships with people they'd never met offline, and they felt that online, everyone was at the same level. Most still preferred in-person contact when it was available, and the authors concluded that online play can't fully replace it.
 
-*Label: Practice-based.*
+**Treat a disabled client's online social life as social life.** Ask about it the way you'd ask about any friendship. *Label: Emerging. A national survey for loneliness; one small qualitative study for gaming.*
+
+### What to Ask
+
+!!! keypoints "Key points"
+    - Ask how the client plays, with what setup, and what's gotten harder.
+    - Ask what gaming gives them that the rest of life doesn't right now.
+    - Listen for loss as well as access.
+
+Module 4's gaming history interview works here with a few additions:
+
+- "How do you play? What setup or settings make it work for you?"
+- "Has how you play changed since your diagnosis or injury?"
+- "Who do you play with, and how often would you see them otherwise?"
+- "Is there a game you've stopped playing because it got too hard to access?"
+
+The last question matters. A client who stopped playing because their hands got worse may be grieving a social world along with a hobby.
+
+**Ask about the setup and about what's been lost.** *Label: Practice-based.*

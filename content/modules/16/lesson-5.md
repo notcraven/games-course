@@ -7,7 +7,7 @@
 
 Engelhardt et al. (2017) compared 119 young adults with and without autism. Autistic participants played more hours a day, spent a larger share of their free time gaming, and reported more symptoms of problematic game use, even after adjusting for time played. Playing to escape was linked to more symptoms in both groups. The study was cross-sectional and relied on self-report.
 
-**Hours aren't the measure.** The authors kept playtime separate from symptoms. Ask about impairment, distress, and what gaming replaces. Module 22 goes deeper.
+**Hours aren't the measure.** The authors kept playtime separate from symptoms. Ask about impairment, distress, and what gaming replaces. Module 23 goes deeper.
 
 A common myth deserves a direct answer: in an experiment with young adults, violent game play didn't affect autistic participants' aggression any differently than non-autistic participants' (Engelhardt et al., 2015).
 

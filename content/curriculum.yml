@@ -35,16 +35,17 @@ parts:
       - {number: 15, title: "Parts and Inner Child Work", subtitle: "Making a vague concept concrete", live: true}
   - number: 4
     title: Populations
-    blurb: Adapting game-informed work for neurodivergent clients, identity work, and trauma.
+    blurb: Adapting game-informed work for neurodivergent clients, identity work, trauma, and disability and chronic illness.
     modules:
       - {number: 16, title: Neurodivergent Clients, subtitle: "Why games speak their language", live: true}
       - {number: 17, title: Gender and Identity, subtitle: "Becoming real", live: true}
       - {number: 18, title: Trauma-Informed Game Choices, subtitle: "You can't save everyone", live: true}
+      - {number: 19, title: "Disability and Chronic Illness", subtitle: "Every way to hold the controller", live: true}
   - number: 5
     title: The Clinician's Toolkit
     blurb: Building your own companion guides, documenting the work, measuring whether it helps, and knowing when gaming is the concern.
     modules:
-      - {number: 19, title: Writing Your Own Companion Guide, subtitle: "A template for any game", live: true}
-      - {number: 20, title: Documenting Game-Informed Interventions, subtitle: "Clinical language for game-based work", live: true}
-      - {number: 21, title: Measuring Whether It Works, subtitle: "What you carry back from each run", live: true}
-      - {number: 22, title: When Gaming Is the Clinical Concern, subtitle: "From comfort to avoidance", live: true}
+      - {number: 20, title: Writing Your Own Companion Guide, subtitle: "A template for any game", live: true}
+      - {number: 21, title: Documenting Game-Informed Interventions, subtitle: "Clinical language for game-based work", live: true}
+      - {number: 22, title: Measuring Whether It Works, subtitle: "What you carry back from each run", live: true}
+      - {number: 23, title: When Gaming Is the Clinical Concern, subtitle: "From comfort to avoidance", live: true}

@@ -1,43 +1,32 @@
-## Why Game-Informed Notes Need Care
+## What a Companion Guide Does
 
 !!! keypoints "Key points"
-    - Your notes need to show the clinical work, whatever the delivery.
-    - Other clinicians, payers, and clients may read them, and most of them haven't played the game.
-    - Build on the Module 2 habit: skill, delivery, what you said, what happened.
+    - A companion guide connects one game to clinical work: what it contains, which skills it can support, and how to use it safely.
+    - A good guide labels evidence honestly, includes content and safety notes, and gives documentation language.
+    - This module walks through the Companion Guide Template using one example game.
 
-The ACA Code asks counselors to keep documentation that's sufficient and timely enough to support the delivery and continuity of services, and to take reasonable steps so the record accurately reflects the client's progress and the services provided (American Counseling Association, 2014, A.1.b). Social workers and psychologists have matching standards on records: NASW 3.04(a) and 3.04(b) (National Association of Social Workers, 2021) and APA 6.01 (American Psychological Association, 2017). That applies to game-informed work the same way it applies to anything else you do.
+Clients bring the games they love into therapy. When several clients play the same game, it helps to know it well, and a companion guide is a way to gather what you've learned in one place.
 
-The trouble is that game language doesn't travel well. A note that says "Client talked about Animal Crossing for most of the session, seemed to enjoy it" tells a reader almost nothing. Was this treatment, rapport, or small talk? What skill was practiced? Did anything change?
+A companion guide typically covers nine things, and the [Companion Guide Template](../../companion-guide-template.html) gives a section for each:
 
-**Write so a reader who has never played the game can see the clinical work.**
+1. **Game basics:** what it is, how long it takes, and what it costs.
+2. **Content and safety notes:** what's in it and who it may not suit.
+3. **Core loop and mechanics:** what the player actually does.
+4. **Mechanics to skills:** which established skills the game can support, with evidence labels.
+5. **Questions for session.**
+6. **Session ideas.**
+7. **Cautions.**
+8. **Documentation language.**
+9. **References.**
 
-### Who Reads Your Notes
+**The template is also available as a Word file**, linked from the template page.
 
-!!! keypoints "Key points"
-    - Clinicians who see the client after you need to know what helped.
-    - Payers and auditors look for a clinical service tied to the treatment plan.
-    - Clients may read their own notes, and Lesson 3 covers that.
-
-Think about the people who might open the record:
-
-- **A future clinician** who picks up the case and wants to know what worked.
-- **A payer or auditor** checking that the session was a clinical service connected to the treatment plan.
-- **A supervisor** reviewing your work.
-- **The client**, who in many settings can read their notes online. Lesson 3 covers what that means for how you write.
-
-None of these readers needs to know how the game works in detail. **Each of them needs the skill, the reason for using the game, and the client's response.**
-
-### The Habit From Module 2
+### The Running Example
 
 !!! keypoints "Key points"
-    - Skill first, in standard clinical language.
-    - Delivery second, briefly.
-    - Then what you told the client and what happened.
+    - This module uses Stardew Valley as its example.
+    - Every guide carries the same honest label for the game delivery.
 
-Module 2 introduced a simple order for documenting game-informed work: name the skill, describe the delivery, note what you told the client, and record what happened. This module builds that habit into note formats, treatment plans, and the situations that make documentation harder.
+Stardew Valley, released in 2016 by Eric Barone (ConcernedApe), is a farming game. The player inherits their late grandfather's run-down farm, grows crops, raises animals, befriends the townspeople, and helps restore the town's Community Center. Many clients play it to unwind.
 
-Here's the weak note from above, rewritten:
-
-> Practiced behavioral activation (activity scheduling). Used client's daily routine in Animal Crossing: New Horizons, where in-game shops and events follow the real clock, as a model for scheduling one valued activity per day. Discussed that the skill is well supported and the game framing is a practice-based teaching tool. Client scheduled three activities for the coming week and rated current mood 4/10.
-
-**The game shows up once, as the delivery. The skill and the response carry the note.**
+**A guide is a clinical aid. It doesn't claim the game is therapy.** The skills in a guide may be Established. The game delivery is Practice-based, and the guide should say so.

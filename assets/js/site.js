@@ -731,25 +731,6 @@
     new ResizeObserver(setH).observe(head); setH();
   }
 
-  /* ---------- quick exit: button, or Esc twice within a second ---------- */
-  const qe = $("[data-quick-exit]");
-  if (qe) {
-    const leave = (e) => {
-      if (e) e.preventDefault();
-      try { window.speechSynthesis && speechSynthesis.cancel(); } catch (err) { /* ignore */ }
-      document.body.style.visibility = "hidden";
-      window.location.replace(qe.href);
-    };
-    qe.addEventListener("click", leave);
-    let lastEsc = 0;
-    document.addEventListener("keydown", (e) => {
-      if (e.key !== "Escape") return;
-      const now = Date.now();
-      if (now - lastEsc < 1000) leave();
-      lastEsc = now;
-    });
-  }
-
   /* ---------- remember the module page the learner is on ---------- */
   const curStep = $(".steps a[aria-current='page']");
   const curKey = curStep && curStep.closest("[data-step]").dataset.step;

@@ -13,7 +13,6 @@ I built this course for clinicians, and clinicians are disabled, neurodivergent,
 - **Your place is saved.** Progress, notes, and assessment answers are saved as you go, so you can stop anywhere and come back.
 - **Search.** Search finds any topic across lessons and the glossary.
 - **Reduced motion.** If your device is set to reduce motion, the site does too.
-- **Quick exit.** A button on every page (or Esc pressed twice) leaves the site at once, for anyone who needs to close it quickly.
 
 ## How it’s tested
 
@@ -26,7 +25,6 @@ Before any change goes live, every page is checked with axe-core against WCAG 2.
 - **Search and saved progress need JavaScript.** Without it, every lesson can still be read.
 - **Progress is stored in one browser.** To continue on another device, use Save progress or the transfer code on the My progress page.
 - **Linked sources** such as journals, ethics codes, and organizations’ websites are outside this site, and their accessibility varies.
-- **Quick exit** opens a third-party weather site.
 
 ## Tell me what isn’t working
 

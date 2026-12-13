@@ -2,7 +2,7 @@ number: 24
 part: 5
 title: When Gaming Is the Clinical Concern
 subtitle: From comfort to avoidance
-time: About 50 to 65 minutes (15 to 20 reading, 35 to 45 practice and reflection)
+time: About 55 to 70 minutes (20 to 25 reading, 35 to 45 practice and reflection)
 
 objectives:
   - Distinguish heavy gaming, coping, and gaming disorder using the ICD-11 features and the debate around them.
@@ -10,6 +10,7 @@ objectives:
   - Ask about in-game spending and recognize when to screen for gambling problems.
   - Summarize the evidence for treating gaming disorder, with honest labels.
   - Set concrete goals with clients and apply CBT strategies from earlier modules.
+  - Assess sleep alongside gaming and apply stimulus control from CBT for insomnia, referring for full treatment.
   - Respond without shame, refer when needed, and document gaming concerns accurately.
 
 opening: |
@@ -72,6 +73,19 @@ lessons:
           feedback: The evidence base is still young.
         - text: No evidence
           feedback: Controlled trials show reductions in symptoms.
+  - slug: lesson-6
+    title: Gaming and sleep
+    summary: What research shows about gaming and sleep, asking about sleep, and CBT-I basics.
+    check:
+      prompt: "A client can't sleep, so she plays on her phone in bed until 2 a.m. and then sleeps late. Which stimulus control step fits first?"
+      options:
+        - text: Play somewhere other than the bed, get up when she can't sleep, and keep the same wake time
+          feedback: Those are core stimulus control instructions.
+          correct: true
+        - text: Give her a sleep hygiene handout and stop there
+          feedback: Sleep hygiene alone isn't recommended as treatment.
+        - text: Start sleep restriction this week without further assessment
+          feedback: Sleep restriction needs training and screening for contraindications.
   - slug: lesson-5
     title: Shame, referral, and documentation
     summary: Responding without shame, when to refer, and documenting the concern.
@@ -158,13 +172,13 @@ quiz:
         - {text: It doesn't mention it}
         - {text: As a form of gambling disorder}
       explanation: ICD-11 includes gaming disorder as a diagnosis.
-    - prompt: What is gaming disorder's estimated global prevalence in higher-quality studies?
+    - prompt: What does the American Academy of Sleep Medicine recommend for chronic insomnia in adults?
       options:
-        - {text: About 2%, correct: true}
-        - {text: About 20%}
-        - {text: About 50%}
-        - {text: Less than 0.1%}
-      explanation: Most gamers don't have gaming disorder.
+        - {text: Multicomponent CBT for insomnia, correct: true}
+        - {text: Sleep hygiene education alone}
+        - {text: Gaming until tired}
+        - {text: Sleeping in to make up lost sleep}
+      explanation: The guideline recommends against sleep hygiene education as a stand-alone treatment.
     - prompt: According to Kardefelt-Winther et al. (2017), when shouldn't a behavior be called an addiction?
       options:
         - {text: When another disorder better explains it, correct: true}
@@ -227,7 +241,7 @@ takeaways:
   - The diagnosis is still debated, so assess carefully before labeling.
   - Start with impact, then control, function, and co-occurring conditions.
   - Ask about spending, and screen for gambling problems when spending is heavy.
-  - Treatment evidence is promising and young. Set goals with the client and treat what gaming helps them avoid.
+  - Treatment evidence is promising and young. Set goals with the client, treat what gaming helps them avoid, and address sleep with CBT-I.
   - Respond without shame, refer when needed, and document impact, pattern, and plan.
 
 closing: |

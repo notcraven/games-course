@@ -329,6 +329,9 @@ textarea:focus{border-color:var(--purple)}
 .refs{margin-top:32px;border-top:1px solid var(--line);padding-top:12px}
 .refs summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 .refs-list{font-size:calc(15px * var(--ts))}
+.refs-page p{margin:0 0 4px}
+.refs-page .ref-cited{display:block;margin:0 0 18px;font-size:calc(14px * var(--ts));color:var(--muted)}
+.refs-page h2{scroll-margin-top:80px}
 .refs-list p{padding-left:2em;text-indent:-2em;overflow-wrap:anywhere}
 
 /* Pager */

@@ -6,6 +6,7 @@
 Content lives in content/. Every link in the output is relative, so the site works
 on GitHub Pages under any repository name and when opened from a folder.
 """
+import datetime
 import json
 import math
 import random
@@ -211,6 +212,7 @@ PAGE_DESCRIPTIONS = {
     "glossary.html": "Key terms for game-informed therapy, with definitions, clinical context, and links to the modules that cover each one.",
     "progress.html": "Your progress through Co-op Mode, saved in this browser, with options to save it to a file or move it to another device.",
     "search.html": "Search every lesson and the glossary of Co-op Mode.",
+    "references.html": "Every source cited in Co-op Mode in one alphabetical list, with links to the modules that cite each one.",
 }
 STEP_DESC = {
     "practice.html": "Practice scenarios for Module {n}: {t}. Choose a response and see why it works or doesn’t.",
@@ -251,6 +253,42 @@ def link_urls(html):
             url = url[:-1]
         return f'<a href="{url}">{url}</a>{tail}'
     return re.sub(r'(?<!href=")(?<!">)(https?://[^\s<"]+)', rep, html)
+
+
+MOD_TITLES = {}  # module number -> title, for the references page
+ALL_REFS = {}  # every reference entry across modules, keyed by DOI or normalized text
+
+
+def render_references():
+    """One alphabetical page of every source the modules cite, with the modules that cite it."""
+    import unicodedata
+
+    def sort_key(text):
+        plain = unicodedata.normalize("NFKD", re.sub(r"[*_]", "", text)).encode("ascii", "ignore").decode()
+        return plain.lower()
+
+    groups = {}
+    for r in sorted(ALL_REFS.values(), key=lambda r: sort_key(r["text"])):
+        first = sort_key(r["text"])[:1].upper()
+        groups.setdefault(first if first.isalpha() else "#", []).append(r)
+    total = len(ALL_REFS)
+    intro = (f"This page lists all {total} sources cited across Co-op Mode's modules, in alphabetical order. "
+             "Each entry links to the modules that cite it. Each module's own reference list is on its wrap-up page.")
+    lines = ["Jump to: " + " · ".join(f"[{L}](#refs-{L.lower()})" for L in groups), ""]
+    for L, items in groups.items():
+        lines.append(f"## {L} {{#refs-{L.lower()}}}")
+        lines.append("")
+        for r in items:
+            ks = sorted(r["modules"])
+            links = [f'<a href="modules/{k:02d}/index.html">Module {k}: {MOD_TITLES[k]}</a>' for k in ks]
+            joined = links[0] if len(links) == 1 else (" and ".join(links) if len(links) == 2 else ", ".join(links[:-1]) + ", and " + links[-1])
+            lines.append(r["text"])
+            lines.append("")
+            lines.append(f"<span class=\"ref-cited\">Cited in {joined}.</span>")
+            lines.append("")
+    # The list sits in .refs-page so the narration player skips it, like each module's reference list.
+    body = md(intro, root="") + '<div class="refs-page">' + link_urls(md("\n".join(lines), root="")) + "</div>"
+    render("page.html", "references.html", title="References", kicker="Reference", body=body, page_id="tool-references")
 
 
 def render(template, rel, **ctx):
@@ -360,6 +398,7 @@ def build():
             m["part"] = part
             m["slug"] = f"{m['number']:02d}"
             modules[m["number"]] = m
+            MOD_TITLES[m["number"]] = m["title"]
             if m.get("live"):
                 LIVE.add(m["number"])
     env.globals["parts"] = cur["parts"]
@@ -473,6 +512,15 @@ def build():
         else:
             steps[-1]["next"] = {"slug": "../../progress", "title": "See your progress"}
         refs = (mdir / "references.md").read_text(encoding="utf-8") if (mdir / "references.md").exists() else ""
+        for entry in [x.strip() for x in refs.split("\n\n") if x.strip()]:
+            doi = re.search(r"doi\.org/(\S+)", entry)
+            key = doi.group(1).lower().rstrip(".") if doi else re.sub(r"\s+", " ", re.sub(r"[*_]", "", entry)).lower().rstrip(".")
+            ALL_REFS.setdefault(key, {"text": entry, "modules": []})
+            if n not in ALL_REFS[key]["modules"]:
+                ALL_REFS[key]["modules"].append(n)
+        if data.get("updated"):
+            d = datetime.date.fromisoformat(str(data["updated"]))
+            data["updated_text"] = f"{d.strftime('%B')} {d.day}, {d.year}"
         ctx = dict(m=m, data=data, steps=steps, page_id="modules", mkey=m["slug"])
         render("module_index.html", base + "index.html", step=steps[0], **ctx)
         for les, s in zip(data["lessons"], steps[1:]):
@@ -499,6 +547,7 @@ def build():
         m["steps"] = [f"{m['slug']}/{s['slug']}" for s in steps if s["kind"] != "overview"]
         m["step_titles"] = {f"{m['slug']}/{s['slug']}": (f"Lesson {n}.{s['n']}: {s['title']}" if s["kind"] == "lesson" else s["title"])
                             for s in steps if s["kind"] != "overview"}
+    render_references()
     render("progress.html", "progress.html", page_id="progress",
            live_modules=[m for m in modules.values() if m.get("steps")])
     # step keys for home-page progress bars

@@ -14,11 +14,11 @@ The skill does the work. The game gives a client a way into it that they already
 
 Every module labels its claims as **Established**, **Emerging**, or **Practice-based**, and Module 2 explains what each label means. Most modules label the skill and the game delivery separately. A skill can have strong research support while delivering it through a game hasn't been tested directly. When that's the case, the course says so.
 
-Games can also be part of the problem. Module 23 covers what to do when gaming is the clinical concern.
+Games can also be part of the problem. Module 24 covers what to do when gaming is the clinical concern.
 
 ## How It Works
 
-There are 23 modules in five parts: Foundations, Reading the Game, Interventions by Modality, Populations, and The Clinician's Toolkit. Each module has:
+There are 24 modules in five parts: Foundations, Reading the Game, Interventions by Modality, Populations, and The Clinician's Toolkit. Each module has:
 
 - **An opening case** you'll come back to at the end.
 - **Five short lessons,** each with a quick check.

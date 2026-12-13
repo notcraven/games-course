@@ -1,243 +1,243 @@
 number: 23
 part: 5
-title: When Gaming Is the Clinical Concern
-subtitle: From comfort to avoidance
-time: About 50 to 65 minutes (15 to 20 reading, 35 to 45 practice and reflection)
+title: Measuring Whether It Works
+subtitle: What you carry back from each run
+time: About 45 to 60 minutes (15 to 20 reading, 30 to 40 practice and reflection)
 
 objectives:
-  - Distinguish heavy gaming, coping, and gaming disorder using the ICD-11 features and the debate around them.
-  - Assess gaming concerns by impact, control, function, and co-occurring conditions.
-  - Ask about in-game spending and recognize when to screen for gambling problems.
-  - Summarize the evidence for treating gaming disorder, with honest labels.
-  - Set concrete goals with clients and apply CBT strategies from earlier modules.
-  - Respond without shame, refer when needed, and document gaming concerns accurately.
+  - Explain why clinical judgment alone tends to miss clients who aren't improving.
+  - Summarize the evidence for routine outcome monitoring, including where it's mixed.
+  - Choose standardized and individualized measures that fit a client's goals.
+  - Interpret change using reliable change and the minimal clinically important difference.
+  - Separate symptom change, skill use outside the game, and fit of the game frame.
+  - Respond to a not-on-track client by checking obstacles, adjusting the approach with the client, and documenting the decision.
 
 opening: |
-  Ines is 33 and supervises a warehouse shift. Since a breakup last year, she's been playing a competitive online shooter until 3 or 4 a.m. most nights. She has two written warnings for being late, and she's started hiding how much she spends on loot boxes.
+  Jonah is 37, a graphic designer, and in treatment for depression. He plays Hades II most nights. For nine sessions, his therapist, Nadia, has used his runs to work on self-criticism: what he tells himself when a run ends badly, and what he could tell himself instead.
 
-  She comes to see Ari, a counselor who uses games in his work. "I know you like games," she says. "So you're probably going to tell me this is fine."
+  The sessions are good. Jonah talks more than he did at the start, and he laughs. Nadia is sure he's improving.
 
-  It might not be. This module covers what to do when gaming itself is the clinical concern.
+  Then she gives him the PHQ-9 for an insurance review. At intake he scored 16. Today he scores 17. This module is about finding that out sooner, and what to do next.
 
 lessons:
   - slug: lesson-1
-    title: Comfort, coping, or concern?
-    summary: What gaming disorder is, how common it is, and the risk of overpathologizing.
+    title: Why measure game-informed work
+    summary: What clinicians notice, what they miss, and why practice-based delivery needs a check.
     check:
-      prompt: Which describes a likely concern?
+      prompt: "A client says every session, “This is my favorite hour of the week,” and you both enjoy talking about their game. What does that tell you about their depression?"
       options:
-        - text: Playing less than before but losing a job over it, after failed attempts to cut back
-          feedback: Impaired control and harm matter more than hours.
+        - text: Little on its own. You'd need a measure of symptoms to know.
+          feedback: Enjoyment is a good sign for the alliance. It isn't a symptom measure.
           correct: true
-        - text: Playing 30 hours a week while doing well at work and with friends
-          feedback: Heavy involvement without impairment is a hobby.
-        - text: Playing every evening to unwind
-          feedback: That's ordinary use.
+        - text: That it's improving
+          feedback: Engaging sessions and symptom change can come apart.
+        - text: That the game delivery is working
+          feedback: You can't tell that from enjoyment alone.
   - slug: lesson-2
-    title: Assessing gaming as a concern
-    summary: Impact, control, function, screening, and co-occurring conditions.
+    title: What the research says
+    summary: Routine outcome monitoring, the size of its effect, and where the evidence is mixed.
     check:
-      prompt: Which motive is most strongly associated with gaming disorder symptoms?
+      prompt: For which clients does the research suggest routine outcome monitoring helps most?
       options:
-        - text: Playing to escape
-          feedback: Escape motives point to what needs treatment underneath.
+        - text: Clients who aren't improving as expected
+          feedback: Effects were larger for not-on-track clients, especially with clinical support tools.
           correct: true
-        - text: Playing to socialize
-          feedback: Escape showed a stronger association.
-        - text: Playing for the story
-          feedback: Escape showed a stronger association.
+        - text: Clients who are improving quickly
+          feedback: The research found larger effects for clients who aren't on track.
+        - text: Clients in psychiatric settings
+          feedback: One meta-analysis found no effect of PCOMS in psychiatric settings.
   - slug: lesson-3
-    title: Spending and gambling-like features
-    summary: Loot boxes, problem gambling, and questions about spending.
+    title: Choosing measures
+    summary: The PHQ-9, GAD-7, ORS, SRS, and individualized measures.
     check:
-      prompt: What did Zendle and Cairns (2018) find?
+      prompt: "A client with panic attacks is practicing grounding through a game. Which pairing tracks both the symptoms and the skill?"
       options:
-        - text: More loot box spending went with more severe problem gambling
-          feedback: The study couldn't show which came first.
+        - text: The GAD-7 plus a count of times they used grounding outside the game
+          feedback: A standardized measure for symptoms and an individualized one for the skill.
           correct: true
-        - text: Loot boxes cause problem gambling
-          feedback: The direction couldn't be determined.
-        - text: There was no link
-          feedback: There was a link.
+        - text: The PHQ-9 alone
+          feedback: It measures depression and leaves out the skill.
+        - text: Their in-game achievements
+          feedback: That's information about the game.
   - slug: lesson-4
-    title: What treatment looks like
-    summary: The evidence for CBT and other treatments, goals, and practical strategies.
+    title: Reading change and the game piece
+    summary: Reliable change, three things to track, and looking at the graph together.
     check:
-      prompt: How should the treatment evidence for gaming disorder be labeled?
+      prompt: "A client's PHQ-9 went from 15 to 13. What's the most accurate reading?"
       options:
-        - text: Emerging
-          feedback: Results are promising, and the trials vary and need longer follow-up.
+        - text: Worth noticing, but smaller than the 5-point change that marks a clinically important difference
+          feedback: Watch the trend across more sessions.
           correct: true
-        - text: Established
-          feedback: The evidence base is still young.
-        - text: No evidence
-          feedback: Controlled trials show reductions in symptoms.
+        - text: Clear improvement
+          feedback: A 2-point change is within the range of measurement error.
+        - text: The treatment isn't working
+          feedback: One change this size doesn't tell you that either.
   - slug: lesson-5
-    title: Shame, referral, and documentation
-    summary: Responding without shame, when to refer, and documenting the concern.
+    title: When a client isn't on track
+    summary: Checking obstacles, adjusting the game frame, cautions, and documentation.
     check:
-      prompt: When should you document “gaming disorder”?
+      prompt: "A client's scores have been flat for six sessions. What's your first step?"
       options:
-        - text: After assessing for it and discussing it with the client
-          feedback: Undiscussed diagnoses erode trust.
+        - text: Show them the graph and ask about their life, support, and how sessions feel
+          feedback: Life events and support are common obstacles, and the client's view matters.
           correct: true
-        - text: Whenever a client plays a lot
-          feedback: Hours alone aren't a finding.
-        - text: Never
-          feedback: It's a recognized ICD-11 diagnosis when criteria are met.
+        - text: Switch to a different game
+          feedback: Check the obstacles first. The game may not be the problem.
+        - text: Stop measuring
+          feedback: Flat scores are exactly what measurement is for.
 
 practice:
-  intro: Each scenario shows a decision you might face when gaming is the concern. Choose one to see what it communicates.
+  intro: Each scenario shows a measurement decision. Choose a response to see the feedback.
   scenarios:
-    - title: “You like games”
-      setup: Ines says, “You're probably going to tell me this is fine.”
+    - title: The great session
+      setup: You and your client spent the session laughing about a boss fight, and you connected it to the skill you're working on. You feel sure it's helping.
       options:
-        - text: “Games are great. I'm sure it's fine.”
-          feedback: That dismisses her concern.
-        - text: “I do like games. I also want to understand what's happening for you. Can we look at what gaming gives you and what it's costing?”
-          feedback: You stay curious and take her seriously.
+        - text: Skip the measure this week. The session went well.
+          feedback: Your impression is exactly what the measure is there to check.
+        - text: Give the measure as usual and compare it with the trend.
+          feedback: You check your impression against data.
           best: true
-        - text: “Then you need to quit.”
-          feedback: That skips assessment and her goals.
-    - title: Thirty hours
-      setup: A client plays 30 hours a week, works full time, and sees friends often. His partner wants him assessed for addiction.
+        - text: Ask the client to rate how much they liked talking about the game.
+          feedback: That measures enjoyment. You still don't know about symptoms.
+    - title: Item 9
+      setup: A client completes the PHQ-9 in the waiting room. You notice item 9 is scored 1 as the session is ending.
       options:
-        - text: Diagnose gaming disorder.
-          feedback: There's no significant impairment.
-        - text: Assess impact and control, and explore the couple's conflict about it.
-          feedback: You assess before labeling.
+        - text: Make a note to ask next week.
+          feedback: Thoughts of death or self-harm need attention in the same session.
+        - text: Ask about it now and follow your risk assessment process.
+          feedback: You respond to the item when it matters.
           best: true
-        - text: Tell the partner to accept it.
-          feedback: The conflict deserves attention.
-    - title: The escape
-      setup: A client plays to avoid thinking about her father's death.
+        - text: Assume it's a misread item since the client seemed fine.
+          feedback: Check with the client. Don't assume.
+    - title: Leveling up
+      setup: A client proudly tells you they've finally beaten the game's hardest boss. Their GAD-7 hasn't changed in two months.
       options:
-        - text: Focus only on cutting play time.
-          feedback: That leaves the grief untreated.
-        - text: Explore the grief and build other ways to cope, while looking at the gaming.
-          feedback: You treat what the gaming is helping her avoid.
+        - text: Treat beating the boss as proof the anxiety work is working.
+          feedback: In-game progress is information about the game.
+        - text: Celebrate it with them, then look at the GAD-7 trend together.
+          feedback: You honor the win and keep the clinical picture in view.
           best: true
-        - text: Ignore the gaming.
-          feedback: It may still be causing harm.
-    - title: The secret spending
-      setup: Ines mentions she's behind on rent after buying loot boxes.
+        - text: Tell the client the game is a distraction.
+          feedback: That dismisses something they're proud of and may harm the alliance.
+    - title: The approach item
+      setup: A client's Session Rating Scale scores are high on every item except approach or method, which has dropped for three sessions.
       options:
-        - text: Move on. It's her money.
-          feedback: Financial harm needs attention.
-        - text: Ask about spending and other gambling, screen for gambling problems, and talk about practical limits.
-          feedback: You assess the harm and offer concrete help.
+        - text: Ignore it. The overall score is high.
+          feedback: A drop on one item is useful information.
+        - text: Ask whether working through the game still fits for them.
+          feedback: You use the item to open a conversation about the game frame.
           best: true
-        - text: Tell her loot boxes are gambling and she has a gambling disorder.
-          feedback: That skips assessment.
-    - title: The goal
-      setup: Ines wants to keep playing, but not on work nights after midnight.
+        - text: Add more game examples to make sessions more engaging.
+          feedback: The client may be telling you the opposite.
+    - title: Flat for six weeks
+      setup: A client's PHQ-9 has stayed between 15 and 17 for six weeks of game-informed behavioral activation.
       options:
-        - text: Insist she quit entirely.
-          feedback: A goal she doesn't choose is less likely to hold.
-        - text: Agree on that goal, make it concrete, and track sleep and work.
-          feedback: You build on her choice and measure what matters.
+        - text: Keep going. Change takes time.
+          feedback: Six flat weeks is a signal to look closer.
+        - text: Review the graph with the client, ask about life events and support, and decide together what to change.
+          feedback: You check obstacles and adjust collaboratively.
           best: true
-        - text: Leave the goal vague.
-          feedback: Concrete goals are easier to track.
+        - text: End the game-informed approach without discussing it.
+          feedback: Make the decision with the client.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: Which is an ICD-11 feature of gaming disorder?
+    - prompt: "In Hannan et al. (2005), how did therapists' predictions of deterioration compare with what happened?"
       options:
-        - {text: Impaired control over gaming, correct: true}
-        - {text: Playing more than 20 hours a week}
-        - {text: Preferring online games}
-        - {text: Spending money on games}
-      explanation: The others are increasing priority and continued play despite harm.
-    - prompt: How does the DSM-5-TR treat internet gaming disorder?
+        - {text: "They flagged 3 of 550 clients; 40 deteriorated, and one prediction was correct", correct: true}
+        - {text: They predicted deterioration accurately}
+        - {text: They overpredicted deterioration}
+        - {text: Experienced therapists were much more accurate than trainees}
+      explanation: Clinical judgment missed most clients who got worse.
+    - prompt: Why does game-informed work especially benefit from outcome measures?
       options:
-        - {text: As a condition for further study in Section III, correct: true}
-        - {text: As an official diagnosis}
-        - {text: It doesn't mention it}
-        - {text: As a form of gambling disorder}
-      explanation: ICD-11 includes gaming disorder as a diagnosis.
-    - prompt: What is gaming disorder's estimated global prevalence in higher-quality studies?
+        - {text: "The game delivery is Practice-based, and enjoyable sessions can mask a lack of change", correct: true}
+        - {text: Games make symptoms harder to measure}
+        - {text: Insurers require it for games}
+        - {text: Clients who game can't report symptoms accurately}
+      explanation: Your own data is the closest thing to evidence you'll have for this client.
+    - prompt: "What did the largest meta-analysis of progress feedback find for symptoms overall?"
       options:
-        - {text: About 2%, correct: true}
-        - {text: About 20%}
-        - {text: About 50%}
-        - {text: Less than 0.1%}
-      explanation: Most gamers don't have gaming disorder.
-    - prompt: According to Kardefelt-Winther et al. (2017), when shouldn't a behavior be called an addiction?
+        - {text: A small effect, correct: true}
+        - {text: A large effect}
+        - {text: No effect at all}
+        - {text: That feedback made symptoms worse}
+      explanation: "de Jong et al. (2021) found d = 0.15 across 58 studies."
+    - prompt: What did the PCOMS meta-analysis find by setting?
       options:
-        - {text: When another disorder better explains it, correct: true}
-        - {text: When it happens every day}
-        - {text: When it's enjoyable}
-        - {text: When it's online}
-      explanation: Also when it's intense involvement without impairment, or a coping strategy.
-    - prompt: What should assessment start with?
+        - {text: "A positive effect in counseling settings and none in psychiatric settings", correct: true}
+        - {text: The same effect in every setting}
+        - {text: No effect anywhere}
+        - {text: A larger effect in psychiatric settings}
+      explanation: The authors noted the counseling-setting results may be biased by researcher allegiance.
+    - prompt: What range does the PHQ-9 total cover?
       options:
-        - {text: "Impact on work, sleep, relationships, money, and health", correct: true}
-        - {text: Hours played}
-        - {text: Which games the client plays}
-        - {text: The client's rank}
-      explanation: Hours alone aren't a good measure.
-    - prompt: Why does the function of gaming matter?
+        - {text: 0 to 27, correct: true}
+        - {text: 0 to 21}
+        - {text: 0 to 10}
+        - {text: 1 to 100}
+      explanation: Nine items, each scored 0 to 3.
+    - prompt: What does the Session Rating Scale measure?
       options:
-        - {text: Reducing play without treating what it helps the client avoid leaves less coping and the same pain, correct: true}
-        - {text: It determines the diagnosis}
-        - {text: It doesn't}
-        - {text: It predicts spending}
-      explanation: Escape motives point to what needs treatment.
-    - prompt: What are loot boxes?
+        - {text: The alliance in that session, correct: true}
+        - {text: Depression severity}
+        - {text: How long the session lasted}
+        - {text: Gaming disorder symptoms}
+      explanation: "Its items cover the relationship, goals and topics, approach or method, and the session overall."
+    - prompt: What is reliable change?
       options:
-        - {text: In-game items bought with real money that contain random contents, correct: true}
-        - {text: Free rewards}
-        - {text: Save files}
-        - {text: Game discs}
-      explanation: Spending on them is linked to problem gambling severity.
-    - prompt: What did Harpas et al. (2025) find?
+        - {text: Change larger than you'd expect from measurement error alone, correct: true}
+        - {text: Any change in the expected direction}
+        - {text: Change the client says they feel}
+        - {text: Change that lasts a year}
+      explanation: Jacobson and Truax (1991) paired it with clinically significant change.
+    - prompt: Which of these is a clinical outcome?
       options:
-        - {text: "Treatment reduced symptoms and gaming time, with benefits at follow-up", correct: true}
-        - {text: Only medication worked}
-        - {text: Treatment didn't help}
-        - {text: CBT was far better than all other treatments}
-      explanation: CBT and other interventions had comparable efficacy.
-    - prompt: Who should set the goal for changing gaming?
+        - {text: How often the client uses the skill outside the game, correct: true}
+        - {text: How far the client has gotten in the game}
+        - {text: Hours played this week}
+        - {text: Number of achievements unlocked}
+      explanation: In-game progress is information about the game.
+    - prompt: When a client is not on track, what does the research review suggest checking?
       options:
-        - {text: "The client, with the clinician's help", correct: true}
-        - {text: The clinician}
-        - {text: The client's family}
-        - {text: The game's parental controls}
-      explanation: Goals can be stopping a game or playing within limits.
-    - prompt: When should you consider referral?
+        - {text: "The alliance, motivation, social support, and life events", correct: true}
+        - {text: Only the alliance}
+        - {text: Only which game they're playing}
+        - {text: Nothing. Stop measuring.}
+      explanation: Missing support and life events were more closely linked to deterioration than the alliance.
+    - prompt: What should go in the progress note when you review scores?
       options:
-        - {text: "When severity, co-occurring conditions, or financial harm go beyond your training", correct: true}
-        - {text: Whenever gaming comes up}
-        - {text: Never}
-        - {text: Only if the client asks}
-      explanation: Consult when you're unsure.
+        - {text: "The scores, what you made of them with the client, and what you changed", correct: true}
+        - {text: Only the total score}
+        - {text: Nothing. Scores stay in a separate file.}
+        - {text: The client's in-game stats}
+      explanation: Module 22 covers writing notes that show the clinical work.
 
 case_return:
-  intro: Return to Ines and Ari.
+  intro: Return to Jonah and Nadia after his PHQ-9 came back at 17.
   questions:
-    - What would Ari need to assess before deciding whether Ines has gaming disorder?
-    - What might her gaming be helping her avoid, and how would that shape treatment?
-    - What would a concrete first goal look like, and how would Ari document it?
+    - What could Nadia have measured from the first session, and how often?
+    - How might she show Jonah his scores and use Hades II to frame the conversation?
+    - What would she ask about before changing anything about the game frame?
 
 takeaways:
-  - Most gaming isn't a disorder. Look for impaired control, rising priority, and harm with significant impairment.
-  - The diagnosis is still debated, so assess carefully before labeling.
-  - Start with impact, then control, function, and co-occurring conditions.
-  - Ask about spending, and screen for gambling problems when spending is heavy.
-  - Treatment evidence is promising and young. Set goals with the client and treat what gaming helps them avoid.
-  - Respond without shame, refer when needed, and document impact, pattern, and plan.
+  - A session can feel productive without symptoms changing, and clinicians tend to miss clients who are getting worse.
+  - Routine outcome monitoring has a small average effect that's larger for clients who aren't on track.
+  - Pair a standardized symptom measure with an individualized measure of the skill.
+  - Read trends, using reliable change and the PHQ-9's 5-point threshold, and keep in-game progress separate from clinical progress.
+  - When a client isn't on track, check life events, support, motivation, and the alliance, then decide with the client what to change.
+  - Look at scores with the client, respond to item 9 the same day, and document what you decided.
 
 closing: |
-  This is the last module of Co-op Mode. You've learned to treat games as clinical data, as a way to deliver established skills, and sometimes as the concern itself. Keep labeling evidence honestly, keep asking what games mean to your clients, and keep their welfare at the center.
+  You won't always know from inside the room whether game-informed work is helping. A brief measure, looked at together, tells you sooner. Module 24 turns to the times gaming itself is the clinical concern.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
   questions:
-    - How do you tell the difference between a client's hobby and a problem?
-    - What are your own beliefs about gaming, and how might they affect your assessment?
-    - Which earlier modules' skills would you draw on for a client cutting back?
-    - Who would you refer to for severe gaming disorder or gambling problems in your area?
-    - What will you take from this course into your practice?
+    - Think of a client you're sure is improving. What would you use to check?
+    - Which measure would fit your caseload best, and what would make it hard to use every session?
+    - How would you explain to a client why you're asking them to fill out a measure?
+    - Which individualized measure could track the skill you use most often in game-informed work?
+    - How would you respond if a client's scores showed no change after weeks of sessions you both enjoyed?

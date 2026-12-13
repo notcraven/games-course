@@ -23,6 +23,6 @@ Other clinicians have been developing this work for years. Anthony Bean's *Worki
 
 Game-informed therapy is also different from treating gaming disorder, which the World Health Organization added to the ICD-11. Prevalence estimates vary widely depending on the screening tool. A 2021 meta-analysis by Stevens and colleagues pooled 53 studies with 226,247 participants across 17 countries and estimated global prevalence at 3.05%, falling to 1.96% when only higher-quality studies were included. Adolescent samples and lower cut-off scores produced higher estimates (Stevens et al., 2021).
 
-For most adult clients, gaming is a hobby with clinical meaning. For some, it's become a problem. You can work with both, and Module 23 covers the second.
+For most adult clients, gaming is a hobby with clinical meaning. For some, it's become a problem. You can work with both, and Module 24 covers the second.
 
 **A practical way to tell the difference is to ask what the play is doing for the client right now.** Play that restores energy, connects the client with people, or builds a sense of competence is serving them. Play that has replaced sleep, work, or relationships the client wants to keep, or that they feel unable to stop, needs closer attention.

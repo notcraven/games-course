@@ -35,12 +35,12 @@ The same goes for difficulty and content. Modules 3 and 18 cover content and tra
 
 Some cautions apply to everyone, and some are specific:
 
-- **Don't overcorrect.** If a homebound client's gaming is crowding out sleep, care, or relationships, Module 23's assessment still applies. Gaming can be a lifeline and a problem at the same time.
+- **Don't overcorrect.** If a homebound client's gaming is crowding out sleep, care, or relationships, Module 24's assessment still applies. Gaming can be a lifeline and a problem at the same time.
 - **Ask about harassment.** Ask whether the client has been targeted online for their disability, voice, speed, or use of assistive features. Module 3 covers online harassment.
 - **Make sessions accessible.** Check captions, interpreters, screen readers, and session length before anything else. Offer telehealth or flexible scheduling where you can.
 - **Get consent for supporters.** If a family member or support worker attends, confirm what the client wants shared.
 
-When you document, describe function and accommodations plainly, following Module 21's habit of naming the skill first:
+When you document, describe function and accommodations plainly, following Module 22's habit of naming the skill first:
 
 > Client uses an adaptive controller and slowed game speed to play with brothers weekly. Session focused on grief related to changes in physical function and on energy pacing. Used client's racing game sessions to plan activity within energy limits. Client set a goal of one 90-minute session per week, scheduled for a lower-fatigue morning.
 

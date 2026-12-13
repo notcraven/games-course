@@ -1,4 +1,4 @@
-Use this template to build a companion guide for any game. Fill in what you know, leave blanks where you don't, and update the guide as you learn more. Module 20 walks through each section with an example.
+Use this template to build a companion guide for any game. Fill in what you know, leave blanks where you don't, and update the guide as you learn more. Module 21 walks through each section with an example.
 
 A downloadable Word version is available: [Companion Guide Template (.docx)](assets/docs/companion-guide-template.docx).
 

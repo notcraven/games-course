@@ -1,43 +1,25 @@
-## Progress Notes and Psychotherapy Notes
+## Mapping Mechanics to Skills
 
 !!! keypoints "Key points"
-    - HIPAA separates progress notes, which are part of the record, from psychotherapy notes, which are kept separately.
-    - Psychotherapy notes can't hold the diagnosis, treatment plan, symptoms, progress, or session times.
-    - Check your state's laws and your employer's policies. This isn't legal advice.
+    - Start with mechanics, the rules and systems of the game.
+    - Map each mechanic to a metaphor, an established skill, and an evidence label.
+    - The skill does the work. The game makes it easier to talk about.
 
-Under HIPAA, psychotherapy notes are a mental health professional's notes documenting or analyzing the contents of conversation in a counseling session, kept separate from the rest of the record. The definition excludes medication prescribing and monitoring, session start and stop times, the modalities and frequencies of treatment, clinical test results, and any summary of diagnosis, functional status, the treatment plan, symptoms, prognosis, and progress to date (45 C.F.R. § 164.501).
+The MDA framework separates a game into mechanics (the rules), dynamics (what happens when people play with those rules), and aesthetics (how it feels) (Hunicke et al., 2004). Module 5 used it to find metaphors. For a guide, start with mechanics, because they're concrete and easy to check.
 
-That means the clinical work you're documenting in this module, including the skill, the game delivery, and the client's response, belongs in the progress note. Psychotherapy notes are optional, private working notes. Many clinicians don't keep them at all.
+**Then ask what skill each one can support.** Research on gamified mental health apps for depression found that adding game elements didn't make the apps more effective (Six et al., 2021). Game language is a way in. The underlying skill is what helps.
 
-**Write the progress note as the complete clinical record of the session.**
-
-### Clients Reading Their Notes
+### An Example Table
 
 !!! keypoints "Key points"
-    - Clients generally have a right to see their record, with psychotherapy notes excepted.
-    - Federal information blocking rules mean many clients can read progress notes online.
-    - Write every note as if the client will read it.
+    - Label the skill's evidence and the game delivery separately.
+    - Point to the module that covers each skill.
 
-HIPAA gives individuals a right to access their records, with exceptions that include psychotherapy notes (45 C.F.R. § 164.524). The 21st Century Cures Act rules on information blocking push electronic access further. The electronic health information they cover excludes psychotherapy notes, so progress notes are generally included (Office of the National Coordinator for Health Information Technology, 2020). In practice, many clients can open their progress notes in a patient portal.
+| Mechanic | Metaphor | Skill it can support | Skill's evidence | Game delivery |
+|---|---|---|---|---|
+| Energy bar that drains with work and refills with sleep or food | A daily energy budget | Pacing and activity scheduling (Modules 5 and 9) | Established (BA) | Practice-based |
+| Friendship hearts that grow with small daily gifts and talks | Small bids add up | Turning toward bids (Module 13) | Attachment research well established | Practice-based |
+| Community Center bundles: small collections that unlock big changes | Breaking a big goal into steps | Activity scheduling (Module 9) | Established (BA) | Practice-based |
+| Inheriting a late grandfather's farm | Carrying someone's legacy forward | Continuing bonds (Module 14) | Grief treatment Established | Practice-based |
 
-**Assume the client will read every progress note you write.**
-
-### What Clients Notice
-
-!!! keypoints "Key points"
-    - Many clients report more trust after reading their notes. Some feel upset or worried.
-    - Accurate notes that show listening and strengths build trust.
-    - Errors, undiscussed diagnoses, generic text, and a negative tone erode it.
-
-Research on clients reading mental health notes is mostly from Veterans Affairs settings. In a survey of 178 veterans who had read their notes online, 45% reported more trust in their clinician afterward. Some had harder reactions: 26% sometimes felt stress or worry, and 8% often did. The most common reason for feeling upset was that a note made their problems seem smaller than they were (Denneson et al., 2018).
-
-In interviews with 28 veterans, notes built trust when they were accurate, reflected what the client had said, and recognized strengths and effort. Trust eroded with errors, copied-and-pasted text, diagnoses that had never been discussed, notes that felt generic, and a tone clients described as unfriendly or negative (Cromer et al., 2017).
-
-For game-informed work, that suggests a few habits:
-
-- **Describe gaming neutrally.** "Client plays about four hours most evenings" is a fact. "Client is addicted to games" is a judgment, and it may not be accurate.
-- **Don't shrink the problem.** A game metaphor can make a session sound light. Make sure the note still reflects how hard things are.
-- **Talk about a diagnosis before you document it,** including any concern about problematic gaming.
-- **Record strengths.** A client who used a game skill to get through a hard week did something worth noting.
-
-**A note the client can read without feeling judged is usually a better clinical note too.** These are small samples from one health system, so treat them as a guide to what can go wrong. *Label: Emerging.*
+**Keep the table honest.** If a mechanic doesn't clearly support an established skill, leave it out or mark it as a metaphor only.

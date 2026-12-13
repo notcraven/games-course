@@ -43,7 +43,7 @@ Two of these codes are being revised. The ACA is finalizing a revised Code, and 
 | Not viewing a client's online presence without consent | H.6.c | Partial: 1.07(p) asks you to set a policy on searching for client information online and tell clients about it. | No direct standard |
 | Weighing risks and using safeguards before extending boundaries | A.6.b | Partial: 1.06(c) asks you to avoid dual relationships that risk harm and to set clear boundaries when one can't be avoided. | 3.05(a) |
 
-## Records and Plans (Module 21)
+## Records and Plans (Module 22)
 
 | What the course covers | ACA (2014) | NASW (2021) | APA (2017) |
 |---|---|---|---|

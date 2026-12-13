@@ -84,7 +84,7 @@ def link_chapters(html, current=None, root=""):
 
     def num_link(n):
         n = int(n)
-        if n == current or not 1 <= n <= 23:
+        if n == current or not 1 <= n <= 24:
             return str(n)
         return f'<a class="xref" href="{root}modules/{n:02d}/index.html">{n}</a>'
 
@@ -292,10 +292,10 @@ SKILL_THEMES = [
     ("Identity and agency", r"identity|agency|self-reliance|self-direct|choosing a path|coming-of-age|autonomy|growing up"),
 ]
 GAME_MODULES = {  # modules that discuss the game (three or more mentions, or a module's running example)
-    "Elden Ring": [2, 5, 8, 21], "Stardew Valley": [20], "Animal Crossing": [21], "Disney Dreamlight Valley": [15],
+    "Elden Ring": [2, 5, 8, 22], "Stardew Valley": [21], "Animal Crossing": [22], "Disney Dreamlight Valley": [15],
     "Final Fantasy XIV": [3], "World of Warcraft": [6], "Celeste": [15], "Dragon Age": [6], "Mass Effect": [11],
     "Baldur's Gate 3": [17], "Red Dead Redemption 2": [11], "Tetris": [1, 2, 18], "Until Dawn": [18],
-    "Hades II": [22], "The Last of Us Part II": [19],
+    "Hades II": [23], "The Last of Us Part II": [19], "It Takes Two": [20],
 }
 
 

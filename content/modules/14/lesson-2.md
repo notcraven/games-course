@@ -26,4 +26,4 @@ Questions that help:
 - "Are there times you do let yourself miss them?"
 - "Is anything getting skipped because of how much you play?"
 
-**If play has become the only place the client goes, that's worth exploring.** Module 23 looks at when gaming is the clinical concern. *Label: Practice-based.*
+**If play has become the only place the client goes, that's worth exploring.** Module 24 looks at when gaming is the clinical concern. *Label: Practice-based.*

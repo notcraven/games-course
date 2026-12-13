@@ -76,6 +76,11 @@
    "context": "Module 12 pairs it with in-game choices about whom to help."
   },
   {
+   "term": "CBT-I",
+   "definition": "Cognitive behavioral therapy for insomnia, a multicomponent treatment combining sleep education, stimulus control, sleep restriction, and cognitive strategies.",
+   "context": "Strongly recommended by the American Academy of Sleep Medicine for chronic insomnia in adults. See Module 24."
+  },
+  {
    "term": "Clinical perfectionism",
    "definition": "Self-evaluation that depends too much on pursuing and meeting demanding, self-imposed standards, despite adverse consequences.",
    "context": "Defined by Shafran, Cooper, and Fairburn (2002). See Module 7 for how it shows up in play."
@@ -464,6 +469,11 @@
    "term": "Spoon theory",
    "definition": "A metaphor for limited daily energy from Christine Miserandino's 2003 essay about living with lupus: each task costs spoons, and borrowing from tomorrow leaves tomorrow short.",
    "context": "Widely used among people with chronic illness and disability. Follow the client's language. See Module 5."
+  },
+  {
+   "term": "Stimulus control",
+   "definition": "A CBT-I component that rebuilds the link between bed and sleep: go to bed only when sleepy, get out of bed when you can't sleep, use the bed only for sleep and sex, keep a fixed wake time, and avoid naps.",
+   "context": "For late-night gamers, it starts with playing somewhere other than the bed. See Module 24."
   },
   {
    "term": "Thinking errors",

@@ -26,7 +26,7 @@ Some details don't belong in the record:
 - **Screenshots and clips.** As Module 3 covered, describe what you saw and its clinical meaning. The record doesn't need the image.
 - **Plot summaries and game mechanics** beyond what a reader needs to understand the intervention.
 
-If you need to correct a note later, follow your setting's policy for amendments. The Code asks counselors to note amendments properly according to agency or institutional policy (American Counseling Association, 2014, A.1.b).
+If you need to correct a note later, follow your setting's policy for amendments. The Code asks counselors to note amendments properly according to agency or institutional policy (American Counseling Association, 2027, A.1.b).
 
 **Document what's clinically needed and leave the rest out.**
 

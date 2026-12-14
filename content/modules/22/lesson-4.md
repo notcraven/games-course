@@ -5,7 +5,7 @@
     - Record that you explained the skill's evidence and the game's practice-based status.
     - Note the client's choice, including a choice not to use games.
 
-The ACA Code treats informed consent as an ongoing process and asks counselors to document informed consent discussions throughout the counseling relationship (American Counseling Association, 2014, A.2.a). When you first bring a client's game into the work, record what you explained and what the client decided.
+The ACA Code treats informed consent as an ongoing process and asks counselors to document informed consent discussions throughout the counseling relationship (American Counseling Association, 2027, A.2.a). When you first bring a client's game into the work, record what you explained and what the client decided.
 
 > Discussed using client's gaming as a framework for practicing distress tolerance skills. Explained that the skills are part of a well-supported treatment and that using the game this way is a practice-based approach without direct research support. Client agreed and chose to start with the game they play most. Client may change or stop this approach at any time.
 
@@ -18,7 +18,7 @@ The ACA Code treats informed consent as an ongoing process and asks counselors t
     - The game belongs in the interventions, never as the goal.
     - Review and revise the plan with the client.
 
-The Code asks counselors and clients to develop counseling plans together and to review and revise them regularly to make sure they're still working (American Counseling Association, 2014, A.1.c).
+The Code asks counselors and clients to develop counseling plans together and to review and revise them regularly to make sure they're still working (American Counseling Association, 2027, A.1.c).
 
 A game-informed plan reads like any other plan. The goal and objective describe change in the client's life. The game shows up as part of how you'll get there:
 

@@ -43,6 +43,8 @@ If you play games, sooner or later a client will mention one you know well. Sayi
 
 The research on therapist self-disclosure is mostly favorable. A meta-analysis of 53 experimental and quasi-experimental studies found that counselor self-disclosure had a favorable impact overall. Disclosures that showed similarity between client and counselor led to more favorable views of the counselor and more willingness to return (Henretty et al., 2014). In a naturalistic study of 52 therapy pairs at a university counseling center, the number of disclosures wasn't related to alliance or outcome, and disclosures that conveyed similarity were associated with fewer client symptoms and interpersonal problems after the session (Levitt et al., 2016). A qualitative meta-analysis of 21 studies found that self-disclosure was most often followed by positive processes, like a stronger relationship and new insight (Hill et al., 2018).
 
+The 2027 ACA Code addresses this directly. Counselors may disclose personal information judiciously and minimally when it's beneficial to the client, and they understand the risks and benefits of the disclosure and their own motivation for it (American Counseling Association, 2027, C.2.b).
+
 The risk with a shared game is that the session drifts. Talk about bosses and builds is fun, and it can become a conversation about your play. A few habits help:
 
 - **Keep it brief.** "I've played it. What's it like for you?" says enough.

@@ -3,7 +3,7 @@ part: 1
 title: "Ethics, Competence, and Boundaries"
 subtitle: Screenshots, clips, and the question of playing in session
 time: About 50 to 75 minutes (15 to 25 reading, 35 to 50 practice and reflection)
-updated: 2026-12-13
+updated: 2026-12-14
 
 notice:
   title: "Social workers and psychologists"
@@ -11,8 +11,8 @@ notice:
     This module uses the ACA Code of Ethics as its running example. If you're a social worker or psychologist, review the [Ethics Codes Crosswalk](../../ethics-crosswalk.html) before you start. It lines up each ACA standard in this module with the comparable NASW and APA standards, and it flags where there isn't one.
 
 objectives:
-  - Describe what competence in game-informed work requires, using ACA standards C.2.a, C.2.b, and C.2.f.
-  - Apply ACA standards A.5.e, H.6.a, and H.6.c to gaming platforms, gamertags, and streams.
+  - Describe what competence in game-informed work requires, using ACA standards C.2.a, C.2.c, and C.2.f.
+  - Apply ACA standards A.4.d, H.6.a, and H.6.b to gaming platforms, gamertags, and streams.
   - Review client screenshots and clips in ways that protect the client's and other people's privacy.
   - Decide whether playing a game in session fits a clinical purpose, and plan for time, content, accounts, and consent.
   - Use game ratings and content descriptors to anticipate content without judging a client's choices.
@@ -30,7 +30,7 @@ lessons:
     title: Competence without being a gamer
     summary: What competence means for game-informed work, how to build it, and how to tell when you're leaning on the game too much.
     check:
-      prompt: Under ACA standard C.2.b, what do counselors do when entering a new specialty area?
+      prompt: Under ACA standard C.2.c, what do counselors do when entering a new specialty area?
       options:
         - text: Get appropriate education, training, and supervised experience, and protect clients while building skills
           feedback: Consultation and supervision matter most early on.
@@ -164,7 +164,7 @@ quiz:
         - {text: A gaming certification and a license}
         - {text: Owning the game and having finished it}
       explanation: The skill does the therapeutic work. The game knowledge lets you follow your client.
-    - prompt: What does ACA standard A.5.e prohibit?
+    - prompt: What does ACA standard A.4.d prohibit?
       options:
         - {text: Personal virtual relationships with current clients, correct: true}
         - {text: Any discussion of social media in session}
@@ -178,7 +178,7 @@ quiz:
         - {text: A relationship with a client's family member}
         - {text: Any use of video in sessions}
       explanation: Professional virtual relationships use business accounts that can't be linked back to personal ones.
-    - prompt: Under ACA standard H.6.c, what should a counselor do before viewing a client's public stream?
+    - prompt: Under ACA standard H.6.b, what should a counselor do before viewing a client's public stream?
       options:
         - {text: Get the client's consent, correct: true}
         - {text: "Nothing, since it's public"}

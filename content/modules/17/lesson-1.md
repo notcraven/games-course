@@ -3,7 +3,7 @@
 !!! keypoints "Key points"
     - Many transgender and gender diverse players use avatars to explore, express, and affirm their gender.
     - A 2025 review of 14 studies linked matching avatars with less dysphoria and more euphoria.
-    - This module focuses on games. For affirming care in general, see the APA guidelines and the companion course Beyond Acceptance.
+    - This module focuses on games. For affirming care in general, see the APA guidelines and the course Beyond Acceptance.
 
 For players whose gender doesn't match what others expect, a character creator can be a rare place to see themselves. Choosing a body, a name, a voice, and pronouns, and then being addressed that way for 80 hours, can feel like becoming real.
 
@@ -17,6 +17,6 @@ Lolansen et al. (2025) reviewed 14 studies from the past decade. Across them, av
     - Affirming care is its own body of practice.
     - The game delivery is Practice-based.
 
-This module covers how games show up in gender work. It isn't a full course in affirming care. Guidelines from the American Psychological Association (2015) describe trans-affirmative practice, and [Beyond Acceptance](https://gender.creativemodecounseling.com/), a free companion course for therapists, covers affirming care for transgender and nonbinary clients in depth.
+This module covers how games show up in gender work. It isn't a full course in affirming care. Guidelines from the American Psychological Association (2015) describe trans-affirmative practice, and [Beyond Acceptance](https://gender.creativemodecounseling.com/), a separate course for therapists, covers affirming care for transgender and nonbinary clients in depth.
 
 **The research here is mostly descriptive.** It shows how trans and gender diverse players use avatars. It doesn't test game-based therapy. *Label: Practice-based.*

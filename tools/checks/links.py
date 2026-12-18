@@ -17,7 +17,7 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 
 SITE = Path(__file__).resolve().parents[2] / "_site"
-OWN = "https://learn.creativemodecounseling.com/"
+OWN = "https://games.creativemodecounseling.com/"
 SKIP = ("mailto:", "tel:", "javascript:", "data:")
 ATTR = re.compile(r'\b(?:href|src|srcset)="([^"]+)"')
 IDS = re.compile(r'\bid="([^"]+)"')
@@ -71,7 +71,7 @@ if "--external" in sys.argv:
                 return url, 404 if e.code == 404 else e.code, ""
             except Exception as e:  # noqa: BLE001
                 return url, type(e).__name__, ""
-        hdr = {"User-Agent": "Mozilla/5.0 (link check for learn.creativemodecounseling.com)", "Accept": "text/html,*/*"}
+        hdr = {"User-Agent": "Mozilla/5.0 (link check for games.creativemodecounseling.com)", "Accept": "text/html,*/*"}
         for method in ("HEAD", "GET"):
             try:
                 req = urllib.request.Request(url, headers=hdr, method=method)
